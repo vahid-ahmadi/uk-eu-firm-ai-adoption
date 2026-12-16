@@ -21,7 +21,7 @@ body = re.sub(r"(?m)^\|.*\|\n(?:^\|.*\|\n?)+", table_to_list, body + "\n")
 html = markdown.markdown(body)
 html = re.sub(r'<p><img alt="([^"]*)" src="' + re.escape(RAW) + r'([^"]+)" /></p>',
               lambda m: f'<figure><img src="{m.group(2)}" data-abs="{RAW}{m.group(2)}" alt="{m.group(1)}">'
-                        f'<a class="dl no-copy" href="{m.group(2)}" download>Download chart</a></figure>', html)
+                        f'<a class="dl no-copy" href="{RAW}{m.group(2)}" target="_blank" rel="noopener">Open chart image</a></figure>', html)
 
 page = (ROOT / "scripts/site_template.html").read_text()
 page = page.replace("{{TITLE}}", TITLE).replace("{{SUB}}", SUB).replace("{{BODY}}", html)
