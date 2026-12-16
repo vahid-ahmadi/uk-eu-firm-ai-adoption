@@ -5,7 +5,7 @@ import markdown
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = "https://raw.githubusercontent.com/vahid-ahmadi/uk-eu-firm-ai-adoption/main/charts/"
-TITLE = "UK and EU firms report similar rates of AI use. The gap widens with firm size."
+TITLE = "The AI gap between UK and EU firms is a big-firm story"
 SUB = ("Official surveys show similar shares of UK and EU firms with 10 or more employees using AI. "
        "Large UK firms report less, and part of that may come from how the surveys ask.")
 

@@ -481,8 +481,195 @@ def variant_3b():
     return o, (W / 2, 250), []
 
 
+# ------------------------------------------------------------------ v4: metaphors, not buildings
+def sparkle(cx, cy, r, fill, op=1.0):
+    """A four-point spark of light."""
+    k = r * 0.22
+    return (f'<path d="M{cx} {cy-r} L{cx+k:.1f} {cy-k:.1f} L{cx+r} {cy} L{cx+k:.1f} {cy+k:.1f} L{cx} {cy+r} L{cx-k:.1f} {cy+k:.1f} '
+            f'L{cx-r} {cy} L{cx-k:.1f} {cy-k:.1f} Z" fill="{fill}" opacity="{op}"/>')
+
+
+def fog(o, bars):
+    for x, y, w, h, fill, op in bars:
+        o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{h/2}" fill="{fill}" opacity="{op}"/>')
+
+
+def wave_band(y, fill, op, amp=6, wl=56, shift=0):
+    d = f"M{-wl+shift} {y} " + f"q{wl/4} {-amp} {wl/2} 0 t{wl/2} 0 " * int(W / wl + 3) + f"V{H} H{-wl} Z"
+    return f'<path d="{d}" fill="{fill}" opacity="{op}"/>'
+
+
+def boat(o, cx, wy, s, ref, crew=1):
+    """A sailing boat heading right. Its mainsail is the flag (flat, so the flag stays exact)."""
+    deck = wy - 15 * s
+    top = deck - 150 * s
+    # wake
+    for k in range(3):
+        o.append(f'<path d="M{cx-150*s-k*34*s:.1f} {wy+4+k*5*s:.1f} q{9*s:.1f} {-5*s:.1f} {18*s:.1f} 0 t{18*s:.1f} 0" fill="none" stroke="{C["mint"]}" stroke-opacity="{0.6-k*0.15:.2f}" stroke-width="{max(1.6, 1.4*s):.1f}" stroke-linecap="round"/>')
+    o.append(f'<path d="M{cx-140*s:.1f} {deck:.1f} H{cx+96*s:.1f} Q{cx+70*s:.1f} {wy+9*s:.1f} {cx+44*s:.1f} {wy+10*s:.1f} H{cx-118*s:.1f} Z" fill="{C["paper"]}"/>')
+    o.append(f'<path d="M{cx-136*s:.1f} {deck+7*s:.1f} H{cx+86*s:.1f}" stroke="{C["sage"]}" stroke-width="{3.2*s:.1f}"/>')
+    o.append(f'<path d="M{cx:.1f} {deck:.1f} V{top:.1f}" stroke="{C["paper"]}" stroke-width="{max(2.4, 2.6*s):.1f}" stroke-linecap="round"/>')
+    o.append(f'<path d="M{cx+5*s:.1f} {top+10*s:.1f} L{cx+84*s:.1f} {deck-7*s:.1f} H{cx+5*s:.1f} Z" fill="{C["mint"]}"/>')                 # jib
+    o.append(f'<path d="M{cx+5*s:.1f} {top+10*s:.1f} L{cx+38*s:.1f} {deck-7*s:.1f} H{cx+5*s:.1f} Z" fill="{C["paper"]}" opacity="0.55"/>')
+    sw = 130 * s
+    o.append(kite(ref, cx - 4 * s - sw, top + 14 * s, sw))                                                                              # the flag mainsail
+    o.append(f'<path d="M{cx:.1f} {top:.1f} l{22*s:.1f} {5*s:.1f} l{-22*s:.1f} {5*s:.1f} Z" fill="{C["mint"]}"/>')
+    for k in range(crew):
+        o.append(person(cx - 126 * s + 26 + k * 17, deck, 1.05 if s < 1.2 else 1.25, C["paper"]))
+    # water lapping at the hull
+    o.append(f'<path d="M{cx-150*s:.1f} {wy+9*s:.1f} ' + f'q{8*s:.1f} {-5*s:.1f} {16*s:.1f} 0 t{16*s:.1f} 0 ' * 8 + f'" fill="none" stroke="{C["mint"]}" stroke-opacity="0.55" stroke-width="{max(1.6, 1.3*s):.1f}"/>')
+
+
+def variant_4a():
+    """Regatta. Two dinghies sail neck and neck; of the two big ships, one is clear ahead
+    and the other is half inside a fog bank, so its place in the race is hard to read."""
+    gx, gy = W / 2, 250
+    o = backdrop(gx, gy)
+    o.append(f'<circle cx="238" cy="118" r="34" fill="{C["mint"]}" opacity="0.3"/><circle cx="251" cy="109" r="30" fill="{C["ground"]}" opacity="0.92"/>')
+    fog(o, [(1010, 96, 170, 14, C["mint"], 0.15), (1070, 118, 96, 14, C["mint"], 0.15), (420, 84, 120, 14, C["mint"], 0.13)])
+    wind(o, [(120, 250, 4, 0.24), (1180, 210, 4, 0.24), (690, 110, 3, 0.2), (1240, 330, 3, 0.18)])
+    # far shore, then the sea in flat bands
+    o.append(rect(0, 392, W, H - 392, C["mid2"], 0.55))
+    o.append(f'<path d="M0 392 H{W}" stroke="{C["mint"]}" stroke-opacity="0.35" stroke-width="2"/>')
+    o.append(wave_band(452, C["mid2"], 0.75, 5, 64))
+    boat(o, 560, 440, 1.7, "uk-flat", crew=5)      # the big UK ship, behind
+    boat(o, 975, 440, 1.7, "eu-flat", crew=5)      # the big EU ship, clear ahead
+    # the fog bank over the trailing ship, with a terracotta lantern glowing in it
+    o.append(f'<circle cx="352" cy="404" r="26" fill="{C["warm"]}" opacity="0.25"/><circle cx="352" cy="404" r="10" fill="{C["warm"]}"/>')
+    fog(o, [(236, 196, 250, 30, C["mint"], 0.92), (300, 232, 300, 34, C["paper"], 0.9), (214, 272, 268, 32, C["mint"], 0.92),
+            (286, 310, 330, 34, C["paper"], 0.88), (200, 350, 250, 30, C["mint"], 0.9), (380, 376, 270, 28, C["paper"], 0.86),
+            (236, 414, 300, 30, C["mint"], 0.9), (150, 300, 120, 24, C["mint"], 0.6), (520, 196, 150, 22, C["mint"], 0.7)])
+    o.append(f'<circle cx="352" cy="404" r="7" fill="{C["warm"]}"/>')
+    o.append(wave_band(520, "#1b5a4d", 1, 6, 72, 20))
+    boat(o, 762, 598, 0.8, "uk-flat", crew=1)      # the two dinghies, level
+    o.append(wave_band(636, C["ground"], 1, 6, 80, 40))
+    boat(o, 762, 716, 0.8, "eu-flat", crew=1)
+    o.append(wave_band(748, C["deep"], 1, 7, 92, 10))
+    for x, y, n, op in [(120, 560, 3, 0.3), (1080, 580, 3, 0.3), (300, 680, 4, 0.26), (1120, 690, 3, 0.26), (480, 780, 4, 0.22), (980, 786, 4, 0.22), (150, 470, 2, 0.3), (1260, 480, 3, 0.3)]:
+        wind(o, [(x, y, n, op)])
+    return o, (gx, gy), []
+
+
+def doll(o, cx, base, h, ref, lid=0, tilt=0):
+    """A nesting doll: paper body, mint scarf, the flag as a round medallion.
+    `lid` lifts the top half by that many pixels (an opened doll)."""
+    def sil(dy=0):
+        b = base + dy
+        return (f"M{cx-0.21*h:.1f} {b:.1f} C{cx-0.36*h:.1f} {b-0.22*h:.1f} {cx-0.31*h:.1f} {b-0.6*h:.1f} {cx-0.16*h:.1f} {b-0.67*h:.1f} "
+                f"C{cx-0.27*h:.1f} {b-0.76*h:.1f} {cx-0.2*h:.1f} {b-h:.1f} {cx:.1f} {b-h:.1f} "
+                f"C{cx+0.2*h:.1f} {b-h:.1f} {cx+0.27*h:.1f} {b-0.76*h:.1f} {cx+0.16*h:.1f} {b-0.67*h:.1f} "
+                f"C{cx+0.31*h:.1f} {b-0.6*h:.1f} {cx+0.36*h:.1f} {b-0.22*h:.1f} {cx+0.21*h:.1f} {b:.1f} Z")
+    uid = f"d{int(cx)}{int(h)}"
+    cut = base - 0.5 * h
+    o.append(f'<clipPath id="{uid}b"><rect x="{cx-h}" y="{cut:.1f}" width="{2*h}" height="{h}"/></clipPath>'
+             f'<clipPath id="{uid}t"><rect x="{cx-h}" y="{base-2*h:.1f}" width="{2*h}" height="{1.5*h:.1f}"/></clipPath>'
+             f'<clipPath id="{uid}m"><circle cx="{cx:.1f}" cy="{base-0.26*h:.1f}" r="{0.15*h:.1f}"/></clipPath>')
+    # bottom half with the medallion
+    o.append(f'<g clip-path="url(#{uid}b)"><path d="{sil()}" fill="{C["paper"]}"/>'
+             f'<path d="{sil()}" fill="{C["sage"]}" opacity="0.28" transform="translate({0.2*h:.1f},0)" clip-path="url(#{uid}b)"/></g>')
+    r = 0.15 * h
+    sc = 2 * r * 1.02 / BH
+    o.append(f'<circle cx="{cx:.1f}" cy="{base-0.26*h:.1f}" r="{r+0.022*h:.1f}" fill="{C["mid"]}"/>'
+             f'<g clip-path="url(#{uid}m)"><use href="#{ref}" transform="translate({cx-BW*sc/2:.1f},{base-0.26*h-BH*sc/2:.1f}) scale({sc:.4f})"/></g>')
+    if lid:   # light inside the opened doll
+        o.append(f'<ellipse cx="{cx:.1f}" cy="{cut:.1f}" rx="{0.3*h:.1f}" ry="{0.045*h:.1f}" fill="{C["mid"]}"/>')
+        o.append(f'<path d="M{cx-0.27*h:.1f} {cut:.1f} L{cx-0.5*h:.1f} {cut-lid-0.2*h:.1f} H{cx+0.5*h:.1f} L{cx+0.27*h:.1f} {cut:.1f} Z" fill="{C["paper"]}" opacity="0.2"/>')
+    # top half: head, face, scarf
+    g = f'<g transform="translate(0,{-lid}) rotate({tilt} {cx+0.3*h:.1f} {cut:.1f})" clip-path="url(#{uid}t)">'
+    g += f'<path d="{sil()}" fill="{C["paper"]}"/>'
+    g += f'<path d="M{cx-0.3*h:.1f} {cut-0.02*h:.1f} Q{cx:.1f} {cut-0.12*h:.1f} {cx+0.3*h:.1f} {cut-0.02*h:.1f} V{cut:.1f} H{cx-0.3*h:.1f} Z" fill="{C["mint"]}"/>'
+    g += f'<circle cx="{cx:.1f}" cy="{base-0.8*h:.1f}" r="{0.13*h:.1f}" fill="{C["mid"]}"/>'
+    g += f'<circle cx="{cx-0.05*h:.1f}" cy="{base-0.81*h:.1f}" r="{max(1.6, 0.016*h):.1f}" fill="{C["paper"]}"/><circle cx="{cx+0.05*h:.1f}" cy="{base-0.81*h:.1f}" r="{max(1.6, 0.016*h):.1f}" fill="{C["paper"]}"/>'
+    g += f'<path d="M{cx-0.04*h:.1f} {base-0.755*h:.1f} Q{cx:.1f} {base-0.73*h:.1f} {cx+0.04*h:.1f} {base-0.755*h:.1f}" fill="none" stroke="{C["paper"]}" stroke-width="{max(1.4, 0.012*h):.1f}" stroke-linecap="round"/>'
+    g += f'<path d="M{cx-0.19*h:.1f} {base-0.66*h:.1f} Q{cx:.1f} {base-0.6*h:.1f} {cx+0.19*h:.1f} {base-0.66*h:.1f} L{cx+0.17*h:.1f} {base-0.61*h:.1f} Q{cx:.1f} {base-0.55*h:.1f} {cx-0.17*h:.1f} {base-0.61*h:.1f} Z" fill="{C["mint"]}"/>'
+    o.append(g + '</g>')
+
+
+def variant_4b():
+    """Nesting dolls. The small dolls on each side match and each holds a spark; the biggest
+    EU doll is open and full of light, the biggest UK doll is shut with a cloud over its head."""
+    gx, gy = W / 2, 300
+    o = backdrop(gx, gy)
+    base = 668
+    o.append(rect(0, base, W, H - base, C["deep"], 0.6))
+    o.append(f'<path d="M70 {base} H{W-70}" stroke="{C["mint"]}" stroke-opacity="0.6" stroke-width="2.5"/>')
+    o.append(rect(70, base + 34, W - 140, 60, "url(#hatch)", 0.08))
+    sizes = [(360, 92), (448, 150), (566, 236)]          # (centre x on the UK side, height); the EU side mirrors
+    for i, (cx, h) in enumerate(sizes):
+        for side, ref in (("L", "uk-flat"), ("R", "eu-flat")):
+            x = cx if side == "L" else W - cx
+            o.append(f'<ellipse cx="{x}" cy="{base+4}" rx="{0.3*h:.1f}" ry="6" fill="{C["deep"]}" opacity="0.6"/>')
+            if i < 2:
+                doll(o, x, base, h, ref)
+                for k in range(i + 1):          # the same sparks over the matching dolls
+                    o.append(sparkle(x - 12 * i + k * 26, base - h - 26 - (k % 2) * 14, 10 + 2 * i, C["paper"]))
+    # the big UK doll: shut, with a cloud over its head and the one terracotta mark
+    doll(o, 648, base, 372, "uk-flat")
+    fog(o, [(540, 246, 190, 30, C["mint"], 0.94), (580, 280, 180, 30, C["paper"], 0.92), (520, 312, 170, 28, C["mint"], 0.92), (610, 222, 110, 26, C["paper"], 0.9)])
+    o.append(f'<text x="560" y="214" text-anchor="middle" font-size="54" font-weight="700" font-family="Georgia, serif" fill="{C["warm"]}">?</text>')
+    for sx, sy, r in [(700, 250, 10), (742, 300, 8)]:
+        o.append(sparkle(sx, sy, r, C["paper"], 0.9))
+    # the big EU doll: open, light and sparks pouring out
+    doll(o, W - 648, base, 372, "eu-flat", lid=70, tilt=9)
+    for sx, sy, r in [(770, 330, 12), (800, 262, 18), (846, 300, 10), (880, 236, 14), (760, 214, 9), (838, 190, 22), (900, 304, 9), (792, 150, 11), (886, 150, 13), (744, 280, 7), (850, 110, 8)]:
+        o.append(sparkle(sx, sy, r, C["paper"]))
+    o.append(f'<circle cx="150" cy="130" r="34" fill="{C["mint"]}" opacity="0.26"/><circle cx="163" cy="121" r="30" fill="{C["ground"]}" opacity="0.92"/>')
+    return o, (gx, gy), []
+
+
+def variant_4c():
+    """Constellations. Two stargazers on facing shores; the Union Flag's crosses and the ring of
+    twelve stars are drawn in the sky. The small stars are alike; a cloud hides the UK's brightest."""
+    gx, gy = W / 2, 300
+    o = backdrop(gx, gy)
+    rr = random.Random(5)
+    for _ in range(70):
+        o.append(f'<circle cx="{rr.uniform(30, W-30):.0f}" cy="{rr.uniform(30, 520):.0f}" r="{rr.choice([1.2, 1.6, 2.2]):.1f}" fill="{C["mint"]}" opacity="{rr.uniform(0.2, 0.55):.2f}"/>')
+    # UK: the flag's geometry as a constellation
+    ux, uy, uw, uh = 344, 150, 320, 192
+    P = lambda a, b: (ux + a * uw, uy + b * uh)
+    lines = [((0, 0), (1, 0)), ((1, 0), (1, 1)), ((1, 1), (0, 1)), ((0, 1), (0, 0)), ((0, 0), (1, 1)), ((1, 0), (0, 1)), ((.5, 0), (.5, 1)), ((0, .5), (1, .5))]
+    for a, b in lines:
+        (x1, y1), (x2, y2) = P(*a), P(*b)
+        o.append(f'<path d="M{x1:.0f} {y1:.0f} L{x2:.0f} {y2:.0f}" stroke="{C["mint"]}" stroke-opacity="0.6" stroke-width="1.8" stroke-dasharray="2 7" stroke-linecap="round"/>')
+    small_uk = [(0, 1), (.5, 1), (1, 1), (0, .5), (1, .5), (.25, .75), (.75, .75), (.25, .25), (.75, .25)]
+    big_uk = [(0, 0), (.5, 0), (1, 0), (.5, .5)]
+    for a, b in small_uk:
+        x, y = P(a, b); o.append(sparkle(x, y, 9, C["paper"]))
+    for a, b in big_uk:
+        x, y = P(a, b); o.append(sparkle(x, y, 24, C["paper"], 0.5))
+    fog(o, [(300, 122, 260, 30, C["mint"], 0.93), (372, 154, 330, 32, C["paper"], 0.9), (318, 190, 250, 28, C["mint"], 0.9), (430, 222, 200, 26, C["paper"], 0.86), (560, 126, 150, 24, C["mint"], 0.8)])
+    o.append(f'<text x="676" y="118" text-anchor="middle" font-size="50" font-weight="700" font-family="Georgia, serif" fill="{C["warm"]}">?</text>')
+    # EU: the ring of twelve
+    ex, ey, er = 952, 246, 112
+    o.append(f'<circle cx="{ex}" cy="{ey}" r="{er}" fill="none" stroke="{C["mint"]}" stroke-opacity="0.6" stroke-width="1.8" stroke-dasharray="2 7" stroke-linecap="round"/>')
+    for k in range(12):
+        a = k * math.pi / 6
+        x, y = ex + er * math.sin(a), ey - er * math.cos(a)
+        if k in (11, 0, 1, 2):
+            o.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="30" fill="{C["paper"]}" opacity="0.12"/>' + sparkle(round(x), round(y), 24, C["paper"]))
+        else:
+            o.append(sparkle(round(x), round(y), 9, C["paper"]))
+    # two shores, water between, a stargazer and a small flag on each
+    o.append(wave_band(690, C["deep"], 1, 5, 70))
+    for side in ("L", "R"):
+        m = (lambda x: x) if side == "L" else (lambda x: W - x)
+        o.append(f'<path d="M{m(0)} {H} V640 Q{m(300)} 560 {m(560)} 640 Q{m(640)} 668 {m(676)} {H} Z" fill="{C["mid2"]}"/>')
+        o.append(f'<path d="M{m(0)} 640 Q{m(300)} 560 {m(560)} 640 Q{m(640)} 668 {m(676)} {H}" fill="none" stroke="{C["sage"]}" stroke-width="3"/>')
+        px = m(470)
+        o.append(person(px, 618, 2.0, C["paper"]))
+        tx, d = m(505), (1 if side == "L" else -1)
+        o.append(f'<path d="M{tx} 618 L{tx-d*10} 588 L{tx+d*10} 618 M{tx-d*10} 588 L{tx-d*18} 618" stroke="{C["mint"]}" stroke-width="2.6" fill="none" stroke-linecap="round"/>')
+        o.append(f'<path d="M{tx-d*26} 596 L{tx+d*22} 566" stroke="{C["paper"]}" stroke-width="9" stroke-linecap="round"/>')
+        fx = m(400) if side == "L" else m(400) - 46
+        o.append(pennant("uk-flat" if side == "L" else "eu-flat", fx if side == "L" else m(400), 604, 0.15))
+    for k, y in enumerate([720, 750, 784]):
+        o.append(f'<path d="M{640-k*10} {y} ' + 'q7 -5 14 0 t14 0 ' * (6 + k) + f'" fill="none" stroke="{C["mint"]}" stroke-opacity="{0.4-k*0.08:.2f}" stroke-width="1.8"/>')
+    return o, (gx, gy), []
+
+
 def build(variant, stem):
-    o, (gx, gy), _ = {"a": variant_a, "b": variant_b, "c": variant_c, "3a": variant_3a, "3b": variant_3b}[variant]()
+    o, (gx, gy), _ = {"a": variant_a, "b": variant_b, "c": variant_c, "3a": variant_3a, "3b": variant_3b, "4a": variant_4a, "4b": variant_4b, "4c": variant_4c}[variant]()
     defs = f'''<defs>
 <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="{H}">
 <stop offset="0" stop-color="{C["ground"]}"/><stop offset="1" stop-color="{C["deep"]}"/></linearGradient>
@@ -518,6 +705,6 @@ def build(variant, stem):
 if __name__ == "__main__":
     if len(sys.argv) > 1:
         v = sys.argv[1]
-        build(v, f"cover_concept_v{v}" if v[0] == "3" else f"cover_concept_v2{v}")
+        build(v, f"cover_concept_v{v}" if v[0] in "34" else f"cover_concept_v2{v}")
     else:
         build(CHOSEN, "cover_concept")

@@ -1,4 +1,4 @@
-# UK and EU firms report similar rates of AI use. The gap widens with firm size.
+# The AI gap between UK and EU firms is a big-firm story
 
 *Data and code: [github.com/vahid-ahmadi/uk-eu-firm-ai-adoption](https://github.com/vahid-ahmadi/uk-eu-firm-ai-adoption)*
 
