@@ -1,0 +1,6 @@
+[project]
+name = "uk-eu-firm-ai-adoption"
+version = "0.1.0"
+description = "UK vs EU firms' AI use: ONS BICS against Eurostat's ICT usage in enterprises survey"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "openpyxl>=3.1", "matplotlib>=3.9", "requests>=2.32"]
