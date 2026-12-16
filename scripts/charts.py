@@ -120,75 +120,87 @@ foot(fig, "EU countries: 2026 survey (first months of the year). UK: ONS wave 15
 fig.savefig(OUT / "3_uk_among_eu.png"); plt.close(fig)
 print("charts written")
 
-# 4. Official statistics beyond Europe (latest available, different surveys)
+# 4. Official statistics beyond the EU (latest available, different surveys)
 o = pd.read_csv(P / "oecd_ict_business_ai.csv")
 o10 = o[(o.activity == "_T") & (o["size"] == "S_GE10")].dropna(subset=["value"])
 latest = o10.sort_values("year").groupby("geo").tail(1).set_index("geo")
 nat = pd.read_csv(ROOT / "data" / "national_surveys.csv")
 tr = e_any[(e_any.geo == "TR") & (e_any.sizeclas == "GE10")].sort_values("year").iloc[-1]
+yr = lambda g: str(int(latest.loc[g, "year"]))
 rows4 = [
-    ("EU-27", eu26["GE10"], "2026", "model"),
-    ("UK", w.loc["All size bands excluding 0 - 9", "use"] * 100, "Mar 2026", "uk"),
-    ("Korea", latest.loc["KOR", "value"], str(int(latest.loc["KOR", "year"])), "model"),
-    ("Brazil", latest.loc["BRA", "value"], str(int(latest.loc["BRA", "year"])), "model"),
-    ("Türkiye", tr.value, str(int(tr.year)), "model"),
-    ("Japan", latest.loc["JPN", "value"], str(int(latest.loc["JPN", "year"])), "model"),
-    ("United States", nat.loc[nat.country == "United States", "value"].iloc[0], "May 2026", "national"),
-    ("Canada", nat.loc[nat.country == "Canada", "value"].iloc[0], "Q2 2026", "national"),
-    ("Australia", nat.loc[nat.country == "Australia", "value"].iloc[0], "2024–25", "national"),
+    ("EU-27", f"{eu26['GE10']:.1f}%  (2026)", eu26["GE10"], "eurostat"),
+    ("Türkiye", f"{tr.value:.1f}%  ({int(tr.year)})", tr.value, "eurostat"),
+    ("UK, 10+ employees", f"{w.loc['All size bands excluding 0 - 9', 'use'] * 100:.1f}%  (Mar 2026)", w.loc["All size bands excluding 0 - 9", "use"] * 100, "uk"),
+    ("Korea", f"{latest.loc['KOR', 'value']:.1f}%  ({yr('KOR')}; series break 2022)", latest.loc["KOR", "value"], "oecd"),
+    ("Brazil", f"{latest.loc['BRA', 'value']:.1f}%  ({yr('BRA')})", latest.loc["BRA", "value"], "oecd"),
+    ("Japan", f"{latest.loc['JPN', 'value']:.1f}%  ({yr('JPN')})", latest.loc["JPN", "value"], "oecd"),
+    ("UK, all sizes", f"{w.loc['All businesses', 'use'] * 100:.1f}%  (Mar 2026)" if "All businesses" in w.index else "25.9%  (Mar 2026)", w.loc["All businesses", "use"] * 100 if "All businesses" in w.index else 25.9, "uk_all"),
+    ("United States", f"{nat.loc[nat.country == 'United States', 'value'].iloc[0]:.1f}%  (May 2026)", nat.loc[nat.country == "United States", "value"].iloc[0], "national"),
+    ("Canada", f"{nat.loc[nat.country == 'Canada', 'value'].iloc[0]:.1f}%  (Apr–May 2026)", nat.loc[nat.country == "Canada", "value"].iloc[0], "national"),
+    ("Australia", "about 12%  (2024–25)", nat.loc[nat.country == "Australia", "value"].iloc[0], "national"),
 ]
-fig, ax = plt.subplots(figsize=(8, 5.6))
-fig.subplots_adjust(top=0.74, bottom=0.24, left=0.24, right=0.95)
-colors = {"model": EU, "uk": UK, "national": "#8a8a8a"}
-markers = {"model": "D", "uk": "o", "national": "s"}
-for i, (lab, v, yr, kind) in enumerate(rows4):
+STY = {"eurostat": ("D", EU, EU), "oecd": ("^", "white", EU), "uk": ("o", UK, UK), "uk_all": ("o", "white", UK), "national": ("s", "#8a8a8a", "#8a8a8a")}
+fig, ax = plt.subplots(figsize=(8, 6.2))
+fig.subplots_adjust(top=0.72, bottom=0.22, left=0.24, right=0.95)
+for i, (lab, txt, v, kind) in enumerate(rows4):
     y = len(rows4) - 1 - i
+    m, fc, ec = STY[kind]
     ax.plot([0, v], [y, y], color=GRID, lw=1.2, zorder=1)
-    ax.scatter([v], [y], s=80, marker=markers[kind], color=colors[kind], edgecolor="white", linewidth=1.2, zorder=3)
-    ax.text(v + 1, y, f"{v:.1f}%  ({yr})", va="center", fontsize=9, color=INK)
+    ax.scatter([v], [y], s=80, marker=m, facecolor=fc, edgecolor=ec, linewidth=1.6, zorder=3)
+    ax.text(v + 1, y, txt, va="center", fontsize=9, color=INK)
 ax.set_yticks(range(len(rows4))); ax.set_yticklabels([r[0] for r in rows4][::-1])
-ax.set_xlim(0, 45); ax.grid(axis="y", visible=False); ax.tick_params(axis="y", length=0)
+ax.axhline(3.5, color=GRID, lw=0.8); ax.axhline(6.5, color=GRID, lw=0.8)
+ax.set_xlim(0, 50); ax.grid(axis="y", visible=False); ax.tick_params(axis="y", length=0)
 ax.set_xlabel("% of firms using AI (definitions differ by survey)")
-ax.scatter([], [], marker="D", color=EU, label="Eurostat/OECD model survey, firms with 10+ employees")
-ax.scatter([], [], marker="o", color=UK, label="UK, ONS, firms with 10+ employees")
-ax.scatter([], [], marker="s", color="#8a8a8a", label="National survey, all employer firms")
-ax.legend(loc="upper left", bbox_to_anchor=(-0.32, 1.19), ncol=2, frameon=False, fontsize=8.5, handletextpad=0.3, columnspacing=1)
-title(fig, "Outside Europe, official figures are older or not comparable",
+for kind, lab in [("eurostat", "Eurostat survey, 10+ employees"), ("oecd", "National survey compiled by OECD, 10+ employees"),
+                  ("uk", "UK, ONS, 10+ employees"), ("uk_all", "UK, ONS, all firm sizes"), ("national", "National survey, all employer firms")]:
+    m, fc, ec = STY[kind]
+    ax.scatter([], [], marker=m, facecolor=fc, edgecolor=ec, linewidth=1.6, label=lab)
+ax.legend(loc="upper left", bbox_to_anchor=(-0.32, 1.25), ncol=2, frameon=False, fontsize=8.5, handletextpad=0.3, columnspacing=1)
+title(fig, "Official figures outside the EU are older or measured differently",
       "Latest official share of firms using AI, by country. Not a ranking: years, firm coverage and questions differ.")
 fig.text(0.01, 0.015,
-         "US: Census BTOS, any business function, past two weeks. Canada: Statistics Canada CSBC, to produce goods or services, past 12 months.\n"
-         "Australia: ABS Business Characteristics Survey, all employing businesses. Korea, Brazil, Japan: OECD ICT Access and Usage by Businesses\n"
-         "(latest year available). Türkiye and EU-27: Eurostat isoc_e_aits. UK: ONS BICS wave 153. The US, Canada and Australia include firms with\n"
-         "fewer than 10 employees, which lowers their figures.", fontsize=8, color=INK2, va="bottom")
+         "US: Census BTOS, any business function, past two weeks. Canada: Statistics Canada CSBC, to produce goods or deliver services, past 12 months.\n"
+         "Australia: ABS Business Characteristics Survey, all employing businesses. Korea, Brazil, Japan: OECD ICT Access and Usage by Businesses,\n"
+         "latest year available; the Korean series jumps from 3% (2021) to 28% (2022). Türkiye and EU-27: Eurostat isoc_e_aits. UK: ONS BICS wave 153.\n"
+         "The US, Canadian and Australian surveys include firms with fewer than 10 employees; the nearer UK figure for them is the all-sizes one.", fontsize=8, color=INK2, va="bottom")
 fig.savefig(OUT / "4_beyond_europe_official.png"); plt.close(fig)
 
-# 5. Harmonised executive survey, mid-2026
-x = pd.read_csv(ROOT / "data" / "executive_survey.csv").sort_values("any_ai")
-fig, ax = plt.subplots(figsize=(8, 4.8))
-fig.subplots_adjust(top=0.78, bottom=0.24, left=0.17, right=0.95)
-cols = [UK if c == "UK" else "#9aa7b4" for c in x.country]
-hatch = ["//" if wgt == "equal-weighted" else "" for wgt in x.weighting]
-bars = ax.barh(x.country, x.any_ai, color=cols, height=0.66)
-for b_, h in zip(bars, hatch):
-    if h:
-        b_.set_hatch(h); b_.set_edgecolor("white")
-for y, (v, n) in enumerate(zip(x.any_ai, x.responses)):
-    ax.text(v + 1, y, f"{v:.0f}%", va="center", fontsize=9, color=INK)
+# 5. Executive survey, seven countries, mid-2026 (grouped by weighting)
+x = pd.read_csv(ROOT / "data" / "executive_survey.csv")
+x["grp"] = (x.weighting == "equal-weighted").astype(int)
+x = x.sort_values(["grp", "any_ai"], ascending=[False, True]).reset_index(drop=True)
+ys, y = [], 0
+for i, g in enumerate(x.grp):
+    if i and g != x.grp[i - 1]:
+        y += 0.7
+    ys.append(y); y += 1
+fig, ax = plt.subplots(figsize=(8, 5.0))
+fig.subplots_adjust(top=0.72, bottom=0.25, left=0.17, right=0.95)
+GREY = "#7f8c99"
+for yy, (c, v, g) in zip(ys, zip(x.country, x.any_ai, x.grp)):
+    b_ = ax.barh(yy, v, color=GREY if not g else "white", edgecolor=GREY, hatch="///" if g else None, height=0.66, linewidth=1)
+    ax.text(v + 1, yy, f"{v:.0f}%", va="center", fontsize=9, color=INK)
+ax.set_yticks(ys); ax.set_yticklabels(x.country)
 ax.set_xlim(0, 105); ax.grid(axis="y", visible=False); ax.tick_params(axis="y", length=0)
-ax.set_xlabel("% of firms using at least one AI technology (senior executives' answers)")
-title(fig, "On one shared question, UK firms are near the top",
-      "Survey of senior executives in seven G20 countries, May–July 2026, same AI question everywhere.")
+ax.set_xlabel("% using at least one AI technology (senior executives' answers; weighting differs, see note)")
+from matplotlib.patches import Patch
+ax.legend(handles=[Patch(facecolor=GREY, edgecolor=GREY, label="Weighted by employment"),
+                   Patch(facecolor="white", edgecolor=GREY, hatch="///", label="Each firm counts equally")],
+          loc="upper left", bbox_to_anchor=(-0.2, 1.13), ncol=2, frameon=False, fontsize=8.5)
+title(fig, "Executive panels: same question, different weighting",
+      "Senior executives in seven countries, May–July 2026. Solid and hatched bars are weighted differently\nand cannot be ranked against each other.")
 fig.text(0.01, 0.015,
          "Source: Yotzov, Bloom, Bunn, Thwaites et al. (2026), 'Firm Data on AI', NBER WP 34836, dashboard data (Oct 2026), firm-data-ai.com.\n"
-         "Solid bars are employment-weighted (US, UK, Germany, Mexico); hatched bars are equal-weighted (Canada, Australia, South Africa),\n"
-         "which gives lower figures because small firms use AI less. South Africa: 101 responses. Executive panels report far higher use\n"
-         "than official surveys: the UK panel gives 88% against 35% in the ONS survey (10+ firms, June 2026).", fontsize=8, color=INK2, va="bottom")
+         "Panels: US Survey of Business Uncertainty, UK Decision Maker Panel, Bundesbank Online Panel, Mexico EMAER, Canada Business Leaders' Pulse,\n"
+         "Australia BOSS, South Africa inflation expectations survey (101 responses). Panels are not representative samples of each country's firms.\n"
+         "The UK panel gives 88% (employment-weighted); the ONS gives 35% of firms with 10+ employees and 49% of those with 250+ (June 2026).", fontsize=8, color=INK2, va="bottom")
 fig.savefig(OUT / "5_executive_survey_g20.png"); plt.close(fig)
 
 # 6. Sectors: UK (all firm sizes, March 2026) vs EU-27 (10+, 2026)
 ind = pd.read_csv(P / "eurostat_ai_by_industry.csv")
 ei = ind[(ind.geo == "EU27_2020") & (ind.year == 2026) & (ind.sizeclas == "GE10")].set_index("nace_r2_1").value
-SECT = [  # label, ONS industry, Eurostat NACE Rev. 2.1 code(s)
+SECT = [  # label, ONS industry (SIC 2007), Eurostat NACE Rev. 2.1 code(s)
     ("Information and communication", "Information and communication", ["J", "K"]),
     ("Professional, scientific, technical", "Professional, scientific and technical activities", ["N"]),
     ("Real estate", "Real estate activities", ["M"]),
@@ -203,12 +215,13 @@ srows = []
 for lab, ons, codes in SECT:
     vals = [ei[c] for c in codes]
     srows.append((lab, w.loc[ons, "use"] * 100, min(vals), max(vals)))
+srows.sort(key=lambda r: -r[1])
 pd.DataFrame(srows, columns=["sector", "uk_all_sizes_mar2026", "eu27_10plus_2026_low", "eu27_10plus_2026_high"]).to_csv(P / "sector_comparison.csv", index=False)
 fig, ax = plt.subplots(figsize=(8, 5.8))
 fig.subplots_adjust(top=0.80, bottom=0.22, left=0.30, right=0.95)
 for i, (lab, u, lo, hi) in enumerate(srows):
     y = len(srows) - 1 - i
-    ax.plot([u, hi], [y, y], color=GRID, lw=5, solid_capstyle="round", zorder=1)
+    ax.plot([0, 90], [y, y], color=GRID, lw=0.6, zorder=0)
     if hi > lo:
         ax.plot([lo, hi], [y, y], color=EU, lw=2.5, zorder=2)
     ax.scatter([u], [y], s=80, color=UK, edgecolor="white", linewidth=1.2, zorder=3)
@@ -222,9 +235,9 @@ ax.scatter([], [], s=70, color=UK, label="UK, all firm sizes, March 2026 (ONS)")
 ax.scatter([], [], s=60, marker="D", color=EU, label="EU-27, firms with 10+ employees, 2026 (Eurostat)")
 ax.legend(loc="upper left", bbox_to_anchor=(-0.42, 1.12), ncol=2, frameon=False, fontsize=8.5, handletextpad=0.3)
 title(fig, "The same sectors lead and trail on both sides",
-      "Sectors sorted by UK use. UK levels are lower partly because they include firms with fewer than 10 employees.")
-fig.text(0.01, 0.015, "UK sector figures include micro firms (0–9 employees); for all sectors combined the UK figure is 25.9% for all sizes and 32.1% for 10+.\n"
-         "Information and communication spans two Eurostat sections under NACE Rev. 2.1 (J publishing/broadcasting, K telecoms/IT), shown as a range.\n"
-         "Sources: ONS Business Insights and Conditions Survey (wave 153); Eurostat isoc_e_aitn (15 Dec 2026).", fontsize=8, color=INK2, va="bottom")
+      "UK figures include firms with fewer than 10 employees, EU figures do not, so levels are not comparable.")
+fig.text(0.01, 0.015, "Sorted by UK value. For all sectors combined the UK figure is 25.9% for all sizes and 32.1% for 10+. Information and communication\n"
+         "spans two Eurostat sections under NACE Rev. 2.1 (J publishing/broadcasting, K telecoms/IT), shown as a range. Wholesale and retail: the EU\n"
+         "figure excludes motor vehicle repair. Sources: ONS Business Insights and Conditions Survey (wave 153); Eurostat isoc_e_aitn (15 Dec 2026).", fontsize=8, color=INK2, va="bottom")
 fig.savefig(OUT / "6_sectors.png"); plt.close(fig)
 print("charts 4-6 written")
