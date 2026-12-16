@@ -1,0 +1,8 @@
+country,survey,fieldwork,responses,any_ai,weighting
+US,US Survey of Business Uncertainty (Atlanta Fed),Jun 2026,1012,94.9,employment-weighted
+UK,UK Decision Maker Panel (Bank of England),May-Jul 2026,1964,87.9,employment-weighted
+Canada,Canada Business Leaders' Pulse (Bank of Canada),May-Jun 2026,872,81.9,equal-weighted
+Germany,Bundesbank Online Panel - Firms,Jul 2026,2303,77.9,employment-weighted
+Australia,Business Outlook Scenarios Survey,Jun 2026,908,68.4,equal-weighted
+Mexico,Monthly Survey on Regional Economic Activity (EMAER),Jun 2026,1719,63.7,employment-weighted
+South Africa,Quarterly inflation expectations survey,May 2026,101,56.4,equal-weighted

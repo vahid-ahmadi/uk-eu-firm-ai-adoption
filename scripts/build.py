@@ -11,8 +11,8 @@ RAW, OUT = ROOT / "data" / "raw", ROOT / "data" / "processed"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
-def eurostat() -> pd.DataFrame:
-    d = json.loads((RAW / "eurostat_isoc_e_aits.json").read_text())
+def eurostat(name: str = "eurostat_isoc_e_aits.json") -> pd.DataFrame:
+    d = json.loads((RAW / name).read_text())
     dims = d["id"]
     cats = {k: sorted(d["dimension"][k]["category"]["index"].items(), key=lambda kv: kv[1]) for k in dims}
     labels = {k: d["dimension"][k]["category"].get("label", {}) for k in dims}
@@ -31,6 +31,8 @@ def eurostat() -> pd.DataFrame:
         rows.append(rec)
     df = pd.DataFrame(rows)
     df["geo_label"] = df["geo"].map(labels["geo"])
+    if "nace_r2_1" in df:
+        df["nace_label"] = df["nace_r2_1"].map(labels["nace_r2_1"])
     df = df[(df["unit"] == "PC_ENT")].drop(columns=["freq", "unit"])
     df["year"] = df["time"].astype(int)
     return df.drop(columns="time")
@@ -61,7 +63,17 @@ def bics() -> pd.DataFrame:
     return df
 
 
+def oecd() -> pd.DataFrame:
+    d = pd.read_csv(RAW / "oecd_ict_business_ai.csv", low_memory=False)
+    d = d[["REF_AREA", "Reference area", "ACTIVITY", "Economic activity", "SIZE_CLASS", "TIME_PERIOD", "OBS_VALUE"]]
+    return d.rename(columns={"REF_AREA": "geo", "Reference area": "geo_label", "ACTIVITY": "activity",
+                             "Economic activity": "activity_label", "SIZE_CLASS": "size", "TIME_PERIOD": "year",
+                             "OBS_VALUE": "value"})
+
+
 if __name__ == "__main__":
+    eurostat("eurostat_isoc_e_aitn.json").query("ai_tech == 'ANY'").to_csv(OUT / "eurostat_ai_by_industry.csv", index=False)
+    oecd().to_csv(OUT / "oecd_ict_business_ai.csv", index=False)
     e = eurostat()
     e.to_csv(OUT / "eurostat_ai_by_tech_size.csv", index=False)
     b = bics()

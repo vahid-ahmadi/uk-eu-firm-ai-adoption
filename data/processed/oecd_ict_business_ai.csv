@@ -1,0 +1,1801 @@
+geo,geo_label,activity,activity_label,size,year,value
+BGR,Bulgaria,L,Real estate activities,S_GE10,2023,0.0
+ROU,Romania,L,Real estate activities,S_GE10,2023,0.0
+AUS,Australia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2022,6.79
+AUS,Australia,I,Accommodation and food service activities,S_GE10,2022,0.96
+AUS,Australia,_T,Total - all activities,S_GE10,2022,3.39
+AUS,Australia,C,Manufacturing,S_GE10,2022,5.1
+AUS,Australia,F,Construction,S_GE10,2022,0.06
+AUS,Australia,M,"Professional, scientific and technical activities",S_GE10,2022,1.3
+AUS,Australia,N,Administrative and support service activities,S_GE10,2022,1.99
+AUS,Australia,H,Transportation and storage,S_GE10,2022,0.6
+AUS,Australia,K,Financial and insurance activities,S_GE10,2022,1.97
+AUS,Australia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2022,2.66
+NZL,New Zealand,I,Accommodation and food service activities,S_GE10,2022,5.725562674
+NZL,New Zealand,H,Transportation and storage,S_GE10,2022,9.472356616
+NZL,New Zealand,J,Information and communication,S_GE10,2022,20.31207702
+NZL,New Zealand,K,Financial and insurance activities,S_GE10,2022,18.7337582
+NZL,New Zealand,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2022,7.84388154
+NZL,New Zealand,N,Administrative and support service activities,S_GE10,2022,9.442647086
+NZL,New Zealand,C,Manufacturing,S_GE10,2022,7.773588021
+NZL,New Zealand,F,Construction,S_GE10,2022,4.552717289
+NZL,New Zealand,_T,Total - all activities,S_GE10,2022,9.023666707
+NZL,New Zealand,M,"Professional, scientific and technical activities",S_GE10,2022,19.21179771
+NZL,New Zealand,L,Real estate activities,S_GE10,2022,16.17114745
+NZL,New Zealand,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2022,9.510613128
+AUT,Austria,J,Information and communication,S_GE10,2024,60.7377
+BEL,Belgium,J,Information and communication,S_GE10,2024,64.1195
+CZE,Czechia,J,Information and communication,S_GE10,2024,46.4867
+DNK,Denmark,J,Information and communication,S_GE10,2024,68.2959
+EST,Estonia,J,Information and communication,S_GE10,2024,44.2802
+FIN,Finland,J,Information and communication,S_GE10,2024,66.42949999999999
+FRA,France,J,Information and communication,S_GE10,2024,41.7646
+DEU,Germany,J,Information and communication,S_GE10,2024,60.5248
+GRC,Greece,J,Information and communication,S_GE10,2024,25.6324
+HUN,Hungary,J,Information and communication,S_GE10,2024,32.8801
+IRL,Ireland,J,Information and communication,S_GE10,2024,49.0668
+ITA,Italy,J,Information and communication,S_GE10,2024,34.5975
+KOR,Korea,J,Information and communication,S_GE10,2024,55.98
+LVA,Latvia,J,Information and communication,S_GE10,2024,37.379
+LTU,Lithuania,J,Information and communication,S_GE10,2024,45.9044
+LUX,Luxembourg,J,Information and communication,S_GE10,2024,48.689
+NLD,Netherlands,J,Information and communication,S_GE10,2024,58.027300000000004
+NOR,Norway,J,Information and communication,S_GE10,2024,62.7075
+POL,Poland,J,Information and communication,S_GE10,2024,32.6318
+PRT,Portugal,J,Information and communication,S_GE10,2024,52.45140000000001
+SVK,Slovak Republic,J,Information and communication,S_GE10,2024,29.1913
+SVN,Slovenia,J,Information and communication,S_GE10,2024,52.9429
+ESP,Spain,J,Information and communication,S_GE10,2024,46.5709
+SWE,Sweden,J,Information and communication,S_GE10,2024,67.5639
+TUR,Türkiye,J,Information and communication,S_GE10,2024,35.4628
+EU27,European Union (27 countries),J,Information and communication,S_GE10,2024,48.7173
+BRA,Brazil,J,Information and communication,S_GE10,2024,38.24
+BGR,Bulgaria,J,Information and communication,S_GE10,2024,33.9207
+HRV,Croatia,J,Information and communication,S_GE10,2024,56.932300000000005
+ROU,Romania,J,Information and communication,S_GE10,2024,15.690000000000001
+AUT,Austria,M,"Professional, scientific and technical activities",S_GE10,2024,39.5912
+BEL,Belgium,M,"Professional, scientific and technical activities",S_GE10,2024,42.9245
+CZE,Czechia,M,"Professional, scientific and technical activities",S_GE10,2024,22.0919
+DNK,Denmark,M,"Professional, scientific and technical activities",S_GE10,2024,44.9037
+EST,Estonia,M,"Professional, scientific and technical activities",S_GE10,2024,36.431999999999995
+FIN,Finland,M,"Professional, scientific and technical activities",S_GE10,2024,48.4581
+FRA,France,M,"Professional, scientific and technical activities",S_GE10,2024,17.4743
+DEU,Germany,M,"Professional, scientific and technical activities",S_GE10,2024,42.2881
+GRC,Greece,M,"Professional, scientific and technical activities",S_GE10,2024,21.018
+HUN,Hungary,M,"Professional, scientific and technical activities",S_GE10,2024,17.3008
+IRL,Ireland,M,"Professional, scientific and technical activities",S_GE10,2024,27.2549
+ITA,Italy,M,"Professional, scientific and technical activities",S_GE10,2024,19.5636
+KOR,Korea,M,"Professional, scientific and technical activities",S_GE10,2024,29.6
+LVA,Latvia,M,"Professional, scientific and technical activities",S_GE10,2024,23.4645
+LTU,Lithuania,M,"Professional, scientific and technical activities",S_GE10,2024,16.1538
+LUX,Luxembourg,M,"Professional, scientific and technical activities",S_GE10,2024,37.4894
+NLD,Netherlands,M,"Professional, scientific and technical activities",S_GE10,2024,39.7808
+NOR,Norway,M,"Professional, scientific and technical activities",S_GE10,2024,42.944900000000004
+POL,Poland,M,"Professional, scientific and technical activities",S_GE10,2024,14.4487
+SVK,Slovak Republic,M,"Professional, scientific and technical activities",S_GE10,2024,17.1248
+SVN,Slovenia,M,"Professional, scientific and technical activities",S_GE10,2024,30.3693
+ESP,Spain,M,"Professional, scientific and technical activities",S_GE10,2024,26.070300000000003
+SWE,Sweden,M,"Professional, scientific and technical activities",S_GE10,2024,53.7133
+TUR,Türkiye,M,"Professional, scientific and technical activities",S_GE10,2024,6.2215
+EU27,European Union (27 countries),M,"Professional, scientific and technical activities",S_GE10,2024,30.5336
+BRA,Brazil,M,"Professional, scientific and technical activities",S_GE10,2024,14.09
+BGR,Bulgaria,M,"Professional, scientific and technical activities",S_GE10,2024,14.1705
+HRV,Croatia,M,"Professional, scientific and technical activities",S_GE10,2024,17.2161
+ROU,Romania,M,"Professional, scientific and technical activities",S_GE10,2024,9.0581
+AUT,Austria,H,Transportation and storage,S_GE10,2024,13.476199999999999
+BEL,Belgium,H,Transportation and storage,S_GE10,2024,23.0271
+CZE,Czechia,H,Transportation and storage,S_GE10,2024,5.6512
+DNK,Denmark,H,Transportation and storage,S_GE10,2024,21.1027
+EST,Estonia,H,Transportation and storage,S_GE10,2024,10.1307
+FIN,Finland,H,Transportation and storage,S_GE10,2024,6.9506
+FRA,France,H,Transportation and storage,S_GE10,2024,5.2764
+DEU,Germany,H,Transportation and storage,S_GE10,2024,11.4763
+GRC,Greece,H,Transportation and storage,S_GE10,2024,11.644
+HUN,Hungary,H,Transportation and storage,S_GE10,2024,3.9474
+IRL,Ireland,H,Transportation and storage,S_GE10,2024,7.867100000000001
+ITA,Italy,H,Transportation and storage,S_GE10,2024,5.2392
+KOR,Korea,H,Transportation and storage,S_GE10,2024,25.07
+LVA,Latvia,H,Transportation and storage,S_GE10,2024,5.1902
+LTU,Lithuania,H,Transportation and storage,S_GE10,2024,4.955699999999999
+LUX,Luxembourg,H,Transportation and storage,S_GE10,2024,14.538599999999999
+NLD,Netherlands,H,Transportation and storage,S_GE10,2024,10.9899
+NOR,Norway,H,Transportation and storage,S_GE10,2024,8.8652
+POL,Poland,H,Transportation and storage,S_GE10,2024,2.4576000000000002
+PRT,Portugal,H,Transportation and storage,S_GE10,2024,4.8957
+SVK,Slovak Republic,H,Transportation and storage,S_GE10,2024,8.2238
+SVN,Slovenia,H,Transportation and storage,S_GE10,2024,18.9713
+ESP,Spain,H,Transportation and storage,S_GE10,2024,8.5925
+SWE,Sweden,H,Transportation and storage,S_GE10,2024,15.5384
+TUR,Türkiye,H,Transportation and storage,S_GE10,2024,3.8533
+EU27,European Union (27 countries),H,Transportation and storage,S_GE10,2024,8.129100000000001
+BRA,Brazil,H,Transportation and storage,S_GE10,2024,13.51
+BGR,Bulgaria,H,Transportation and storage,S_GE10,2024,4.4028
+HRV,Croatia,H,Transportation and storage,S_GE10,2024,7.8337
+ROU,Romania,H,Transportation and storage,S_GE10,2024,2.7310999999999996
+AUT,Austria,I,Accommodation and food service activities,S_GE10,2024,15.874099999999999
+BEL,Belgium,I,Accommodation and food service activities,S_GE10,2024,15.662300000000002
+CZE,Czechia,I,Accommodation and food service activities,S_GE10,2024,4.2440999999999995
+DNK,Denmark,I,Accommodation and food service activities,S_GE10,2024,10.7947
+EST,Estonia,I,Accommodation and food service activities,S_GE10,2024,6.096
+FIN,Finland,I,Accommodation and food service activities,S_GE10,2024,10.8284
+FRA,France,I,Accommodation and food service activities,S_GE10,2024,5.0943000000000005
+DEU,Germany,I,Accommodation and food service activities,S_GE10,2024,8.257299999999999
+GRC,Greece,I,Accommodation and food service activities,S_GE10,2024,6.2375
+HUN,Hungary,I,Accommodation and food service activities,S_GE10,2024,4.5342
+IRL,Ireland,I,Accommodation and food service activities,S_GE10,2024,4.708699999999999
+ITA,Italy,I,Accommodation and food service activities,S_GE10,2024,2.7300999999999997
+KOR,Korea,I,Accommodation and food service activities,S_GE10,2024,30.36
+LVA,Latvia,I,Accommodation and food service activities,S_GE10,2024,1.3435000000000001
+LTU,Lithuania,I,Accommodation and food service activities,S_GE10,2024,4.2169
+LUX,Luxembourg,I,Accommodation and food service activities,S_GE10,2024,6.8309999999999995
+NLD,Netherlands,I,Accommodation and food service activities,S_GE10,2024,9.037
+NOR,Norway,I,Accommodation and food service activities,S_GE10,2024,11.4581
+POL,Poland,I,Accommodation and food service activities,S_GE10,2024,2.4301
+PRT,Portugal,I,Accommodation and food service activities,S_GE10,2024,6.5824
+SVK,Slovak Republic,I,Accommodation and food service activities,S_GE10,2024,3.7706000000000004
+SVN,Slovenia,I,Accommodation and food service activities,S_GE10,2024,16.8477
+ESP,Spain,I,Accommodation and food service activities,S_GE10,2024,3.5222999999999995
+SWE,Sweden,I,Accommodation and food service activities,S_GE10,2024,10.4726
+TUR,Türkiye,I,Accommodation and food service activities,S_GE10,2024,3.2350999999999996
+EU27,European Union (27 countries),I,Accommodation and food service activities,S_GE10,2024,6.0948
+BRA,Brazil,I,Accommodation and food service activities,S_GE10,2024,8.74
+BGR,Bulgaria,I,Accommodation and food service activities,S_GE10,2024,2.6647
+HRV,Croatia,I,Accommodation and food service activities,S_GE10,2024,6.3776
+ROU,Romania,I,Accommodation and food service activities,S_GE10,2024,0.0843
+AUT,Austria,N,Administrative and support service activities,S_GE10,2024,19.5728
+BEL,Belgium,N,Administrative and support service activities,S_GE10,2024,20.9869
+CZE,Czechia,N,Administrative and support service activities,S_GE10,2024,9.449
+DNK,Denmark,N,Administrative and support service activities,S_GE10,2024,27.836499999999997
+EST,Estonia,N,Administrative and support service activities,S_GE10,2024,20.3321
+FIN,Finland,N,Administrative and support service activities,S_GE10,2024,24.7787
+FRA,France,N,Administrative and support service activities,S_GE10,2024,11.2512
+DEU,Germany,N,Administrative and support service activities,S_GE10,2024,18.912399999999998
+GRC,Greece,N,Administrative and support service activities,S_GE10,2024,14.4016
+HUN,Hungary,N,Administrative and support service activities,S_GE10,2024,5.6306
+IRL,Ireland,N,Administrative and support service activities,S_GE10,2024,24.8005
+ITA,Italy,N,Administrative and support service activities,S_GE10,2024,7.7219999999999995
+KOR,Korea,N,Administrative and support service activities,S_GE10,2024,20.84
+LVA,Latvia,N,Administrative and support service activities,S_GE10,2024,8.4175
+LTU,Lithuania,N,Administrative and support service activities,S_GE10,2024,10.0619
+LUX,Luxembourg,N,Administrative and support service activities,S_GE10,2024,25.638699999999996
+NLD,Netherlands,N,Administrative and support service activities,S_GE10,2024,22.572
+NOR,Norway,N,Administrative and support service activities,S_GE10,2024,21.8754
+POL,Poland,N,Administrative and support service activities,S_GE10,2024,7.718500000000001
+PRT,Portugal,N,Administrative and support service activities,S_GE10,2024,12.9145
+SVK,Slovak Republic,N,Administrative and support service activities,S_GE10,2024,18.3688
+SVN,Slovenia,N,Administrative and support service activities,S_GE10,2024,7.650899999999999
+ESP,Spain,N,Administrative and support service activities,S_GE10,2024,8.8216
+SWE,Sweden,N,Administrative and support service activities,S_GE10,2024,21.6262
+TUR,Türkiye,N,Administrative and support service activities,S_GE10,2024,5.7298
+EU27,European Union (27 countries),N,Administrative and support service activities,S_GE10,2024,14.330200000000001
+BGR,Bulgaria,N,Administrative and support service activities,S_GE10,2024,3.9025999999999996
+HRV,Croatia,N,Administrative and support service activities,S_GE10,2024,21.6298
+ROU,Romania,N,Administrative and support service activities,S_GE10,2024,5.3023
+AUT,Austria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,12.612799999999998
+BEL,Belgium,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,17.694399999999998
+CZE,Czechia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,11.5721
+DNK,Denmark,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,19.227800000000002
+EST,Estonia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,10.5657
+FIN,Finland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,16.8676
+FRA,France,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,9.2699
+DEU,Germany,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,14.4596
+GRC,Greece,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,9.7147
+HUN,Hungary,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,7.022
+IRL,Ireland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,10.9522
+ITA,Italy,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,8.8798
+LVA,Latvia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,4.123799999999999
+LTU,Lithuania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,6.6602
+LUX,Luxembourg,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,17.607300000000002
+NLD,Netherlands,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,30.1179
+NOR,Norway,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,21.4956
+POL,Poland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,5.4077
+PRT,Portugal,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,7.1921
+SVK,Slovak Republic,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,12.851899999999999
+SVN,Slovenia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,23.0595
+ESP,Spain,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,8.6829
+SWE,Sweden,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,17.6493
+TUR,Türkiye,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,3.18
+EU27,European Union (27 countries),G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,11.2938
+BGR,Bulgaria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,5.073799999999999
+HRV,Croatia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,8.959999999999999
+ROU,Romania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,2.3507
+AUT,Austria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,20.7489
+BEL,Belgium,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,28.9823
+CZE,Czechia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,14.086000000000002
+DNK,Denmark,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,35.2265
+EST,Estonia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,12.3148
+FRA,France,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,11.2696
+DEU,Germany,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,21.674
+GRC,Greece,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,11.3841
+HUN,Hungary,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,7.8779
+IRL,Ireland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,15.165500000000002
+LVA,Latvia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,9.249
+LTU,Lithuania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,9.718300000000001
+NLD,Netherlands,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,20.450599999999998
+NOR,Norway,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,21.3893
+POL,Poland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,5.7974
+PRT,Portugal,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,4.837000000000001
+SVK,Slovak Republic,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,12.7138
+SVN,Slovenia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,25.1196
+ESP,Spain,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,10.2064
+SWE,Sweden,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,30.825200000000002
+TUR,Türkiye,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,4.0622
+EU27,European Union (27 countries),G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,14.076600000000001
+BRA,Brazil,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,10.34
+BGR,Bulgaria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,7.965800000000001
+HRV,Croatia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,12.624099999999999
+ROU,Romania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,3.6332999999999998
+AUT,Austria,L,Real estate activities,S_GE10,2024,24.540100000000002
+CZE,Czechia,L,Real estate activities,S_GE10,2024,13.7397
+DNK,Denmark,L,Real estate activities,S_GE10,2024,29.4113
+EST,Estonia,L,Real estate activities,S_GE10,2024,9.711300000000001
+FIN,Finland,L,Real estate activities,S_GE10,2024,32.852399999999996
+FRA,France,L,Real estate activities,S_GE10,2024,14.3023
+DEU,Germany,L,Real estate activities,S_GE10,2024,20.982799999999997
+GRC,Greece,L,Real estate activities,S_GE10,2024,9.3037
+HUN,Hungary,L,Real estate activities,S_GE10,2024,4.1555
+IRL,Ireland,L,Real estate activities,S_GE10,2024,18.1503
+ITA,Italy,L,Real estate activities,S_GE10,2024,6.197
+KOR,Korea,L,Real estate activities,S_GE10,2024,16.05
+LVA,Latvia,L,Real estate activities,S_GE10,2024,7.957699999999999
+LTU,Lithuania,L,Real estate activities,S_GE10,2024,5.5814
+NLD,Netherlands,L,Real estate activities,S_GE10,2024,27.9602
+NOR,Norway,L,Real estate activities,S_GE10,2024,23.9018
+POL,Poland,L,Real estate activities,S_GE10,2024,4.0208
+SVK,Slovak Republic,L,Real estate activities,S_GE10,2024,3.6824999999999997
+SVN,Slovenia,L,Real estate activities,S_GE10,2024,8.1653
+ESP,Spain,L,Real estate activities,S_GE10,2024,11.669599999999999
+SWE,Sweden,L,Real estate activities,S_GE10,2024,28.9657
+TUR,Türkiye,L,Real estate activities,S_GE10,2024,5.0884
+EU27,European Union (27 countries),L,Real estate activities,S_GE10,2024,15.445400000000001
+BRA,Brazil,L,Real estate activities,S_GE10,2024,20.02
+HRV,Croatia,L,Real estate activities,S_GE10,2024,11.6522
+ROU,Romania,L,Real estate activities,S_GE10,2024,3.8134
+KOR,Korea,K,Financial and insurance activities,S_GE10,2024,63.13
+AUT,Austria,_T,Total - all activities,S_GE10,2024,20.2705
+BEL,Belgium,_T,Total - all activities,S_GE10,2024,24.7119
+CZE,Czechia,_T,Total - all activities,S_GE10,2024,11.256
+DNK,Denmark,_T,Total - all activities,S_GE10,2024,27.583800000000004
+EST,Estonia,_T,Total - all activities,S_GE10,2024,13.894300000000001
+FIN,Finland,_T,Total - all activities,S_GE10,2024,24.3683
+FRA,France,_T,Total - all activities,S_GE10,2024,9.908999999999999
+DEU,Germany,_T,Total - all activities,S_GE10,2024,19.7528
+GRC,Greece,_T,Total - all activities,S_GE10,2024,9.8139
+HUN,Hungary,_T,Total - all activities,S_GE10,2024,7.4125
+IRL,Ireland,_T,Total - all activities,S_GE10,2024,14.8955
+ITA,Italy,_T,Total - all activities,S_GE10,2024,8.1958
+KOR,Korea,_T,Total - all activities,S_GE10,2024,32.91
+LVA,Latvia,_T,Total - all activities,S_GE10,2024,8.8344
+LTU,Lithuania,_T,Total - all activities,S_GE10,2024,8.7614
+LUX,Luxembourg,_T,Total - all activities,S_GE10,2024,23.7276
+NLD,Netherlands,_T,Total - all activities,S_GE10,2024,23.0637
+NOR,Norway,_T,Total - all activities,S_GE10,2024,20.7725
+POL,Poland,_T,Total - all activities,S_GE10,2024,5.898
+PRT,Portugal,_T,Total - all activities,S_GE10,2024,8.626399999999999
+SVK,Slovak Republic,_T,Total - all activities,S_GE10,2024,10.783
+SVN,Slovenia,_T,Total - all activities,S_GE10,2024,20.894199999999998
+ESP,Spain,_T,Total - all activities,S_GE10,2024,11.3053
+SWE,Sweden,_T,Total - all activities,S_GE10,2024,25.0922
+TUR,Türkiye,_T,Total - all activities,S_GE10,2024,4.4247000000000005
+EU27,European Union (27 countries),_T,Total - all activities,S_GE10,2024,13.475200000000001
+BRA,Brazil,_T,Total - all activities,S_GE10,2024,12.94
+BGR,Bulgaria,_T,Total - all activities,S_GE10,2024,6.474
+HRV,Croatia,_T,Total - all activities,S_GE10,2024,11.762599999999999
+ROU,Romania,_T,Total - all activities,S_GE10,2024,3.0725
+AUT,Austria,F,Construction,S_GE10,2024,7.3475
+BEL,Belgium,F,Construction,S_GE10,2024,11.0822
+CZE,Czechia,F,Construction,S_GE10,2024,2.3461
+DNK,Denmark,F,Construction,S_GE10,2024,11.6953
+EST,Estonia,F,Construction,S_GE10,2024,8.0491
+FIN,Finland,F,Construction,S_GE10,2024,11.257
+FRA,France,F,Construction,S_GE10,2024,3.1422
+DEU,Germany,F,Construction,S_GE10,2024,10.0109
+GRC,Greece,F,Construction,S_GE10,2024,5.1678
+HUN,Hungary,F,Construction,S_GE10,2024,4.2717
+IRL,Ireland,F,Construction,S_GE10,2024,6.2401
+ITA,Italy,F,Construction,S_GE10,2024,5.2408
+KOR,Korea,F,Construction,S_GE10,2024,15.92
+LVA,Latvia,F,Construction,S_GE10,2024,5.277
+LTU,Lithuania,F,Construction,S_GE10,2024,3.4229000000000003
+LUX,Luxembourg,F,Construction,S_GE10,2024,19.0827
+NLD,Netherlands,F,Construction,S_GE10,2024,8.8788
+NOR,Norway,F,Construction,S_GE10,2024,8.713899999999999
+POL,Poland,F,Construction,S_GE10,2024,2.0129
+PRT,Portugal,F,Construction,S_GE10,2024,2.7359999999999998
+SVK,Slovak Republic,F,Construction,S_GE10,2024,6.3141
+SVN,Slovenia,F,Construction,S_GE10,2024,11.9434
+ESP,Spain,F,Construction,S_GE10,2024,4.4295
+SWE,Sweden,F,Construction,S_GE10,2024,13.1496
+TUR,Türkiye,F,Construction,S_GE10,2024,1.746
+EU27,European Union (27 countries),F,Construction,S_GE10,2024,6.0862
+BRA,Brazil,F,Construction,S_GE10,2024,9.09
+BGR,Bulgaria,F,Construction,S_GE10,2024,1.6006
+HRV,Croatia,F,Construction,S_GE10,2024,4.391500000000001
+ROU,Romania,F,Construction,S_GE10,2024,0.17700000000000002
+AUT,Austria,C,Manufacturing,S_GE10,2024,22.7063
+BEL,Belgium,C,Manufacturing,S_GE10,2024,23.244899999999998
+CZE,Czechia,C,Manufacturing,S_GE10,2024,9.5481
+DNK,Denmark,C,Manufacturing,S_GE10,2024,21.750700000000002
+EST,Estonia,C,Manufacturing,S_GE10,2024,9.765799999999999
+FIN,Finland,C,Manufacturing,S_GE10,2024,20.7477
+FRA,France,C,Manufacturing,S_GE10,2024,7.432900000000001
+DEU,Germany,C,Manufacturing,S_GE10,2024,16.112299999999998
+GRC,Greece,C,Manufacturing,S_GE10,2024,7.4833
+HUN,Hungary,C,Manufacturing,S_GE10,2024,4.8274
+IRL,Ireland,C,Manufacturing,S_GE10,2024,17.5068
+ITA,Italy,C,Manufacturing,S_GE10,2024,8.0296
+KOR,Korea,C,Manufacturing,S_GE10,2024,36.35
+LVA,Latvia,C,Manufacturing,S_GE10,2024,8.387699999999999
+LTU,Lithuania,C,Manufacturing,S_GE10,2024,8.8053
+LUX,Luxembourg,C,Manufacturing,S_GE10,2024,27.125300000000003
+NLD,Netherlands,C,Manufacturing,S_GE10,2024,18.026
+NOR,Norway,C,Manufacturing,S_GE10,2024,14.727199999999998
+POL,Poland,C,Manufacturing,S_GE10,2024,5.1286
+PRT,Portugal,C,Manufacturing,S_GE10,2024,6.7787
+SVK,Slovak Republic,C,Manufacturing,S_GE10,2024,8.084
+SVN,Slovenia,C,Manufacturing,S_GE10,2024,21.637600000000003
+ESP,Spain,C,Manufacturing,S_GE10,2024,9.8118
+SWE,Sweden,C,Manufacturing,S_GE10,2024,19.4879
+TUR,Türkiye,C,Manufacturing,S_GE10,2024,4.1936
+EU27,European Union (27 countries),C,Manufacturing,S_GE10,2024,10.5685
+BRA,Brazil,C,Manufacturing,S_GE10,2024,12.16
+BGR,Bulgaria,C,Manufacturing,S_GE10,2024,4.351
+HRV,Croatia,C,Manufacturing,S_GE10,2024,9.7081
+ROU,Romania,C,Manufacturing,S_GE10,2024,1.2985
+CAN,Canada,_T,Total - all activities,S_GE10,2021,4.7
+KOR,Korea,_T,Total - all activities,S_GE10,2021,2.651150891
+BRA,Brazil,_T,Total - all activities,S_GE10,2021,12.91
+CAN,Canada,J,Information and communication,S_GE10,2021,15.5
+KOR,Korea,J,Information and communication,S_GE10,2021,20.940469597028926
+BRA,Brazil,J,Information and communication,S_GE10,2021,32.3
+KOR,Korea,H,Transportation and storage,S_GE10,2021,1.3791375629413498
+BRA,Brazil,H,Transportation and storage,S_GE10,2021,16.43
+CAN,Canada,F,Construction,S_GE10,2021,0.7
+KOR,Korea,F,Construction,S_GE10,2021,0.28525662862002554
+BRA,Brazil,F,Construction,S_GE10,2021,10.54
+KOR,Korea,N,Administrative and support service activities,S_GE10,2021,0.5092951609849223
+CAN,Canada,I,Accommodation and food service activities,S_GE10,2021,1.8
+KOR,Korea,I,Accommodation and food service activities,S_GE10,2021,0.8858448468389943
+BRA,Brazil,I,Accommodation and food service activities,S_GE10,2021,6.56
+CAN,Canada,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,4.1
+BRA,Brazil,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,11.07
+CAN,Canada,L,Real estate activities,S_GE10,2021,6.6
+KOR,Korea,L,Real estate activities,S_GE10,2021,0.9575309640876719
+BRA,Brazil,L,Real estate activities,S_GE10,2021,19.57
+CAN,Canada,K,Financial and insurance activities,S_GE10,2021,17.7
+KOR,Korea,K,Financial and insurance activities,S_GE10,2021,15.48268860104321
+CAN,Canada,M,"Professional, scientific and technical activities",S_GE10,2021,11.1
+KOR,Korea,M,"Professional, scientific and technical activities",S_GE10,2021,2.2035757606039548
+OECD,OECD,M,"Professional, scientific and technical activities",S_GE10,2021,12.780030878300124
+BRA,Brazil,M,"Professional, scientific and technical activities",S_GE10,2021,13.28
+CAN,Canada,C,Manufacturing,S_GE10,2021,5.3
+KOR,Korea,C,Manufacturing,S_GE10,2021,1.732414524
+BRA,Brazil,C,Manufacturing,S_GE10,2021,12.71
+AUT,Austria,_T,Total - all activities,S_GE10,2023,10.7879
+BEL,Belgium,_T,Total - all activities,S_GE10,2023,13.8109
+CAN,Canada,_T,Total - all activities,S_GE10,2023,8.3
+CZE,Czechia,_T,Total - all activities,S_GE10,2023,5.8987
+DNK,Denmark,_T,Total - all activities,S_GE10,2023,15.1701
+EST,Estonia,_T,Total - all activities,S_GE10,2023,5.1921
+FIN,Finland,_T,Total - all activities,S_GE10,2023,15.096300000000001
+DEU,Germany,_T,Total - all activities,S_GE10,2023,11.5525
+GRC,Greece,_T,Total - all activities,S_GE10,2023,3.9818
+HUN,Hungary,_T,Total - all activities,S_GE10,2023,3.681
+IRL,Ireland,_T,Total - all activities,S_GE10,2023,8.014000000000001
+ITA,Italy,_T,Total - all activities,S_GE10,2023,5.045100000000001
+KOR,Korea,_T,Total - all activities,S_GE10,2023,30.28
+LVA,Latvia,_T,Total - all activities,S_GE10,2023,4.5276
+LTU,Lithuania,_T,Total - all activities,S_GE10,2023,4.8614999999999995
+LUX,Luxembourg,_T,Total - all activities,S_GE10,2023,14.446600000000002
+NLD,Netherlands,_T,Total - all activities,S_GE10,2023,14.1044
+NOR,Norway,_T,Total - all activities,S_GE10,2023,9.1692
+POL,Poland,_T,Total - all activities,S_GE10,2023,3.6696
+PRT,Portugal,_T,Total - all activities,S_GE10,2023,7.8607
+SVK,Slovak Republic,_T,Total - all activities,S_GE10,2023,7.037
+SVN,Slovenia,_T,Total - all activities,S_GE10,2023,11.3702
+ESP,Spain,_T,Total - all activities,S_GE10,2023,9.178600000000001
+TUR,Türkiye,_T,Total - all activities,S_GE10,2023,5.5074
+EU27,European Union (27 countries),_T,Total - all activities,S_GE10,2023,8.057599999999999
+BRA,Brazil,_T,Total - all activities,S_GE10,2023,12.93
+BGR,Bulgaria,_T,Total - all activities,S_GE10,2023,3.6239
+HRV,Croatia,_T,Total - all activities,S_GE10,2023,7.8914
+ROU,Romania,_T,Total - all activities,S_GE10,2023,1.5056
+AUT,Austria,J,Information and communication,S_GE10,2023,37.0508
+CAN,Canada,J,Information and communication,S_GE10,2023,23.9
+CZE,Czechia,J,Information and communication,S_GE10,2023,24.7618
+DNK,Denmark,J,Information and communication,S_GE10,2023,44.3056
+EST,Estonia,J,Information and communication,S_GE10,2023,20.4869
+FIN,Finland,J,Information and communication,S_GE10,2023,48.1869
+DEU,Germany,J,Information and communication,S_GE10,2023,33.0524
+GRC,Greece,J,Information and communication,S_GE10,2023,17.4952
+HUN,Hungary,J,Information and communication,S_GE10,2023,14.538799999999998
+IRL,Ireland,J,Information and communication,S_GE10,2023,28.5211
+ITA,Italy,J,Information and communication,S_GE10,2023,21.0399
+KOR,Korea,J,Information and communication,S_GE10,2023,49.54
+LVA,Latvia,J,Information and communication,S_GE10,2023,20.9279
+LTU,Lithuania,J,Information and communication,S_GE10,2023,26.678400000000003
+LUX,Luxembourg,J,Information and communication,S_GE10,2023,31.656000000000002
+NLD,Netherlands,J,Information and communication,S_GE10,2023,36.9687
+NOR,Norway,J,Information and communication,S_GE10,2023,31.5463
+POL,Poland,J,Information and communication,S_GE10,2023,17.5581
+PRT,Portugal,J,Information and communication,S_GE10,2023,29.7925
+SVK,Slovak Republic,J,Information and communication,S_GE10,2023,21.6196
+SVN,Slovenia,J,Information and communication,S_GE10,2023,32.483200000000004
+ESP,Spain,J,Information and communication,S_GE10,2023,32.4307
+TUR,Türkiye,J,Information and communication,S_GE10,2023,28.0818
+EU27,European Union (27 countries),J,Information and communication,S_GE10,2023,29.5311
+BRA,Brazil,J,Information and communication,S_GE10,2023,40.02
+BGR,Bulgaria,J,Information and communication,S_GE10,2023,21.3957
+HRV,Croatia,J,Information and communication,S_GE10,2023,40.0081
+ROU,Romania,J,Information and communication,S_GE10,2023,8.116900000000001
+AUT,Austria,H,Transportation and storage,S_GE10,2023,8.312100000000001
+BEL,Belgium,H,Transportation and storage,S_GE10,2023,14.9361
+CAN,Canada,H,Transportation and storage,S_GE10,2023,5.0
+CZE,Czechia,H,Transportation and storage,S_GE10,2023,4.4179
+DNK,Denmark,H,Transportation and storage,S_GE10,2023,15.159
+EST,Estonia,H,Transportation and storage,S_GE10,2023,5.607
+FIN,Finland,H,Transportation and storage,S_GE10,2023,8.371
+DEU,Germany,H,Transportation and storage,S_GE10,2023,7.0462
+GRC,Greece,H,Transportation and storage,S_GE10,2023,5.913
+HUN,Hungary,H,Transportation and storage,S_GE10,2023,2.2268
+IRL,Ireland,H,Transportation and storage,S_GE10,2023,6.068
+ITA,Italy,H,Transportation and storage,S_GE10,2023,3.4547000000000003
+KOR,Korea,H,Transportation and storage,S_GE10,2023,16.61
+LVA,Latvia,H,Transportation and storage,S_GE10,2023,4.1005
+LTU,Lithuania,H,Transportation and storage,S_GE10,2023,4.97
+LUX,Luxembourg,H,Transportation and storage,S_GE10,2023,10.0389
+NLD,Netherlands,H,Transportation and storage,S_GE10,2023,9.0581
+NOR,Norway,H,Transportation and storage,S_GE10,2023,5.3755999999999995
+POL,Poland,H,Transportation and storage,S_GE10,2023,1.8350000000000002
+PRT,Portugal,H,Transportation and storage,S_GE10,2023,8.2632
+SVK,Slovak Republic,H,Transportation and storage,S_GE10,2023,3.315
+SVN,Slovenia,H,Transportation and storage,S_GE10,2023,7.4971
+ESP,Spain,H,Transportation and storage,S_GE10,2023,7.0417
+TUR,Türkiye,H,Transportation and storage,S_GE10,2023,3.5313999999999997
+EU27,European Union (27 countries),H,Transportation and storage,S_GE10,2023,5.256
+BRA,Brazil,H,Transportation and storage,S_GE10,2023,14.24
+BGR,Bulgaria,H,Transportation and storage,S_GE10,2023,1.9009999999999998
+HRV,Croatia,H,Transportation and storage,S_GE10,2023,7.581499999999999
+ROU,Romania,H,Transportation and storage,S_GE10,2023,0.36250000000000004
+AUT,Austria,F,Construction,S_GE10,2023,4.2752
+BEL,Belgium,F,Construction,S_GE10,2023,5.1674
+CAN,Canada,F,Construction,S_GE10,2023,1.7
+CZE,Czechia,F,Construction,S_GE10,2023,1.34
+DNK,Denmark,F,Construction,S_GE10,2023,3.2327000000000004
+EST,Estonia,F,Construction,S_GE10,2023,3.6334
+FIN,Finland,F,Construction,S_GE10,2023,5.1799
+DEU,Germany,F,Construction,S_GE10,2023,4.4792
+GRC,Greece,F,Construction,S_GE10,2023,3.4014
+HUN,Hungary,F,Construction,S_GE10,2023,1.8039
+IRL,Ireland,F,Construction,S_GE10,2023,5.9161
+ITA,Italy,F,Construction,S_GE10,2023,2.6151
+KOR,Korea,F,Construction,S_GE10,2023,32.11
+LVA,Latvia,F,Construction,S_GE10,2023,1.5094
+LTU,Lithuania,F,Construction,S_GE10,2023,2.4
+LUX,Luxembourg,F,Construction,S_GE10,2023,10.026200000000001
+NLD,Netherlands,F,Construction,S_GE10,2023,4.724600000000001
+NOR,Norway,F,Construction,S_GE10,2023,3.6475
+POL,Poland,F,Construction,S_GE10,2023,1.2268
+PRT,Portugal,F,Construction,S_GE10,2023,2.9248
+SVK,Slovak Republic,F,Construction,S_GE10,2023,4.0806000000000004
+SVN,Slovenia,F,Construction,S_GE10,2023,3.5033000000000003
+ESP,Spain,F,Construction,S_GE10,2023,4.6337
+TUR,Türkiye,F,Construction,S_GE10,2023,4.9127
+EU27,European Union (27 countries),F,Construction,S_GE10,2023,3.1975000000000002
+BRA,Brazil,F,Construction,S_GE10,2023,9.59
+HRV,Croatia,F,Construction,S_GE10,2023,3.0615
+ROU,Romania,F,Construction,S_GE10,2023,0.1303
+AUT,Austria,N,Administrative and support service activities,S_GE10,2023,7.7819
+BEL,Belgium,N,Administrative and support service activities,S_GE10,2023,11.0358
+CZE,Czechia,N,Administrative and support service activities,S_GE10,2023,5.4337
+DNK,Denmark,N,Administrative and support service activities,S_GE10,2023,9.318200000000001
+EST,Estonia,N,Administrative and support service activities,S_GE10,2023,7.0680000000000005
+FIN,Finland,N,Administrative and support service activities,S_GE10,2023,14.7643
+DEU,Germany,N,Administrative and support service activities,S_GE10,2023,11.023299999999999
+GRC,Greece,N,Administrative and support service activities,S_GE10,2023,4.689900000000001
+HUN,Hungary,N,Administrative and support service activities,S_GE10,2023,2.8872
+IRL,Ireland,N,Administrative and support service activities,S_GE10,2023,6.5861
+ITA,Italy,N,Administrative and support service activities,S_GE10,2023,6.7304
+KOR,Korea,N,Administrative and support service activities,S_GE10,2023,34.52
+LVA,Latvia,N,Administrative and support service activities,S_GE10,2023,6.5969
+LTU,Lithuania,N,Administrative and support service activities,S_GE10,2023,5.4636
+LUX,Luxembourg,N,Administrative and support service activities,S_GE10,2023,13.389000000000001
+NLD,Netherlands,N,Administrative and support service activities,S_GE10,2023,12.1856
+NOR,Norway,N,Administrative and support service activities,S_GE10,2023,8.924
+POL,Poland,N,Administrative and support service activities,S_GE10,2023,4.8044
+PRT,Portugal,N,Administrative and support service activities,S_GE10,2023,10.2881
+SVK,Slovak Republic,N,Administrative and support service activities,S_GE10,2023,10.161299999999999
+SVN,Slovenia,N,Administrative and support service activities,S_GE10,2023,3.2197000000000005
+ESP,Spain,N,Administrative and support service activities,S_GE10,2023,8.9681
+TUR,Türkiye,N,Administrative and support service activities,S_GE10,2023,5.2023
+EU27,European Union (27 countries),N,Administrative and support service activities,S_GE10,2023,8.332199999999998
+BGR,Bulgaria,N,Administrative and support service activities,S_GE10,2023,6.157
+HRV,Croatia,N,Administrative and support service activities,S_GE10,2023,6.848
+ROU,Romania,N,Administrative and support service activities,S_GE10,2023,1.5731
+AUT,Austria,I,Accommodation and food service activities,S_GE10,2023,3.6304000000000003
+BEL,Belgium,I,Accommodation and food service activities,S_GE10,2023,7.9799
+CAN,Canada,I,Accommodation and food service activities,S_GE10,2023,4.8
+CZE,Czechia,I,Accommodation and food service activities,S_GE10,2023,2.6303
+DNK,Denmark,I,Accommodation and food service activities,S_GE10,2023,6.5956
+EST,Estonia,I,Accommodation and food service activities,S_GE10,2023,1.6427
+FIN,Finland,I,Accommodation and food service activities,S_GE10,2023,2.4570000000000003
+DEU,Germany,I,Accommodation and food service activities,S_GE10,2023,5.3751
+GRC,Greece,I,Accommodation and food service activities,S_GE10,2023,1.3314
+HUN,Hungary,I,Accommodation and food service activities,S_GE10,2023,2.4646
+IRL,Ireland,I,Accommodation and food service activities,S_GE10,2023,2.6803
+ITA,Italy,I,Accommodation and food service activities,S_GE10,2023,3.988
+KOR,Korea,I,Accommodation and food service activities,S_GE10,2023,33.36
+LVA,Latvia,I,Accommodation and food service activities,S_GE10,2023,1.0088
+LTU,Lithuania,I,Accommodation and food service activities,S_GE10,2023,0.5515
+LUX,Luxembourg,I,Accommodation and food service activities,S_GE10,2023,4.8688
+NLD,Netherlands,I,Accommodation and food service activities,S_GE10,2023,5.9085
+NOR,Norway,I,Accommodation and food service activities,S_GE10,2023,5.1055
+POL,Poland,I,Accommodation and food service activities,S_GE10,2023,1.6469999999999998
+PRT,Portugal,I,Accommodation and food service activities,S_GE10,2023,5.2589999999999995
+SVK,Slovak Republic,I,Accommodation and food service activities,S_GE10,2023,2.3103
+SVN,Slovenia,I,Accommodation and food service activities,S_GE10,2023,6.5259
+ESP,Spain,I,Accommodation and food service activities,S_GE10,2023,6.3759999999999994
+TUR,Türkiye,I,Accommodation and food service activities,S_GE10,2023,3.2230000000000003
+EU27,European Union (27 countries),I,Accommodation and food service activities,S_GE10,2023,3.8116
+BRA,Brazil,I,Accommodation and food service activities,S_GE10,2023,6.04
+BGR,Bulgaria,I,Accommodation and food service activities,S_GE10,2023,0.7625
+HRV,Croatia,I,Accommodation and food service activities,S_GE10,2023,5.7996
+ROU,Romania,I,Accommodation and food service activities,S_GE10,2023,0.0563
+AUT,Austria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,5.0946
+BEL,Belgium,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,7.695499999999999
+CZE,Czechia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,6.1376
+DNK,Denmark,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,12.450600000000001
+EST,Estonia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,3.3658
+FIN,Finland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,7.5491
+DEU,Germany,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,9.2285
+GRC,Greece,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,3.7244
+HUN,Hungary,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,2.9992
+IRL,Ireland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,5.5012
+ITA,Italy,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,3.6138999999999997
+LVA,Latvia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,0.8368
+LTU,Lithuania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,3.9585000000000004
+LUX,Luxembourg,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,12.937399999999998
+NLD,Netherlands,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,16.7221
+NOR,Norway,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,3.46
+POL,Poland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,3.7249
+PRT,Portugal,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,4.888
+SVK,Slovak Republic,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,5.4132
+SVN,Slovenia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,16.5519
+ESP,Spain,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,5.1354999999999995
+TUR,Türkiye,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,4.395700000000001
+EU27,European Union (27 countries),G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,6.0813
+BGR,Bulgaria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,2.3987000000000003
+HRV,Croatia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,3.9009
+ROU,Romania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,1.1625
+AUT,Austria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,12.7285
+BEL,Belgium,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,13.9793
+CZE,Czechia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,5.0504
+DNK,Denmark,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,17.0245
+EST,Estonia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,3.3406
+DEU,Germany,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,13.0438
+GRC,Greece,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,4.72
+HUN,Hungary,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,3.5458999999999996
+IRL,Ireland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,5.1446
+LVA,Latvia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,3.7968
+LTU,Lithuania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,4.965
+NLD,Netherlands,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,11.8188
+NOR,Norway,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,12.5194
+POL,Poland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,4.4575
+PRT,Portugal,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,10.0356
+SVK,Slovak Republic,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,7.9677
+SVN,Slovenia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,17.1477
+ESP,Spain,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,7.4418999999999995
+TUR,Türkiye,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,4.6819
+EU27,European Union (27 countries),G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,7.918799999999999
+BRA,Brazil,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,11.85
+BGR,Bulgaria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,2.3337
+HRV,Croatia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,5.763
+ROU,Romania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,1.5976000000000001
+AUT,Austria,L,Real estate activities,S_GE10,2023,10.0219
+BEL,Belgium,L,Real estate activities,S_GE10,2023,4.5244
+CAN,Canada,L,Real estate activities,S_GE10,2023,12.2
+CZE,Czechia,L,Real estate activities,S_GE10,2023,4.9158
+DNK,Denmark,L,Real estate activities,S_GE10,2023,13.7731
+EST,Estonia,L,Real estate activities,S_GE10,2023,1.6584
+FIN,Finland,L,Real estate activities,S_GE10,2023,18.804399999999998
+DEU,Germany,L,Real estate activities,S_GE10,2023,11.3986
+GRC,Greece,L,Real estate activities,S_GE10,2023,8.0755
+HUN,Hungary,L,Real estate activities,S_GE10,2023,3.3821999999999997
+IRL,Ireland,L,Real estate activities,S_GE10,2023,16.7351
+ITA,Italy,L,Real estate activities,S_GE10,2023,2.734
+KOR,Korea,L,Real estate activities,S_GE10,2023,19.3
+LVA,Latvia,L,Real estate activities,S_GE10,2023,5.8494
+LTU,Lithuania,L,Real estate activities,S_GE10,2023,2.6549
+NLD,Netherlands,L,Real estate activities,S_GE10,2023,21.0118
+NOR,Norway,L,Real estate activities,S_GE10,2023,6.0593
+POL,Poland,L,Real estate activities,S_GE10,2023,2.3928000000000003
+PRT,Portugal,L,Real estate activities,S_GE10,2023,7.5248
+SVK,Slovak Republic,L,Real estate activities,S_GE10,2023,6.468400000000001
+SVN,Slovenia,L,Real estate activities,S_GE10,2023,10.391599999999999
+ESP,Spain,L,Real estate activities,S_GE10,2023,9.3545
+TUR,Türkiye,L,Real estate activities,S_GE10,2023,8.2453
+EU27,European Union (27 countries),L,Real estate activities,S_GE10,2023,8.4966
+BRA,Brazil,L,Real estate activities,S_GE10,2023,18.27
+HRV,Croatia,L,Real estate activities,S_GE10,2023,6.9313
+CAN,Canada,K,Financial and insurance activities,S_GE10,2023,16.2
+KOR,Korea,K,Financial and insurance activities,S_GE10,2023,52.36
+AUT,Austria,C,Manufacturing,S_GE10,2023,12.3085
+BEL,Belgium,C,Manufacturing,S_GE10,2023,15.308399999999999
+CAN,Canada,C,Manufacturing,S_GE10,2023,8.3
+CZE,Czechia,C,Manufacturing,S_GE10,2023,6.0141
+DNK,Denmark,C,Manufacturing,S_GE10,2023,14.8035
+EST,Estonia,C,Manufacturing,S_GE10,2023,3.1233
+FIN,Finland,C,Manufacturing,S_GE10,2023,12.975200000000001
+DEU,Germany,C,Manufacturing,S_GE10,2023,9.3216
+GRC,Greece,C,Manufacturing,S_GE10,2023,5.1947
+HUN,Hungary,C,Manufacturing,S_GE10,2023,4.2368999999999994
+IRL,Ireland,C,Manufacturing,S_GE10,2023,7.176100000000001
+ITA,Italy,C,Manufacturing,S_GE10,2023,4.9383
+KOR,Korea,C,Manufacturing,S_GE10,2023,25.43
+LVA,Latvia,C,Manufacturing,S_GE10,2023,4.1401
+LTU,Lithuania,C,Manufacturing,S_GE10,2023,4.8263
+LUX,Luxembourg,C,Manufacturing,S_GE10,2023,16.1672
+NLD,Netherlands,C,Manufacturing,S_GE10,2023,11.7387
+NOR,Norway,C,Manufacturing,S_GE10,2023,8.351500000000001
+POL,Poland,C,Manufacturing,S_GE10,2023,2.8631
+PRT,Portugal,C,Manufacturing,S_GE10,2023,8.7443
+SVK,Slovak Republic,C,Manufacturing,S_GE10,2023,6.0672
+SVN,Slovenia,C,Manufacturing,S_GE10,2023,12.3354
+ESP,Spain,C,Manufacturing,S_GE10,2023,8.6752
+TUR,Türkiye,C,Manufacturing,S_GE10,2023,5.9938
+EU27,European Union (27 countries),C,Manufacturing,S_GE10,2023,6.7876
+BRA,Brazil,C,Manufacturing,S_GE10,2023,11.34
+BGR,Bulgaria,C,Manufacturing,S_GE10,2023,2.5458000000000003
+HRV,Croatia,C,Manufacturing,S_GE10,2023,6.6978
+ROU,Romania,C,Manufacturing,S_GE10,2023,1.3413
+AUT,Austria,M,"Professional, scientific and technical activities",S_GE10,2023,25.8195
+BEL,Belgium,M,"Professional, scientific and technical activities",S_GE10,2023,28.2772
+CAN,Canada,M,"Professional, scientific and technical activities",S_GE10,2023,15.7
+CZE,Czechia,M,"Professional, scientific and technical activities",S_GE10,2023,9.4178
+DNK,Denmark,M,"Professional, scientific and technical activities",S_GE10,2023,23.577
+EST,Estonia,M,"Professional, scientific and technical activities",S_GE10,2023,10.748000000000001
+FIN,Finland,M,"Professional, scientific and technical activities",S_GE10,2023,31.538100000000004
+DEU,Germany,M,"Professional, scientific and technical activities",S_GE10,2023,26.340400000000002
+GRC,Greece,M,"Professional, scientific and technical activities",S_GE10,2023,8.6745
+HUN,Hungary,M,"Professional, scientific and technical activities",S_GE10,2023,5.238700000000001
+IRL,Ireland,M,"Professional, scientific and technical activities",S_GE10,2023,15.7714
+ITA,Italy,M,"Professional, scientific and technical activities",S_GE10,2023,9.2283
+KOR,Korea,M,"Professional, scientific and technical activities",S_GE10,2023,26.57
+LVA,Latvia,M,"Professional, scientific and technical activities",S_GE10,2023,11.3704
+LTU,Lithuania,M,"Professional, scientific and technical activities",S_GE10,2023,4.0712
+LUX,Luxembourg,M,"Professional, scientific and technical activities",S_GE10,2023,21.982499999999998
+NLD,Netherlands,M,"Professional, scientific and technical activities",S_GE10,2023,24.795
+NOR,Norway,M,"Professional, scientific and technical activities",S_GE10,2023,19.331599999999998
+POL,Poland,M,"Professional, scientific and technical activities",S_GE10,2023,9.0509
+PRT,Portugal,M,"Professional, scientific and technical activities",S_GE10,2023,10.684299999999999
+SVK,Slovak Republic,M,"Professional, scientific and technical activities",S_GE10,2023,12.223199999999999
+SVN,Slovenia,M,"Professional, scientific and technical activities",S_GE10,2023,22.2363
+ESP,Spain,M,"Professional, scientific and technical activities",S_GE10,2023,16.136200000000002
+TUR,Türkiye,M,"Professional, scientific and technical activities",S_GE10,2023,6.6103
+EU27,European Union (27 countries),M,"Professional, scientific and technical activities",S_GE10,2023,18.6635
+BRA,Brazil,M,"Professional, scientific and technical activities",S_GE10,2023,13.27
+BGR,Bulgaria,M,"Professional, scientific and technical activities",S_GE10,2023,9.6482
+HRV,Croatia,M,"Professional, scientific and technical activities",S_GE10,2023,12.8795
+ROU,Romania,M,"Professional, scientific and technical activities",S_GE10,2023,7.208100000000001
+AUT,Austria,_T,Total - all activities,S_GE10,2025,29.945899999999998
+BEL,Belgium,_T,Total - all activities,S_GE10,2025,34.5428
+CZE,Czechia,_T,Total - all activities,S_GE10,2025,17.6049
+DNK,Denmark,_T,Total - all activities,S_GE10,2025,42.032399999999996
+EST,Estonia,_T,Total - all activities,S_GE10,2025,23.4026
+FIN,Finland,_T,Total - all activities,S_GE10,2025,37.8204
+FRA,France,_T,Total - all activities,S_GE10,2025,18.159200000000002
+DEU,Germany,_T,Total - all activities,S_GE10,2025,25.968400000000003
+GRC,Greece,_T,Total - all activities,S_GE10,2025,8.9269
+HUN,Hungary,_T,Total - all activities,S_GE10,2025,10.3731
+IRL,Ireland,_T,Total - all activities,S_GE10,2025,19.6416
+ITA,Italy,_T,Total - all activities,S_GE10,2025,16.403200000000002
+LVA,Latvia,_T,Total - all activities,S_GE10,2025,12.213899999999999
+LTU,Lithuania,_T,Total - all activities,S_GE10,2025,21.3034
+LUX,Luxembourg,_T,Total - all activities,S_GE10,2025,33.6114
+NOR,Norway,_T,Total - all activities,S_GE10,2025,28.8939
+POL,Poland,_T,Total - all activities,S_GE10,2025,8.362400000000001
+PRT,Portugal,_T,Total - all activities,S_GE10,2025,11.544599999999999
+SVK,Slovak Republic,_T,Total - all activities,S_GE10,2025,17.9952
+SVN,Slovenia,_T,Total - all activities,S_GE10,2025,21.6118
+ESP,Spain,_T,Total - all activities,S_GE10,2025,20.2685
+SWE,Sweden,_T,Total - all activities,S_GE10,2025,35.0402
+TUR,Türkiye,_T,Total - all activities,S_GE10,2025,7.4125
+EU27,European Union (27 countries),_T,Total - all activities,S_GE10,2025,19.9479
+BRA,Brazil,_T,Total - all activities,S_GE10,2025,17.46
+BGR,Bulgaria,_T,Total - all activities,S_GE10,2025,8.5463
+HRV,Croatia,_T,Total - all activities,S_GE10,2025,15.1928
+ROU,Romania,_T,Total - all activities,S_GE10,2025,5.2108
+AUT,Austria,H,Transportation and storage,S_GE10,2025,19.369
+BEL,Belgium,H,Transportation and storage,S_GE10,2025,22.362000000000002
+CZE,Czechia,H,Transportation and storage,S_GE10,2025,6.0638
+DNK,Denmark,H,Transportation and storage,S_GE10,2025,26.9015
+EST,Estonia,H,Transportation and storage,S_GE10,2025,13.9864
+FIN,Finland,H,Transportation and storage,S_GE10,2025,12.9332
+FRA,France,H,Transportation and storage,S_GE10,2025,8.9562
+DEU,Germany,H,Transportation and storage,S_GE10,2025,12.2173
+GRC,Greece,H,Transportation and storage,S_GE10,2025,9.5552
+HUN,Hungary,H,Transportation and storage,S_GE10,2025,5.8616
+IRL,Ireland,H,Transportation and storage,S_GE10,2025,16.7602
+ITA,Italy,H,Transportation and storage,S_GE10,2025,11.6181
+LVA,Latvia,H,Transportation and storage,S_GE10,2025,5.899
+LTU,Lithuania,H,Transportation and storage,S_GE10,2025,20.020699999999998
+LUX,Luxembourg,H,Transportation and storage,S_GE10,2025,27.8981
+NLD,Netherlands,H,Transportation and storage,S_GE10,2025,19.6473
+NOR,Norway,H,Transportation and storage,S_GE10,2025,20.5178
+POL,Poland,H,Transportation and storage,S_GE10,2025,2.9747
+PRT,Portugal,H,Transportation and storage,S_GE10,2025,14.8092
+SVK,Slovak Republic,H,Transportation and storage,S_GE10,2025,15.783800000000001
+SVN,Slovenia,H,Transportation and storage,S_GE10,2025,8.5123
+ESP,Spain,H,Transportation and storage,S_GE10,2025,14.685799999999999
+SWE,Sweden,H,Transportation and storage,S_GE10,2025,12.1676
+TUR,Türkiye,H,Transportation and storage,S_GE10,2025,4.976
+EU27,European Union (27 countries),H,Transportation and storage,S_GE10,2025,11.1479
+OECD,OECD,H,Transportation and storage,S_GE10,2025,12.986119193655172
+BRA,Brazil,H,Transportation and storage,S_GE10,2025,16.46
+BGR,Bulgaria,H,Transportation and storage,S_GE10,2025,5.7136
+HRV,Croatia,H,Transportation and storage,S_GE10,2025,4.8338
+ROU,Romania,H,Transportation and storage,S_GE10,2025,3.0703
+AUT,Austria,F,Construction,S_GE10,2025,14.894099999999998
+BEL,Belgium,F,Construction,S_GE10,2025,20.2471
+CZE,Czechia,F,Construction,S_GE10,2025,7.8385
+DNK,Denmark,F,Construction,S_GE10,2025,23.9332
+EST,Estonia,F,Construction,S_GE10,2025,17.385
+FIN,Finland,F,Construction,S_GE10,2025,24.0095
+FRA,France,F,Construction,S_GE10,2025,9.5229
+DEU,Germany,F,Construction,S_GE10,2025,14.2845
+GRC,Greece,F,Construction,S_GE10,2025,6.9583
+HUN,Hungary,F,Construction,S_GE10,2025,4.5268999999999995
+IRL,Ireland,F,Construction,S_GE10,2025,9.1967
+ITA,Italy,F,Construction,S_GE10,2025,10.3887
+LVA,Latvia,F,Construction,S_GE10,2025,4.8875
+LTU,Lithuania,F,Construction,S_GE10,2025,16.7936
+LUX,Luxembourg,F,Construction,S_GE10,2025,23.9755
+NLD,Netherlands,F,Construction,S_GE10,2025,21.2916
+NOR,Norway,F,Construction,S_GE10,2025,19.0055
+POL,Poland,F,Construction,S_GE10,2025,2.3546
+PRT,Portugal,F,Construction,S_GE10,2025,4.736400000000001
+SVK,Slovak Republic,F,Construction,S_GE10,2025,8.5871
+SVN,Slovenia,F,Construction,S_GE10,2025,5.5548
+ESP,Spain,F,Construction,S_GE10,2025,11.2567
+SWE,Sweden,F,Construction,S_GE10,2025,14.897499999999999
+TUR,Türkiye,F,Construction,S_GE10,2025,3.9106
+EU27,European Union (27 countries),F,Construction,S_GE10,2025,10.7863
+OECD,OECD,F,Construction,S_GE10,2025,11.214397147896552
+BRA,Brazil,F,Construction,S_GE10,2025,14.28
+BGR,Bulgaria,F,Construction,S_GE10,2025,2.9934
+HRV,Croatia,F,Construction,S_GE10,2025,3.4516999999999998
+ROU,Romania,F,Construction,S_GE10,2025,2.6539
+AUT,Austria,C,Manufacturing,S_GE10,2025,32.536
+BEL,Belgium,C,Manufacturing,S_GE10,2025,39.8019
+CZE,Czechia,C,Manufacturing,S_GE10,2025,16.7288
+DNK,Denmark,C,Manufacturing,S_GE10,2025,38.554500000000004
+EST,Estonia,C,Manufacturing,S_GE10,2025,22.656100000000002
+FRA,France,C,Manufacturing,S_GE10,2025,16.9298
+DEU,Germany,C,Manufacturing,S_GE10,2025,24.3809
+GRC,Greece,C,Manufacturing,S_GE10,2025,7.7688999999999995
+HUN,Hungary,C,Manufacturing,S_GE10,2025,7.777000000000001
+IRL,Ireland,C,Manufacturing,S_GE10,2025,17.6638
+ITA,Italy,C,Manufacturing,S_GE10,2025,14.733699999999999
+LVA,Latvia,C,Manufacturing,S_GE10,2025,12.3506
+LTU,Lithuania,C,Manufacturing,S_GE10,2025,19.1691
+LUX,Luxembourg,C,Manufacturing,S_GE10,2025,37.5785
+NLD,Netherlands,C,Manufacturing,S_GE10,2025,28.556900000000002
+NOR,Norway,C,Manufacturing,S_GE10,2025,25.9795
+POL,Poland,C,Manufacturing,S_GE10,2025,7.698099999999999
+PRT,Portugal,C,Manufacturing,S_GE10,2025,9.9368
+SVK,Slovak Republic,C,Manufacturing,S_GE10,2025,15.8284
+SVN,Slovenia,C,Manufacturing,S_GE10,2025,22.6808
+ESP,Spain,C,Manufacturing,S_GE10,2025,17.1353
+SWE,Sweden,C,Manufacturing,S_GE10,2025,32.8571
+TUR,Türkiye,C,Manufacturing,S_GE10,2025,7.0381
+EU27,European Union (27 countries),C,Manufacturing,S_GE10,2025,17.2679
+BRA,Brazil,C,Manufacturing,S_GE10,2025,14.22
+BGR,Bulgaria,C,Manufacturing,S_GE10,2025,5.2469
+HRV,Croatia,C,Manufacturing,S_GE10,2025,12.895100000000001
+ROU,Romania,C,Manufacturing,S_GE10,2025,3.2443
+AUT,Austria,J,Information and communication,S_GE10,2025,79.9295
+BEL,Belgium,J,Information and communication,S_GE10,2025,78.1465
+CZE,Czechia,J,Information and communication,S_GE10,2025,60.4919
+DNK,Denmark,J,Information and communication,S_GE10,2025,79.0823
+EST,Estonia,J,Information and communication,S_GE10,2025,56.6011
+FIN,Finland,J,Information and communication,S_GE10,2025,79.789
+FRA,France,J,Information and communication,S_GE10,2025,58.9764
+DEU,Germany,J,Information and communication,S_GE10,2025,75.375
+GRC,Greece,J,Information and communication,S_GE10,2025,43.933499999999995
+HUN,Hungary,J,Information and communication,S_GE10,2025,46.0495
+IRL,Ireland,J,Information and communication,S_GE10,2025,59.8156
+ITA,Italy,J,Information and communication,S_GE10,2025,51.275000000000006
+LVA,Latvia,J,Information and communication,S_GE10,2025,49.8192
+LTU,Lithuania,J,Information and communication,S_GE10,2025,60.238899999999994
+LUX,Luxembourg,J,Information and communication,S_GE10,2025,73.4751
+NLD,Netherlands,J,Information and communication,S_GE10,2025,69.9917
+NOR,Norway,J,Information and communication,S_GE10,2025,78.3146
+POL,Poland,J,Information and communication,S_GE10,2025,38.0925
+PRT,Portugal,J,Information and communication,S_GE10,2025,52.800999999999995
+SVK,Slovak Republic,J,Information and communication,S_GE10,2025,50.2467
+SVN,Slovenia,J,Information and communication,S_GE10,2025,67.062
+ESP,Spain,J,Information and communication,S_GE10,2025,60.57090000000001
+SWE,Sweden,J,Information and communication,S_GE10,2025,87.8718
+TUR,Türkiye,J,Information and communication,S_GE10,2025,47.0787
+EU27,European Union (27 countries),J,Information and communication,S_GE10,2025,62.5211
+OECD,OECD,J,Information and communication,S_GE10,2025,57.51138541448276
+BRA,Brazil,J,Information and communication,S_GE10,2025,48.88
+BGR,Bulgaria,J,Information and communication,S_GE10,2025,42.009600000000006
+HRV,Croatia,J,Information and communication,S_GE10,2025,68.9769
+ROU,Romania,J,Information and communication,S_GE10,2025,32.0664
+AUT,Austria,I,Accommodation and food service activities,S_GE10,2025,23.721
+BEL,Belgium,I,Accommodation and food service activities,S_GE10,2025,18.4511
+CZE,Czechia,I,Accommodation and food service activities,S_GE10,2025,10.1393
+DNK,Denmark,I,Accommodation and food service activities,S_GE10,2025,25.202599999999997
+EST,Estonia,I,Accommodation and food service activities,S_GE10,2025,16.2518
+FIN,Finland,I,Accommodation and food service activities,S_GE10,2025,23.5282
+FRA,France,I,Accommodation and food service activities,S_GE10,2025,11.8265
+DEU,Germany,I,Accommodation and food service activities,S_GE10,2025,14.6349
+GRC,Greece,I,Accommodation and food service activities,S_GE10,2025,3.3884999999999996
+HUN,Hungary,I,Accommodation and food service activities,S_GE10,2025,5.2038
+IRL,Ireland,I,Accommodation and food service activities,S_GE10,2025,13.544999999999998
+ITA,Italy,I,Accommodation and food service activities,S_GE10,2025,11.7346
+LVA,Latvia,I,Accommodation and food service activities,S_GE10,2025,4.4567000000000005
+LTU,Lithuania,I,Accommodation and food service activities,S_GE10,2025,8.0034
+LUX,Luxembourg,I,Accommodation and food service activities,S_GE10,2025,16.9514
+NLD,Netherlands,I,Accommodation and food service activities,S_GE10,2025,16.0313
+NOR,Norway,I,Accommodation and food service activities,S_GE10,2025,12.388
+POL,Poland,I,Accommodation and food service activities,S_GE10,2025,5.5712
+PRT,Portugal,I,Accommodation and food service activities,S_GE10,2025,8.2517
+SVK,Slovak Republic,I,Accommodation and food service activities,S_GE10,2025,9.8243
+SVN,Slovenia,I,Accommodation and food service activities,S_GE10,2025,12.620999999999999
+ESP,Spain,I,Accommodation and food service activities,S_GE10,2025,15.2283
+SWE,Sweden,I,Accommodation and food service activities,S_GE10,2025,23.7437
+TUR,Türkiye,I,Accommodation and food service activities,S_GE10,2025,6.1471
+EU27,European Union (27 countries),I,Accommodation and food service activities,S_GE10,2025,11.9823
+OECD,OECD,I,Accommodation and food service activities,S_GE10,2025,12.625205609448276
+BRA,Brazil,I,Accommodation and food service activities,S_GE10,2025,9.83
+BGR,Bulgaria,I,Accommodation and food service activities,S_GE10,2025,3.9542
+HRV,Croatia,I,Accommodation and food service activities,S_GE10,2025,6.1594999999999995
+ROU,Romania,I,Accommodation and food service activities,S_GE10,2025,1.71
+AUT,Austria,N,Administrative and support service activities,S_GE10,2025,25.718999999999998
+BEL,Belgium,N,Administrative and support service activities,S_GE10,2025,28.953200000000002
+CZE,Czechia,N,Administrative and support service activities,S_GE10,2025,13.008500000000002
+DNK,Denmark,N,Administrative and support service activities,S_GE10,2025,33.0578
+EST,Estonia,N,Administrative and support service activities,S_GE10,2025,19.0727
+FIN,Finland,N,Administrative and support service activities,S_GE10,2025,38.6527
+FRA,France,N,Administrative and support service activities,S_GE10,2025,19.3236
+DEU,Germany,N,Administrative and support service activities,S_GE10,2025,22.0788
+GRC,Greece,N,Administrative and support service activities,S_GE10,2025,14.794699999999999
+HUN,Hungary,N,Administrative and support service activities,S_GE10,2025,8.6848
+IRL,Ireland,N,Administrative and support service activities,S_GE10,2025,25.6102
+ITA,Italy,N,Administrative and support service activities,S_GE10,2025,15.967899999999998
+LVA,Latvia,N,Administrative and support service activities,S_GE10,2025,12.3334
+LTU,Lithuania,N,Administrative and support service activities,S_GE10,2025,29.754599999999996
+LUX,Luxembourg,N,Administrative and support service activities,S_GE10,2025,31.8845
+NLD,Netherlands,N,Administrative and support service activities,S_GE10,2025,30.845699999999997
+NOR,Norway,N,Administrative and support service activities,S_GE10,2025,32.1323
+POL,Poland,N,Administrative and support service activities,S_GE10,2025,10.469299999999999
+PRT,Portugal,N,Administrative and support service activities,S_GE10,2025,11.0565
+SVK,Slovak Republic,N,Administrative and support service activities,S_GE10,2025,19.7851
+SVN,Slovenia,N,Administrative and support service activities,S_GE10,2025,20.2042
+ESP,Spain,N,Administrative and support service activities,S_GE10,2025,18.7893
+SWE,Sweden,N,Administrative and support service activities,S_GE10,2025,31.6115
+TUR,Türkiye,N,Administrative and support service activities,S_GE10,2025,8.5356
+EU27,European Union (27 countries),N,Administrative and support service activities,S_GE10,2025,19.864
+OECD,OECD,N,Administrative and support service activities,S_GE10,2025,19.844660244344826
+BGR,Bulgaria,N,Administrative and support service activities,S_GE10,2025,7.8295
+HRV,Croatia,N,Administrative and support service activities,S_GE10,2025,16.430600000000002
+ROU,Romania,N,Administrative and support service activities,S_GE10,2025,5.0404
+AUT,Austria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,20.8649
+BEL,Belgium,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,24.4933
+CZE,Czechia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,14.3615
+DNK,Denmark,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,32.1426
+EST,Estonia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,19.344
+FIN,Finland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,27.0575
+FRA,France,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,9.9319
+DEU,Germany,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,23.4237
+GRC,Greece,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,7.244299999999999
+HUN,Hungary,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,7.180300000000001
+IRL,Ireland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,9.8649
+ITA,Italy,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,14.963799999999999
+LVA,Latvia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,8.3657
+LTU,Lithuania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,17.9437
+LUX,Luxembourg,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,20.6201
+NOR,Norway,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,19.6995
+POL,Poland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,7.0463
+PRT,Portugal,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,8.5912
+SVK,Slovak Republic,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,24.5101
+SVN,Slovenia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,28.2633
+ESP,Spain,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,13.9961
+SWE,Sweden,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,23.5929
+TUR,Türkiye,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,7.6432
+EU27,European Union (27 countries),G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,15.4554
+OECD,OECD,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,16.049370769285712
+BGR,Bulgaria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,6.0
+HRV,Croatia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,10.945
+ROU,Romania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,1.7250999999999999
+AUT,Austria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,38.1691
+BEL,Belgium,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,41.1136
+CZE,Czechia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,24.157400000000003
+DNK,Denmark,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,54.9029
+EST,Estonia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,21.2956
+FRA,France,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,18.7868
+DEU,Germany,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,32.3647
+GRC,Greece,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,11.6412
+HUN,Hungary,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,14.1652
+IRL,Ireland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,19.1777
+LVA,Latvia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,13.126299999999999
+LTU,Lithuania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,21.3977
+LUX,Luxembourg,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,34.2644
+NLD,Netherlands,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,34.5226
+NOR,Norway,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,35.9467
+POL,Poland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,11.223700000000001
+PRT,Portugal,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,8.6309
+SVK,Slovak Republic,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,17.1796
+SVN,Slovenia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,35.129
+ESP,Spain,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,20.877200000000002
+SWE,Sweden,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,46.9208
+TUR,Türkiye,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,5.7024
+EU27,European Union (27 countries),G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,23.4191
+BRA,Brazil,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,16.64
+BGR,Bulgaria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,8.8818
+HRV,Croatia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,20.9068
+ROU,Romania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,6.6814
+CZE,Czechia,L,Real estate activities,S_GE10,2025,15.8588
+EST,Estonia,L,Real estate activities,S_GE10,2025,23.2498
+FIN,Finland,L,Real estate activities,S_GE10,2025,50.9308
+FRA,France,L,Real estate activities,S_GE10,2025,26.2525
+DEU,Germany,L,Real estate activities,S_GE10,2025,29.0574
+GRC,Greece,L,Real estate activities,S_GE10,2025,12.911100000000001
+HUN,Hungary,L,Real estate activities,S_GE10,2025,4.6903
+IRL,Ireland,L,Real estate activities,S_GE10,2025,18.5285
+ITA,Italy,L,Real estate activities,S_GE10,2025,13.960700000000001
+LVA,Latvia,L,Real estate activities,S_GE10,2025,11.451
+LTU,Lithuania,L,Real estate activities,S_GE10,2025,19.0283
+NOR,Norway,L,Real estate activities,S_GE10,2025,36.248200000000004
+POL,Poland,L,Real estate activities,S_GE10,2025,4.0893
+PRT,Portugal,L,Real estate activities,S_GE10,2025,14.799000000000001
+SVK,Slovak Republic,L,Real estate activities,S_GE10,2025,8.5548
+SVN,Slovenia,L,Real estate activities,S_GE10,2025,23.150499999999997
+ESP,Spain,L,Real estate activities,S_GE10,2025,34.3874
+SWE,Sweden,L,Real estate activities,S_GE10,2025,56.4358
+TUR,Türkiye,L,Real estate activities,S_GE10,2025,6.4584
+EU27,European Union (27 countries),L,Real estate activities,S_GE10,2025,24.757299999999997
+OECD,OECD,L,Real estate activities,S_GE10,2025,20.110951694642857
+BRA,Brazil,L,Real estate activities,S_GE10,2025,24.3
+BGR,Bulgaria,L,Real estate activities,S_GE10,2025,10.5804
+HRV,Croatia,L,Real estate activities,S_GE10,2025,27.4712
+ROU,Romania,L,Real estate activities,S_GE10,2025,0.5783
+AUT,Austria,M,"Professional, scientific and technical activities",S_GE10,2025,52.8027
+BEL,Belgium,M,"Professional, scientific and technical activities",S_GE10,2025,57.1091
+CZE,Czechia,M,"Professional, scientific and technical activities",S_GE10,2025,33.3085
+DNK,Denmark,M,"Professional, scientific and technical activities",S_GE10,2025,63.707100000000004
+EST,Estonia,M,"Professional, scientific and technical activities",S_GE10,2025,52.2432
+FIN,Finland,M,"Professional, scientific and technical activities",S_GE10,2025,74.7504
+FRA,France,M,"Professional, scientific and technical activities",S_GE10,2025,32.4993
+DEU,Germany,M,"Professional, scientific and technical activities",S_GE10,2025,48.3014
+GRC,Greece,M,"Professional, scientific and technical activities",S_GE10,2025,30.8103
+HUN,Hungary,M,"Professional, scientific and technical activities",S_GE10,2025,22.8602
+IRL,Ireland,M,"Professional, scientific and technical activities",S_GE10,2025,31.7567
+ITA,Italy,M,"Professional, scientific and technical activities",S_GE10,2025,35.7205
+LVA,Latvia,M,"Professional, scientific and technical activities",S_GE10,2025,29.017300000000002
+LTU,Lithuania,M,"Professional, scientific and technical activities",S_GE10,2025,37.675599999999996
+LUX,Luxembourg,M,"Professional, scientific and technical activities",S_GE10,2025,51.649100000000004
+NLD,Netherlands,M,"Professional, scientific and technical activities",S_GE10,2025,54.9847
+NOR,Norway,M,"Professional, scientific and technical activities",S_GE10,2025,55.222899999999996
+POL,Poland,M,"Professional, scientific and technical activities",S_GE10,2025,22.162200000000002
+PRT,Portugal,M,"Professional, scientific and technical activities",S_GE10,2025,25.6785
+SVK,Slovak Republic,M,"Professional, scientific and technical activities",S_GE10,2025,28.4788
+SVN,Slovenia,M,"Professional, scientific and technical activities",S_GE10,2025,28.2883
+ESP,Spain,M,"Professional, scientific and technical activities",S_GE10,2025,38.3453
+SWE,Sweden,M,"Professional, scientific and technical activities",S_GE10,2025,64.8832
+TUR,Türkiye,M,"Professional, scientific and technical activities",S_GE10,2025,11.5308
+EU27,European Union (27 countries),M,"Professional, scientific and technical activities",S_GE10,2025,40.428
+OECD,OECD,M,"Professional, scientific and technical activities",S_GE10,2025,36.9029895762069
+BRA,Brazil,M,"Professional, scientific and technical activities",S_GE10,2025,18.67
+BGR,Bulgaria,M,"Professional, scientific and technical activities",S_GE10,2025,26.3847
+HRV,Croatia,M,"Professional, scientific and technical activities",S_GE10,2025,35.2787
+ROU,Romania,M,"Professional, scientific and technical activities",S_GE10,2025,15.5952
+AUS,Australia,_T,Total - all activities,S_GE250,2022,11.03
+NZL,New Zealand,_T,Total - all activities,S_GE250,2022,27.97913613
+AUT,Austria,_T,Total - all activities,S_GE250,2024,49.944100000000006
+BEL,Belgium,_T,Total - all activities,S_GE250,2024,66.2697
+CZE,Czechia,_T,Total - all activities,S_GE250,2024,40.4841
+DNK,Denmark,_T,Total - all activities,S_GE250,2024,63.386399999999995
+EST,Estonia,_T,Total - all activities,S_GE250,2024,38.9937
+FIN,Finland,_T,Total - all activities,S_GE250,2024,70.4023
+FRA,France,_T,Total - all activities,S_GE250,2024,32.7439
+DEU,Germany,_T,Total - all activities,S_GE250,2024,48.2034
+GRC,Greece,_T,Total - all activities,S_GE250,2024,24.2681
+HUN,Hungary,_T,Total - all activities,S_GE250,2024,23.4573
+IRL,Ireland,_T,Total - all activities,S_GE250,2024,50.844199999999994
+ITA,Italy,_T,Total - all activities,S_GE250,2024,32.5042
+KOR,Korea,_T,Total - all activities,S_GE250,2024,66.88
+LVA,Latvia,_T,Total - all activities,S_GE250,2024,33.3333
+LTU,Lithuania,_T,Total - all activities,S_GE250,2024,31.2073
+LUX,Luxembourg,_T,Total - all activities,S_GE250,2024,45.602900000000005
+NLD,Netherlands,_T,Total - all activities,S_GE250,2024,54.0703
+NOR,Norway,_T,Total - all activities,S_GE250,2024,53.320100000000004
+POL,Poland,_T,Total - all activities,S_GE250,2024,32.9519
+PRT,Portugal,_T,Total - all activities,S_GE250,2024,41.8864
+SVK,Slovak Republic,_T,Total - all activities,S_GE250,2024,29.1008
+SVN,Slovenia,_T,Total - all activities,S_GE250,2024,59.6992
+ESP,Spain,_T,Total - all activities,S_GE250,2024,43.9628
+SWE,Sweden,_T,Total - all activities,S_GE250,2024,56.340900000000005
+TUR,Türkiye,_T,Total - all activities,S_GE250,2024,22.297900000000002
+EU27,European Union (27 countries),_T,Total - all activities,S_GE250,2024,41.1685
+BRA,Brazil,_T,Total - all activities,S_GE250,2024,38.17
+BGR,Bulgaria,_T,Total - all activities,S_GE250,2024,20.1888
+HRV,Croatia,_T,Total - all activities,S_GE250,2024,28.363699999999998
+ROU,Romania,_T,Total - all activities,S_GE250,2024,11.2644
+CAN,Canada,_T,Total - all activities,S_GE250,2021,22.6
+KOR,Korea,_T,Total - all activities,S_GE250,2021,21.37388680580469
+BRA,Brazil,_T,Total - all activities,S_GE250,2021,21.77
+AUT,Austria,_T,Total - all activities,S_GE250,2023,35.245599999999996
+BEL,Belgium,_T,Total - all activities,S_GE250,2023,47.8634
+CAN,Canada,_T,Total - all activities,S_GE250,2023,25.8
+CZE,Czechia,_T,Total - all activities,S_GE250,2023,28.3371
+DNK,Denmark,_T,Total - all activities,S_GE250,2023,51.430699999999995
+EST,Estonia,_T,Total - all activities,S_GE250,2023,23.0303
+FIN,Finland,_T,Total - all activities,S_GE250,2023,53.3258
+DEU,Germany,_T,Total - all activities,S_GE250,2023,35.3946
+GRC,Greece,_T,Total - all activities,S_GE250,2023,13.9566
+HUN,Hungary,_T,Total - all activities,S_GE250,2023,17.4268
+IRL,Ireland,_T,Total - all activities,S_GE250,2023,36.2945
+ITA,Italy,_T,Total - all activities,S_GE250,2023,24.0758
+KOR,Korea,_T,Total - all activities,S_GE250,2023,63.27
+LVA,Latvia,_T,Total - all activities,S_GE250,2023,21.256
+LTU,Lithuania,_T,Total - all activities,S_GE250,2023,21.3333
+LUX,Luxembourg,_T,Total - all activities,S_GE250,2023,41.8337
+NLD,Netherlands,_T,Total - all activities,S_GE250,2023,41.6545
+NOR,Norway,_T,Total - all activities,S_GE250,2023,34.3927
+POL,Poland,_T,Total - all activities,S_GE250,2023,24.3763
+PRT,Portugal,_T,Total - all activities,S_GE250,2023,35.4445
+SVK,Slovak Republic,_T,Total - all activities,S_GE250,2023,21.8902
+SVN,Slovenia,_T,Total - all activities,S_GE250,2023,53.191500000000005
+ESP,Spain,_T,Total - all activities,S_GE250,2023,39.6552
+TUR,Türkiye,_T,Total - all activities,S_GE250,2023,18.451600000000003
+EU27,European Union (27 countries),_T,Total - all activities,S_GE250,2023,30.4778
+BRA,Brazil,_T,Total - all activities,S_GE250,2023,40.78
+BGR,Bulgaria,_T,Total - all activities,S_GE250,2023,13.7528
+HRV,Croatia,_T,Total - all activities,S_GE250,2023,19.2883
+ROU,Romania,_T,Total - all activities,S_GE250,2023,8.0771
+AUT,Austria,_T,Total - all activities,S_GE250,2025,68.2565
+BEL,Belgium,_T,Total - all activities,S_GE250,2025,76.4127
+CZE,Czechia,_T,Total - all activities,S_GE250,2025,54.0995
+DNK,Denmark,_T,Total - all activities,S_GE250,2025,74.5164
+EST,Estonia,_T,Total - all activities,S_GE250,2025,52.9032
+FIN,Finland,_T,Total - all activities,S_GE250,2025,79.402
+FRA,France,_T,Total - all activities,S_GE250,2025,58.009699999999995
+DEU,Germany,_T,Total - all activities,S_GE250,2025,56.9906
+GRC,Greece,_T,Total - all activities,S_GE250,2025,37.5845
+HUN,Hungary,_T,Total - all activities,S_GE250,2025,39.9931
+IRL,Ireland,_T,Total - all activities,S_GE250,2025,57.26520000000001
+ITA,Italy,_T,Total - all activities,S_GE250,2025,53.0918
+LVA,Latvia,_T,Total - all activities,S_GE250,2025,47.0852
+LTU,Lithuania,_T,Total - all activities,S_GE250,2025,51.754400000000004
+LUX,Luxembourg,_T,Total - all activities,S_GE250,2025,57.9701
+NLD,Netherlands,_T,Total - all activities,S_GE250,2025,67.6412
+NOR,Norway,_T,Total - all activities,S_GE250,2025,66.0403
+POL,Poland,_T,Total - all activities,S_GE250,2025,45.8088
+PRT,Portugal,_T,Total - all activities,S_GE250,2025,49.1485
+SVK,Slovak Republic,_T,Total - all activities,S_GE250,2025,43.7385
+SVN,Slovenia,_T,Total - all activities,S_GE250,2025,71.7419
+ESP,Spain,_T,Total - all activities,S_GE250,2025,57.4624
+SWE,Sweden,_T,Total - all activities,S_GE250,2025,71.86580000000001
+TUR,Türkiye,_T,Total - all activities,S_GE250,2025,23.473399999999998
+EU27,European Union (27 countries),_T,Total - all activities,S_GE250,2025,55.029700000000005
+BRA,Brazil,_T,Total - all activities,S_GE250,2025,49.57
+BGR,Bulgaria,_T,Total - all activities,S_GE250,2025,26.178800000000003
+HRV,Croatia,_T,Total - all activities,S_GE250,2025,39.568999999999996
+ROU,Romania,_T,Total - all activities,S_GE250,2025,20.7503
+AUS,Australia,_T,Total - all activities,S10T49,2022,3.13
+NZL,New Zealand,_T,Total - all activities,S10T49,2022,7.651051792
+AUT,Austria,_T,Total - all activities,S10T49,2024,17.8252
+BEL,Belgium,_T,Total - all activities,S10T49,2024,20.7043
+CZE,Czechia,_T,Total - all activities,S10T49,2024,8.717600000000001
+DNK,Denmark,_T,Total - all activities,S10T49,2024,23.5216
+EST,Estonia,_T,Total - all activities,S10T49,2024,12.137599999999999
+FIN,Finland,_T,Total - all activities,S10T49,2024,20.0162
+FRA,France,_T,Total - all activities,S10T49,2024,8.5084
+DEU,Germany,_T,Total - all activities,S10T49,2024,16.921
+GRC,Greece,_T,Total - all activities,S10T49,2024,8.2005
+HUN,Hungary,_T,Total - all activities,S10T49,2024,6.504600000000001
+IRL,Ireland,_T,Total - all activities,S10T49,2024,11.7535
+ITA,Italy,_T,Total - all activities,S10T49,2024,6.888
+KOR,Korea,_T,Total - all activities,S10T49,2024,30.59
+LVA,Latvia,_T,Total - all activities,S10T49,2024,7.244200000000001
+LTU,Lithuania,_T,Total - all activities,S10T49,2024,6.512999999999999
+LUX,Luxembourg,_T,Total - all activities,S10T49,2024,21.1175
+NLD,Netherlands,_T,Total - all activities,S10T49,2024,19.9619
+NOR,Norway,_T,Total - all activities,S10T49,2024,18.4054
+POL,Poland,_T,Total - all activities,S10T49,2024,3.9309
+PRT,Portugal,_T,Total - all activities,S10T49,2024,6.6631
+SVK,Slovak Republic,_T,Total - all activities,S10T49,2024,8.7799
+SVN,Slovenia,_T,Total - all activities,S10T49,2024,19.2615
+ESP,Spain,_T,Total - all activities,S10T49,2024,8.563600000000001
+SWE,Sweden,_T,Total - all activities,S10T49,2024,22.0453
+TUR,Türkiye,_T,Total - all activities,S10T49,2024,3.4554
+EU27,European Union (27 countries),_T,Total - all activities,S10T49,2024,11.2067
+BRA,Brazil,_T,Total - all activities,S10T49,2024,10.3
+BGR,Bulgaria,_T,Total - all activities,S10T49,2024,5.453
+HRV,Croatia,_T,Total - all activities,S10T49,2024,10.5117
+ROU,Romania,_T,Total - all activities,S10T49,2024,2.5695
+CAN,Canada,_T,Total - all activities,S10T49,2021,3.6
+KOR,Korea,_T,Total - all activities,S10T49,2021,1.9454290510347232
+BRA,Brazil,_T,Total - all activities,S10T49,2021,11.23
+AUT,Austria,_T,Total - all activities,S10T49,2023,8.9428
+BEL,Belgium,_T,Total - all activities,S10T49,2023,10.6052
+CAN,Canada,_T,Total - all activities,S10T49,2023,7.5
+CZE,Czechia,_T,Total - all activities,S10T49,2023,4.001799999999999
+DNK,Denmark,_T,Total - all activities,S10T49,2023,12.3681
+EST,Estonia,_T,Total - all activities,S10T49,2023,4.1193
+FIN,Finland,_T,Total - all activities,S10T49,2023,11.476899999999999
+DEU,Germany,_T,Total - all activities,S10T49,2023,9.683300000000001
+GRC,Greece,_T,Total - all activities,S10T49,2023,3.5353000000000003
+HUN,Hungary,_T,Total - all activities,S10T49,2023,2.9792
+IRL,Ireland,_T,Total - all activities,S10T49,2023,5.2668
+ITA,Italy,_T,Total - all activities,S10T49,2023,4.3642
+KOR,Korea,_T,Total - all activities,S10T49,2023,27.43
+LVA,Latvia,_T,Total - all activities,S10T49,2023,3.4663
+LTU,Lithuania,_T,Total - all activities,S10T49,2023,3.4039
+LUX,Luxembourg,_T,Total - all activities,S10T49,2023,12.2615
+NLD,Netherlands,_T,Total - all activities,S10T49,2023,11.747499999999999
+NOR,Norway,_T,Total - all activities,S10T49,2023,7.1308
+POL,Poland,_T,Total - all activities,S10T49,2023,2.2496
+PRT,Portugal,_T,Total - all activities,S10T49,2023,5.7739
+SVK,Slovak Republic,_T,Total - all activities,S10T49,2023,5.9511
+SVN,Slovenia,_T,Total - all activities,S10T49,2023,8.881400000000001
+ESP,Spain,_T,Total - all activities,S10T49,2023,6.388199999999999
+TUR,Türkiye,_T,Total - all activities,S10T49,2023,4.9481
+EU27,European Union (27 countries),_T,Total - all activities,S10T49,2023,6.4094
+BRA,Brazil,_T,Total - all activities,S10T49,2023,10.94
+BGR,Bulgaria,_T,Total - all activities,S10T49,2023,2.9615
+HRV,Croatia,_T,Total - all activities,S10T49,2023,6.9765
+ROU,Romania,_T,Total - all activities,S10T49,2023,1.0741
+AUT,Austria,_T,Total - all activities,S10T49,2025,26.179799999999997
+BEL,Belgium,_T,Total - all activities,S10T49,2025,28.8234
+CZE,Czechia,_T,Total - all activities,S10T49,2025,13.3799
+DNK,Denmark,_T,Total - all activities,S10T49,2025,37.4533
+EST,Estonia,_T,Total - all activities,S10T49,2025,20.7371
+FIN,Finland,_T,Total - all activities,S10T49,2025,33.5062
+FRA,France,_T,Total - all activities,S10T49,2025,15.044699999999999
+DEU,Germany,_T,Total - all activities,S10T49,2025,23.0562
+GRC,Greece,_T,Total - all activities,S10T49,2025,7.3251
+HUN,Hungary,_T,Total - all activities,S10T49,2025,8.6977
+IRL,Ireland,_T,Total - all activities,S10T49,2025,16.7485
+ITA,Italy,_T,Total - all activities,S10T49,2025,14.2321
+LVA,Latvia,_T,Total - all activities,S10T49,2025,9.7685
+LTU,Lithuania,_T,Total - all activities,S10T49,2025,18.0554
+LUX,Luxembourg,_T,Total - all activities,S10T49,2025,30.476599999999998
+NOR,Norway,_T,Total - all activities,S10T49,2025,25.1963
+POL,Poland,_T,Total - all activities,S10T49,2025,5.7916
+PRT,Portugal,_T,Total - all activities,S10T49,2025,9.432699999999999
+SVK,Slovak Republic,_T,Total - all activities,S10T49,2025,15.592500000000001
+SVN,Slovenia,_T,Total - all activities,S10T49,2025,18.2885
+ESP,Spain,_T,Total - all activities,S10T49,2025,17.174500000000002
+SWE,Sweden,_T,Total - all activities,S10T49,2025,30.7408
+TUR,Türkiye,_T,Total - all activities,S10T49,2025,6.5538
+EU27,European Union (27 countries),_T,Total - all activities,S10T49,2025,17.0002
+BRA,Brazil,_T,Total - all activities,S10T49,2025,14.86
+BGR,Bulgaria,_T,Total - all activities,S10T49,2025,7.1741
+HRV,Croatia,_T,Total - all activities,S10T49,2025,12.7673
+ROU,Romania,_T,Total - all activities,S10T49,2025,4.1288
+AUS,Australia,_T,Total - all activities,S50T249,2022,3.68
+NZL,New Zealand,_T,Total - all activities,S50T249,2022,14.70353503
+AUT,Austria,_T,Total - all activities,S50T249,2024,29.1001
+BEL,Belgium,_T,Total - all activities,S50T249,2024,35.7059
+CZE,Czechia,_T,Total - all activities,S50T249,2024,16.9132
+DNK,Denmark,_T,Total - all activities,S50T249,2024,40.9163
+EST,Estonia,_T,Total - all activities,S50T249,2024,19.339100000000002
+FIN,Finland,_T,Total - all activities,S50T249,2024,37.665
+FRA,France,_T,Total - all activities,S50T249,2024,14.52
+DEU,Germany,_T,Total - all activities,S50T249,2024,28.2163
+GRC,Greece,_T,Total - all activities,S50T249,2024,15.9079
+HUN,Hungary,_T,Total - all activities,S50T249,2024,10.0663
+IRL,Ireland,_T,Total - all activities,S50T249,2024,24.8486
+ITA,Italy,_T,Total - all activities,S50T249,2024,14.7052
+KOR,Korea,_T,Total - all activities,S50T249,2024,43.05
+LVA,Latvia,_T,Total - all activities,S50T249,2024,13.6489
+LTU,Lithuania,_T,Total - all activities,S50T249,2024,15.1107
+LUX,Luxembourg,_T,Total - all activities,S50T249,2024,31.8556
+NLD,Netherlands,_T,Total - all activities,S50T249,2024,31.194100000000002
+NOR,Norway,_T,Total - all activities,S50T249,2024,29.9879
+POL,Poland,_T,Total - all activities,S50T249,2024,10.4053
+PRT,Portugal,_T,Total - all activities,S50T249,2024,15.3523
+SVK,Slovak Republic,_T,Total - all activities,S50T249,2024,15.7297
+SVN,Slovenia,_T,Total - all activities,S50T249,2024,22.6579
+ESP,Spain,_T,Total - all activities,S50T249,2024,20.5443
+SWE,Sweden,_T,Total - all activities,S50T249,2024,34.5263
+TUR,Türkiye,_T,Total - all activities,S50T249,2024,6.7415
+EU27,European Union (27 countries),_T,Total - all activities,S50T249,2024,20.968400000000003
+BRA,Brazil,_T,Total - all activities,S50T249,2024,29.27
+BGR,Bulgaria,_T,Total - all activities,S50T249,2024,9.9912
+HRV,Croatia,_T,Total - all activities,S50T249,2024,16.4852
+ROU,Romania,_T,Total - all activities,S50T249,2024,3.8799
+CAN,Canada,_T,Total - all activities,S50T249,2021,8.3
+KOR,Korea,_T,Total - all activities,S50T249,2021,4.4412381072523495
+BRA,Brazil,_T,Total - all activities,S50T249,2021,30.23
+AUT,Austria,_T,Total - all activities,S50T249,2023,16.912
+BEL,Belgium,_T,Total - all activities,S50T249,2023,22.992
+CAN,Canada,_T,Total - all activities,S50T249,2023,9.5
+CZE,Czechia,_T,Total - all activities,S50T249,2023,9.7869
+DNK,Denmark,_T,Total - all activities,S50T249,2023,22.5609
+EST,Estonia,_T,Total - all activities,S50T249,2023,8.0617
+FIN,Finland,_T,Total - all activities,S50T249,2023,26.3988
+DEU,Germany,_T,Total - all activities,S50T249,2023,16.2059
+GRC,Greece,_T,Total - all activities,S50T249,2023,5.6846
+HUN,Hungary,_T,Total - all activities,S50T249,2023,5.5358
+IRL,Ireland,_T,Total - all activities,S50T249,2023,17.7922
+ITA,Italy,_T,Total - all activities,S50T249,2023,7.298399999999999
+KOR,Korea,_T,Total - all activities,S50T249,2023,45.02
+LVA,Latvia,_T,Total - all activities,S50T249,2023,8.272400000000001
+LTU,Lithuania,_T,Total - all activities,S50T249,2023,8.7778
+LUX,Luxembourg,_T,Total - all activities,S50T249,2023,19.653599999999997
+NLD,Netherlands,_T,Total - all activities,S50T249,2023,19.7496
+NOR,Norway,_T,Total - all activities,S50T249,2023,17.865000000000002
+POL,Poland,_T,Total - all activities,S50T249,2023,6.4863
+PRT,Portugal,_T,Total - all activities,S50T249,2023,16.4254
+SVK,Slovak Republic,_T,Total - all activities,S50T249,2023,8.5689
+SVN,Slovenia,_T,Total - all activities,S50T249,2023,16.8464
+ESP,Spain,_T,Total - all activities,S50T249,2023,19.5702
+TUR,Türkiye,_T,Total - all activities,S50T249,2023,6.4733
+EU27,European Union (27 countries),_T,Total - all activities,S50T249,2023,13.070699999999999
+BRA,Brazil,_T,Total - all activities,S50T249,2023,23.64
+BGR,Bulgaria,_T,Total - all activities,S50T249,2023,5.528700000000001
+HRV,Croatia,_T,Total - all activities,S50T249,2023,11.1685
+ROU,Romania,_T,Total - all activities,S50T249,2023,2.3785
+AUT,Austria,_T,Total - all activities,S50T249,2025,44.5608
+BEL,Belgium,_T,Total - all activities,S50T249,2025,54.486599999999996
+CZE,Czechia,_T,Total - all activities,S50T249,2025,28.7878
+DNK,Denmark,_T,Total - all activities,S50T249,2025,58.270999999999994
+EST,Estonia,_T,Total - all activities,S50T249,2025,33.1016
+FIN,Finland,_T,Total - all activities,S50T249,2025,51.35340000000001
+FRA,France,_T,Total - all activities,S50T249,2025,30.807299999999998
+DEU,Germany,_T,Total - all activities,S50T249,2025,35.5608
+GRC,Greece,_T,Total - all activities,S50T249,2025,15.174999999999999
+HUN,Hungary,_T,Total - all activities,S50T249,2025,15.3394
+IRL,Ireland,_T,Total - all activities,S50T249,2025,28.0231
+ITA,Italy,_T,Total - all activities,S50T249,2025,27.620299999999997
+LVA,Latvia,_T,Total - all activities,S50T249,2025,19.7787
+LTU,Lithuania,_T,Total - all activities,S50T249,2025,30.364
+LUX,Luxembourg,_T,Total - all activities,S50T249,2025,43.6752
+NLD,Netherlands,_T,Total - all activities,S50T249,2025,46.6171
+NOR,Norway,_T,Total - all activities,S50T249,2025,45.344
+POL,Poland,_T,Total - all activities,S50T249,2025,14.7681
+PRT,Portugal,_T,Total - all activities,S50T249,2025,18.214199999999998
+SVK,Slovak Republic,_T,Total - all activities,S50T249,2025,23.0544
+SVN,Slovenia,_T,Total - all activities,S50T249,2025,30.6157
+ESP,Spain,_T,Total - all activities,S50T249,2025,30.098999999999997
+SWE,Sweden,_T,Total - all activities,S50T249,2025,49.6044
+TUR,Türkiye,_T,Total - all activities,S50T249,2025,9.3851
+EU27,European Union (27 countries),_T,Total - all activities,S50T249,2025,30.355700000000002
+BRA,Brazil,_T,Total - all activities,S50T249,2025,32.25
+BGR,Bulgaria,_T,Total - all activities,S50T249,2025,13.3044
+HRV,Croatia,_T,Total - all activities,S50T249,2025,25.499
+ROU,Romania,_T,Total - all activities,S50T249,2025,7.793500000000001
+FRA,France,_T,Total - all activities,S10T49,2023,4.7158
+SWE,Sweden,_T,Total - all activities,S10T49,2023,8.6914
+AUT,Austria,_T,Total - all activities,S10T49,2021,7.1392
+BEL,Belgium,_T,Total - all activities,S10T49,2021,8.000300000000001
+CZE,Czechia,_T,Total - all activities,S10T49,2021,2.748
+DNK,Denmark,_T,Total - all activities,S10T49,2021,19.7362
+EST,Estonia,_T,Total - all activities,S10T49,2021,1.7958999999999998
+FIN,Finland,_T,Total - all activities,S10T49,2021,12.3734
+FRA,France,_T,Total - all activities,S10T49,2021,5.0322
+DEU,Germany,_T,Total - all activities,S10T49,2021,8.9016
+GRC,Greece,_T,Total - all activities,S10T49,2021,1.9677
+HUN,Hungary,_T,Total - all activities,S10T49,2021,2.528
+IRL,Ireland,_T,Total - all activities,S10T49,2021,6.051200000000001
+ITA,Italy,_T,Total - all activities,S10T49,2021,5.3494
+LVA,Latvia,_T,Total - all activities,S10T49,2021,2.788
+LTU,Lithuania,_T,Total - all activities,S10T49,2021,3.1788
+LUX,Luxembourg,_T,Total - all activities,S10T49,2021,11.5264
+NLD,Netherlands,_T,Total - all activities,S10T49,2021,10.1037
+NOR,Norway,_T,Total - all activities,S10T49,2021,8.8688
+POL,Poland,_T,Total - all activities,S10T49,2021,1.8766
+PRT,Portugal,_T,Total - all activities,S10T49,2021,5.2878
+SVK,Slovak Republic,_T,Total - all activities,S10T49,2021,4.1112
+SVN,Slovenia,_T,Total - all activities,S10T49,2021,9.4197
+ESP,Spain,_T,Total - all activities,S10T49,2021,6.0684000000000005
+SWE,Sweden,_T,Total - all activities,S10T49,2021,7.625800000000001
+TUR,Türkiye,_T,Total - all activities,S10T49,2021,2.3304
+EU27,European Union (27 countries),_T,Total - all activities,S10T49,2021,6.1213999999999995
+BGR,Bulgaria,_T,Total - all activities,S10T49,2021,2.6019
+HRV,Croatia,_T,Total - all activities,S10T49,2021,8.0599
+ROU,Romania,_T,Total - all activities,S10T49,2021,1.0589
+KOR,Korea,_T,Total - all activities,S10T49,2022,28.750426189599622
+NLD,Netherlands,_T,Total - all activities,S10T49,2025,28.76
+OECD,OECD,_T,Total - all activities,S10T49,2021,5.764391939610577
+OECD,OECD,_T,Total - all activities,S10T49,2023,7.054247206235295
+OECD,OECD,_T,Total - all activities,S10T49,2024,12.14669326435484
+OECD,OECD,_T,Total - all activities,S10T49,2025,17.498779666
+OECD,OECD,_T,Total - all activities,S50T249,2021,11.65267166343189
+OECD,OECD,_T,Total - all activities,S50T249,2023,13.575360614
+OECD,OECD,_T,Total - all activities,S50T249,2024,20.768882461774194
+OECD,OECD,_T,Total - all activities,S50T249,2025,29.510964876333333
+KOR,Korea,_T,Total - all activities,S50T249,2022,21.181525207954184
+AUT,Austria,_T,Total - all activities,S50T249,2021,14.568200000000001
+BEL,Belgium,_T,Total - all activities,S50T249,2021,16.8921
+CZE,Czechia,_T,Total - all activities,S50T249,2021,7.630199999999999
+DNK,Denmark,_T,Total - all activities,S50T249,2021,37.2502
+EST,Estonia,_T,Total - all activities,S50T249,2021,5.3224
+FIN,Finland,_T,Total - all activities,S50T249,2021,26.6552
+FRA,France,_T,Total - all activities,S50T249,2021,13.0735
+DEU,Germany,_T,Total - all activities,S50T249,2021,14.798300000000001
+GRC,Greece,_T,Total - all activities,S50T249,2021,7.5349
+HUN,Hungary,_T,Total - all activities,S50T249,2021,3.7268000000000003
+IRL,Ireland,_T,Total - all activities,S50T249,2021,13.1887
+ITA,Italy,_T,Total - all activities,S50T249,2021,10.0236
+LVA,Latvia,_T,Total - all activities,S50T249,2021,6.7483
+LTU,Lithuania,_T,Total - all activities,S50T249,2021,7.709199999999999
+LUX,Luxembourg,_T,Total - all activities,S50T249,2021,14.8837
+NLD,Netherlands,_T,Total - all activities,S50T249,2021,21.438499999999998
+NOR,Norway,_T,Total - all activities,S50T249,2021,18.8253
+POL,Poland,_T,Total - all activities,S50T249,2021,4.9558
+PRT,Portugal,_T,Total - all activities,S50T249,2021,13.3961
+SVK,Slovak Republic,_T,Total - all activities,S50T249,2021,7.0085999999999995
+SVN,Slovenia,_T,Total - all activities,S50T249,2021,19.8376
+ESP,Spain,_T,Total - all activities,S50T249,2021,13.3622
+SWE,Sweden,_T,Total - all activities,S50T249,2021,18.0912
+TUR,Türkiye,_T,Total - all activities,S50T249,2021,3.5842
+EU27,European Union (27 countries),_T,Total - all activities,S50T249,2021,12.5501
+BGR,Bulgaria,_T,Total - all activities,S50T249,2021,5.1854
+HRV,Croatia,_T,Total - all activities,S50T249,2021,9.8549
+ROU,Romania,_T,Total - all activities,S50T249,2021,1.9026
+FRA,France,_T,Total - all activities,S50T249,2023,10.1577
+SWE,Sweden,_T,Total - all activities,S50T249,2023,13.513800000000002
+FRA,France,_T,Total - all activities,S_GE250,2023,20.9377
+SWE,Sweden,_T,Total - all activities,S_GE250,2023,37.8241
+AUT,Austria,_T,Total - all activities,S_GE250,2021,31.732100000000003
+BEL,Belgium,_T,Total - all activities,S_GE250,2021,41.4394
+CZE,Czechia,_T,Total - all activities,S_GE250,2021,24.3786
+DNK,Denmark,_T,Total - all activities,S_GE250,2021,66.2232
+EST,Estonia,_T,Total - all activities,S_GE250,2021,21.2329
+FIN,Finland,_T,Total - all activities,S_GE250,2021,51.172
+FRA,France,_T,Total - all activities,S_GE250,2021,30.9532
+DEU,Germany,_T,Total - all activities,S_GE250,2021,30.9174
+GRC,Greece,_T,Total - all activities,S_GE250,2021,9.8462
+HUN,Hungary,_T,Total - all activities,S_GE250,2021,13.232199999999999
+IRL,Ireland,_T,Total - all activities,S_GE250,2021,31.147399999999998
+ITA,Italy,_T,Total - all activities,S_GE250,2021,24.3317
+LVA,Latvia,_T,Total - all activities,S_GE250,2021,17.3267
+LTU,Lithuania,_T,Total - all activities,S_GE250,2021,18.8095
+LUX,Luxembourg,_T,Total - all activities,S_GE250,2021,38.9486
+NLD,Netherlands,_T,Total - all activities,S_GE250,2021,40.5624
+NOR,Norway,_T,Total - all activities,S_GE250,2021,43.1468
+POL,Poland,_T,Total - all activities,S_GE250,2021,17.4575
+PRT,Portugal,_T,Total - all activities,S_GE250,2021,28.2652
+SVK,Slovak Republic,_T,Total - all activities,S_GE250,2021,19.4441
+SVN,Slovenia,_T,Total - all activities,S_GE250,2021,36.4289
+ESP,Spain,_T,Total - all activities,S_GE250,2021,32.3441
+SWE,Sweden,_T,Total - all activities,S_GE250,2021,40.287
+TUR,Türkiye,_T,Total - all activities,S_GE250,2021,9.6196
+EU27,European Union (27 countries),_T,Total - all activities,S_GE250,2021,28.413800000000002
+BGR,Bulgaria,_T,Total - all activities,S_GE250,2021,14.7172
+HRV,Croatia,_T,Total - all activities,S_GE250,2021,21.5405
+ROU,Romania,_T,Total - all activities,S_GE250,2021,7.128900000000001
+KOR,Korea,_T,Total - all activities,S_GE250,2022,36.41706361
+OECD,OECD,_T,Total - all activities,S_GE250,2021,26.912959757751658
+OECD,OECD,_T,Total - all activities,S_GE250,2023,30.435072456470586
+OECD,OECD,_T,Total - all activities,S_GE250,2024,40.69958862967742
+OECD,OECD,_T,Total - all activities,S_GE250,2025,52.08475547866667
+USA,United States,_T,Total - all activities,S10T49,2021,4.959101215
+USA,United States,_T,Total - all activities,S50T249,2021,7.455010025
+USA,United States,_T,Total - all activities,S_GE250,2021,16.12508316
+JPN,Japan,_T,Total - all activities,S10T49,2021,2.2816
+JPN,Japan,_T,Total - all activities,S10T49,2023,6.7957
+CHE,Switzerland,_T,Total - all activities,S10T49,2021,8.945389924114309
+CHE,Switzerland,_T,Total - all activities,S10T49,2023,8.281438188
+CHE,Switzerland,_T,Total - all activities,S_GE250,2021,28.98538604
+CHE,Switzerland,_T,Total - all activities,S_GE250,2023,33.98782823
+JPN,Japan,_T,Total - all activities,S_GE250,2021,22.1487
+JPN,Japan,_T,Total - all activities,S_GE250,2023,34.61
+CHE,Switzerland,_T,Total - all activities,S50T249,2021,11.8117122
+CHE,Switzerland,_T,Total - all activities,S50T249,2023,15.55561126
+JPN,Japan,_T,Total - all activities,S50T249,2021,5.9397
+JPN,Japan,_T,Total - all activities,S50T249,2023,14.232800000000001
+AUS,Australia,J,Information and communication,S_GE10,2022,19.23
+AUS,Australia,L,Real estate activities,S_GE10,2022,10.84
+KOR,Korea,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,2.202083273897314
+KOR,Korea,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,38.55
+KOR,Korea,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,41.06
+JPN,Japan,M,"Professional, scientific and technical activities",S_GE10,2021,7.9195
+JPN,Japan,_T,Total - all activities,S_GE10,2021,3.5871
+JPN,Japan,N,Administrative and support service activities,S_GE10,2021,0.9631000000000001
+JPN,Japan,F,Construction,S_GE10,2021,0.7882
+JPN,Japan,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,4.0504
+JPN,Japan,H,Transportation and storage,S_GE10,2021,2.049
+JPN,Japan,I,Accommodation and food service activities,S_GE10,2021,4.2701
+JPN,Japan,J,Information and communication,S_GE10,2021,19.9239
+JPN,Japan,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,2.4329
+JPN,Japan,K,Financial and insurance activities,S_GE10,2021,17.9985
+JPN,Japan,C,Manufacturing,S_GE10,2021,3.7024000000000004
+JPN,Japan,L,Real estate activities,S_GE10,2021,3.2434000000000003
+JPN,Japan,M,"Professional, scientific and technical activities",S_GE10,2023,20.588800000000003
+JPN,Japan,_T,Total - all activities,S_GE10,2023,9.1715
+JPN,Japan,N,Administrative and support service activities,S_GE10,2023,9.0966
+JPN,Japan,F,Construction,S_GE10,2023,2.548
+JPN,Japan,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,9.6507
+JPN,Japan,H,Transportation and storage,S_GE10,2023,1.9783000000000002
+JPN,Japan,I,Accommodation and food service activities,S_GE10,2023,7.44
+JPN,Japan,J,Information and communication,S_GE10,2023,43.3797
+JPN,Japan,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,7.8909
+JPN,Japan,K,Financial and insurance activities,S_GE10,2023,25.1716
+JPN,Japan,C,Manufacturing,S_GE10,2023,9.712900000000001
+JPN,Japan,L,Real estate activities,S_GE10,2023,11.366900000000001
+CAN,Canada,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,3.5
+CAN,Canada,N,Administrative and support service activities,S_GE10,2021,7.7
+CAN,Canada,H,Transportation and storage,S_GE10,2021,3.1
+CAN,Canada,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,3.7
+CAN,Canada,N,Administrative and support service activities,S_GE10,2023,11.8
+CAN,Canada,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,6.5
+CHE,Switzerland,_T,Total - all activities,S_GE10,2021,9.556368819
+CHE,Switzerland,_T,Total - all activities,S_GE10,2023,9.949864529
+KOR,Korea,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2022,28.307493649025073
+USA,United States,_T,Total - all activities,S_GE10,2021,5.651547688
+USA,United States,C,Manufacturing,S_GE10,2021,4.6
+NLD,Netherlands,_T,Total - all activities,S_GE10,2025,33.2079
+NLD,Netherlands,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2025,27.453
+KOR,Korea,I,Accommodation and food service activities,S_GE10,2022,22.914741007201563
+KOR,Korea,H,Transportation and storage,S_GE10,2022,11.638006830174534
+KOR,Korea,M,"Professional, scientific and technical activities",S_GE10,2022,36.58088283853906
+KOR,Korea,_T,Total - all activities,S_GE10,2022,27.988619795321316
+KOR,Korea,F,Construction,S_GE10,2022,21.628183045937114
+KOR,Korea,L,Real estate activities,S_GE10,2022,66.57323057959768
+KOR,Korea,C,Manufacturing,S_GE10,2022,31.608799789853816
+KOR,Korea,K,Financial and insurance activities,S_GE10,2022,39.32872577485035
+KOR,Korea,N,Administrative and support service activities,S_GE10,2022,11.56804577184278
+KOR,Korea,J,Information and communication,S_GE10,2022,51.74335388
+AUT,Austria,L,Real estate activities,S_GE10,2021,5.5092
+AUT,Austria,C,Manufacturing,S_GE10,2021,9.611799999999999
+AUT,Austria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,9.350999999999999
+AUT,Austria,I,Accommodation and food service activities,S_GE10,2021,3.3139000000000003
+AUT,Austria,J,Information and communication,S_GE10,2021,30.269299999999998
+AUT,Austria,F,Construction,S_GE10,2021,3.1178
+AUT,Austria,N,Administrative and support service activities,S_GE10,2021,6.479699999999999
+AUT,Austria,H,Transportation and storage,S_GE10,2021,6.9796
+AUT,Austria,M,"Professional, scientific and technical activities",S_GE10,2021,20.9303
+AUT,Austria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,5.699400000000001
+AUT,Austria,_T,Total - all activities,S_GE10,2021,8.8306
+BEL,Belgium,H,Transportation and storage,S_GE10,2021,5.6944
+BEL,Belgium,J,Information and communication,S_GE10,2021,34.760400000000004
+BEL,Belgium,I,Accommodation and food service activities,S_GE10,2021,1.4261
+BEL,Belgium,N,Administrative and support service activities,S_GE10,2021,8.7036
+BEL,Belgium,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,6.0016
+BEL,Belgium,_T,Total - all activities,S_GE10,2021,10.321
+BEL,Belgium,F,Construction,S_GE10,2021,8.3033
+BEL,Belgium,M,"Professional, scientific and technical activities",S_GE10,2021,20.2405
+BEL,Belgium,C,Manufacturing,S_GE10,2021,10.4197
+BEL,Belgium,L,Real estate activities,S_GE10,2021,3.2958000000000003
+BEL,Belgium,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,10.3337
+CZE,Czechia,H,Transportation and storage,S_GE10,2021,3.3438000000000003
+CZE,Czechia,L,Real estate activities,S_GE10,2021,4.5131
+CZE,Czechia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,4.1154
+CZE,Czechia,I,Accommodation and food service activities,S_GE10,2021,0.9276
+CZE,Czechia,M,"Professional, scientific and technical activities",S_GE10,2021,9.2791
+CZE,Czechia,_T,Total - all activities,S_GE10,2021,4.4599
+CZE,Czechia,F,Construction,S_GE10,2021,0.3454
+CZE,Czechia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,4.4962
+CZE,Czechia,J,Information and communication,S_GE10,2021,21.222099999999998
+CZE,Czechia,C,Manufacturing,S_GE10,2021,4.1927
+CZE,Czechia,N,Administrative and support service activities,S_GE10,2021,3.0967000000000002
+DNK,Denmark,I,Accommodation and food service activities,S_GE10,2021,12.21
+DNK,Denmark,H,Transportation and storage,S_GE10,2021,21.2843
+DNK,Denmark,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,19.9967
+DNK,Denmark,N,Administrative and support service activities,S_GE10,2021,19.037000000000003
+DNK,Denmark,J,Information and communication,S_GE10,2021,54.7519
+DNK,Denmark,C,Manufacturing,S_GE10,2021,27.279799999999998
+DNK,Denmark,_T,Total - all activities,S_GE10,2021,23.8861
+DNK,Denmark,L,Real estate activities,S_GE10,2021,19.1367
+DNK,Denmark,M,"Professional, scientific and technical activities",S_GE10,2021,39.216899999999995
+DNK,Denmark,F,Construction,S_GE10,2021,8.8674
+DNK,Denmark,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,23.141000000000002
+EST,Estonia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,2.0018000000000002
+EST,Estonia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,2.4955000000000003
+EST,Estonia,I,Accommodation and food service activities,S_GE10,2021,0.1854
+EST,Estonia,J,Information and communication,S_GE10,2021,11.507299999999999
+EST,Estonia,L,Real estate activities,S_GE10,2021,0.0
+EST,Estonia,_T,Total - all activities,S_GE10,2021,2.7738
+EST,Estonia,M,"Professional, scientific and technical activities",S_GE10,2021,8.5122
+EST,Estonia,C,Manufacturing,S_GE10,2021,2.716
+EST,Estonia,H,Transportation and storage,S_GE10,2021,2.3598
+EST,Estonia,F,Construction,S_GE10,2021,0.6387
+EST,Estonia,N,Administrative and support service activities,S_GE10,2021,2.632
+FIN,Finland,_T,Total - all activities,S_GE10,2021,15.7888
+FIN,Finland,F,Construction,S_GE10,2021,9.3927
+FIN,Finland,M,"Professional, scientific and technical activities",S_GE10,2021,29.627399999999998
+FIN,Finland,C,Manufacturing,S_GE10,2021,16.2529
+FIN,Finland,N,Administrative and support service activities,S_GE10,2021,17.2756
+FIN,Finland,I,Accommodation and food service activities,S_GE10,2021,4.915
+FIN,Finland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,10.2795
+FIN,Finland,J,Information and communication,S_GE10,2021,40.6395
+FIN,Finland,H,Transportation and storage,S_GE10,2021,5.6955
+FIN,Finland,L,Real estate activities,S_GE10,2021,18.6714
+FRA,France,I,Accommodation and food service activities,S_GE10,2021,2.4722
+FRA,France,J,Information and communication,S_GE10,2021,23.5491
+FRA,France,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,5.7959
+FRA,France,H,Transportation and storage,S_GE10,2021,4.2416
+FRA,France,L,Real estate activities,S_GE10,2021,3.9195
+FRA,France,_T,Total - all activities,S_GE10,2021,6.665400000000001
+FRA,France,M,"Professional, scientific and technical activities",S_GE10,2021,15.2322
+FRA,France,F,Construction,S_GE10,2021,4.0934
+FRA,France,C,Manufacturing,S_GE10,2021,5.3277
+FRA,France,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,4.4817
+FRA,France,N,Administrative and support service activities,S_GE10,2021,7.278
+DEU,Germany,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,8.6953
+DEU,Germany,_T,Total - all activities,S_GE10,2021,10.5585
+DEU,Germany,I,Accommodation and food service activities,S_GE10,2021,3.8773
+DEU,Germany,M,"Professional, scientific and technical activities",S_GE10,2021,25.536900000000003
+DEU,Germany,F,Construction,S_GE10,2021,8.287899999999999
+DEU,Germany,N,Administrative and support service activities,S_GE10,2021,6.8464
+DEU,Germany,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,6.9605
+DEU,Germany,J,Information and communication,S_GE10,2021,28.7966
+DEU,Germany,C,Manufacturing,S_GE10,2021,9.1896
+DEU,Germany,H,Transportation and storage,S_GE10,2021,6.1353
+DEU,Germany,L,Real estate activities,S_GE10,2021,11.1494
+GRC,Greece,J,Information and communication,S_GE10,2021,11.1624
+GRC,Greece,L,Real estate activities,S_GE10,2021,0.8233
+GRC,Greece,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,1.9356000000000002
+GRC,Greece,I,Accommodation and food service activities,S_GE10,2021,0.11869999999999999
+GRC,Greece,H,Transportation and storage,S_GE10,2021,5.4268
+GRC,Greece,N,Administrative and support service activities,S_GE10,2021,1.8377999999999999
+GRC,Greece,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,1.5205
+GRC,Greece,C,Manufacturing,S_GE10,2021,5.3467
+GRC,Greece,M,"Professional, scientific and technical activities",S_GE10,2021,9.1968
+GRC,Greece,F,Construction,S_GE10,2021,2.8177
+GRC,Greece,_T,Total - all activities,S_GE10,2021,2.6113999999999997
+HUN,Hungary,I,Accommodation and food service activities,S_GE10,2021,0.6622
+HUN,Hungary,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,2.357
+HUN,Hungary,J,Information and communication,S_GE10,2021,13.0909
+HUN,Hungary,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,0.8989
+HUN,Hungary,H,Transportation and storage,S_GE10,2021,3.3235
+HUN,Hungary,N,Administrative and support service activities,S_GE10,2021,4.829
+HUN,Hungary,F,Construction,S_GE10,2021,0.5517
+HUN,Hungary,_T,Total - all activities,S_GE10,2021,2.9770000000000003
+HUN,Hungary,M,"Professional, scientific and technical activities",S_GE10,2021,3.7076
+HUN,Hungary,L,Real estate activities,S_GE10,2021,2.2966
+HUN,Hungary,C,Manufacturing,S_GE10,2021,4.0008
+IRL,Ireland,I,Accommodation and food service activities,S_GE10,2021,4.2663
+IRL,Ireland,J,Information and communication,S_GE10,2021,32.4005
+IRL,Ireland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,11.740499999999999
+IRL,Ireland,H,Transportation and storage,S_GE10,2021,4.9763
+IRL,Ireland,N,Administrative and support service activities,S_GE10,2021,12.2235
+IRL,Ireland,_T,Total - all activities,S_GE10,2021,7.879700000000001
+IRL,Ireland,F,Construction,S_GE10,2021,0.2712
+IRL,Ireland,M,"Professional, scientific and technical activities",S_GE10,2021,13.5859
+IRL,Ireland,C,Manufacturing,S_GE10,2021,8.8328
+IRL,Ireland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,1.6111
+IRL,Ireland,L,Real estate activities,S_GE10,2021,11.645
+ITA,Italy,L,Real estate activities,S_GE10,2021,3.1926
+ITA,Italy,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,5.4508
+ITA,Italy,M,"Professional, scientific and technical activities",S_GE10,2021,8.6801
+ITA,Italy,F,Construction,S_GE10,2021,5.2371
+ITA,Italy,_T,Total - all activities,S_GE10,2021,6.1747000000000005
+ITA,Italy,N,Administrative and support service activities,S_GE10,2021,6.2227
+ITA,Italy,C,Manufacturing,S_GE10,2021,6.6277
+ITA,Italy,J,Information and communication,S_GE10,2021,16.1891
+ITA,Italy,I,Accommodation and food service activities,S_GE10,2021,4.8231
+ITA,Italy,H,Transportation and storage,S_GE10,2021,3.0334
+LVA,Latvia,C,Manufacturing,S_GE10,2021,2.6126
+LVA,Latvia,J,Information and communication,S_GE10,2021,13.7105
+LVA,Latvia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,3.2807000000000004
+LVA,Latvia,I,Accommodation and food service activities,S_GE10,2021,0.2751
+LVA,Latvia,H,Transportation and storage,S_GE10,2021,3.4527
+LVA,Latvia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,2.4316999999999998
+LVA,Latvia,F,Construction,S_GE10,2021,3.3159
+LVA,Latvia,N,Administrative and support service activities,S_GE10,2021,4.0057
+LVA,Latvia,_T,Total - all activities,S_GE10,2021,3.723
+LVA,Latvia,L,Real estate activities,S_GE10,2021,2.6957
+LVA,Latvia,M,"Professional, scientific and technical activities",S_GE10,2021,9.2801
+LTU,Lithuania,J,Information and communication,S_GE10,2021,22.7723
+LTU,Lithuania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,2.9452
+LTU,Lithuania,H,Transportation and storage,S_GE10,2021,3.8441
+LTU,Lithuania,I,Accommodation and food service activities,S_GE10,2021,3.7975000000000003
+LTU,Lithuania,_T,Total - all activities,S_GE10,2021,4.4526
+LTU,Lithuania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,2.2058999999999997
+LTU,Lithuania,F,Construction,S_GE10,2021,1.1084
+LTU,Lithuania,N,Administrative and support service activities,S_GE10,2021,6.346499999999999
+LTU,Lithuania,M,"Professional, scientific and technical activities",S_GE10,2021,7.217700000000001
+LTU,Lithuania,C,Manufacturing,S_GE10,2021,5.060499999999999
+LTU,Lithuania,L,Real estate activities,S_GE10,2021,1.3043
+LUX,Luxembourg,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,5.2273
+LUX,Luxembourg,N,Administrative and support service activities,S_GE10,2021,16.0898
+LUX,Luxembourg,F,Construction,S_GE10,2021,11.2787
+LUX,Luxembourg,M,"Professional, scientific and technical activities",S_GE10,2021,20.8033
+LUX,Luxembourg,C,Manufacturing,S_GE10,2021,13.4797
+LUX,Luxembourg,_T,Total - all activities,S_GE10,2021,13.003
+LUX,Luxembourg,H,Transportation and storage,S_GE10,2021,10.0882
+LUX,Luxembourg,I,Accommodation and food service activities,S_GE10,2021,2.3518
+LUX,Luxembourg,J,Information and communication,S_GE10,2021,28.6935
+NLD,Netherlands,_T,Total - all activities,S_GE10,2021,13.1044
+NLD,Netherlands,F,Construction,S_GE10,2021,7.392600000000001
+NLD,Netherlands,N,Administrative and support service activities,S_GE10,2021,10.602599999999999
+NLD,Netherlands,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,11.3074
+NLD,Netherlands,M,"Professional, scientific and technical activities",S_GE10,2021,20.0467
+NLD,Netherlands,H,Transportation and storage,S_GE10,2021,11.4836
+NLD,Netherlands,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,13.4711
+NLD,Netherlands,I,Accommodation and food service activities,S_GE10,2021,4.9649
+NLD,Netherlands,J,Information and communication,S_GE10,2021,32.053
+NLD,Netherlands,C,Manufacturing,S_GE10,2021,12.4179
+NLD,Netherlands,L,Real estate activities,S_GE10,2021,16.7607
+NOR,Norway,L,Real estate activities,S_GE10,2021,12.8744
+NOR,Norway,F,Construction,S_GE10,2021,5.175
+NOR,Norway,M,"Professional, scientific and technical activities",S_GE10,2021,22.5381
+NOR,Norway,_T,Total - all activities,S_GE10,2021,10.8226
+NOR,Norway,N,Administrative and support service activities,S_GE10,2021,14.5917
+NOR,Norway,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,6.7248
+NOR,Norway,H,Transportation and storage,S_GE10,2021,3.4402000000000004
+NOR,Norway,I,Accommodation and food service activities,S_GE10,2021,2.291
+NOR,Norway,J,Information and communication,S_GE10,2021,41.9494
+NOR,Norway,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,13.618
+NOR,Norway,C,Manufacturing,S_GE10,2021,9.354
+POL,Poland,C,Manufacturing,S_GE10,2021,2.3329
+POL,Poland,L,Real estate activities,S_GE10,2021,1.7586000000000002
+POL,Poland,N,Administrative and support service activities,S_GE10,2021,4.1636
+POL,Poland,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,3.3874
+POL,Poland,_T,Total - all activities,S_GE10,2021,2.8622
+POL,Poland,F,Construction,S_GE10,2021,0.345
+POL,Poland,M,"Professional, scientific and technical activities",S_GE10,2021,6.481299999999999
+POL,Poland,I,Accommodation and food service activities,S_GE10,2021,0.9927999999999999
+POL,Poland,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,2.9714
+POL,Poland,H,Transportation and storage,S_GE10,2021,1.8499
+POL,Poland,J,Information and communication,S_GE10,2021,16.3459
+PRT,Portugal,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,7.3754
+PRT,Portugal,I,Accommodation and food service activities,S_GE10,2021,4.403300000000001
+PRT,Portugal,H,Transportation and storage,S_GE10,2021,7.376099999999999
+PRT,Portugal,L,Real estate activities,S_GE10,2021,3.5817
+PRT,Portugal,C,Manufacturing,S_GE10,2021,8.581800000000001
+PRT,Portugal,_T,Total - all activities,S_GE10,2021,7.1996
+PRT,Portugal,M,"Professional, scientific and technical activities",S_GE10,2021,10.3752
+PRT,Portugal,F,Construction,S_GE10,2021,1.0559
+PRT,Portugal,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,4.6665
+PRT,Portugal,N,Administrative and support service activities,S_GE10,2021,10.8058
+SVK,Slovak Republic,C,Manufacturing,S_GE10,2021,5.3968
+SVK,Slovak Republic,L,Real estate activities,S_GE10,2021,0.7551
+SVK,Slovak Republic,J,Information and communication,S_GE10,2021,18.1887
+SVK,Slovak Republic,I,Accommodation and food service activities,S_GE10,2021,1.2458
+SVK,Slovak Republic,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,5.6833
+SVK,Slovak Republic,M,"Professional, scientific and technical activities",S_GE10,2021,3.6681
+SVK,Slovak Republic,_T,Total - all activities,S_GE10,2021,5.1924
+SVK,Slovak Republic,F,Construction,S_GE10,2021,2.116
+SVK,Slovak Republic,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,4.0647
+SVK,Slovak Republic,H,Transportation and storage,S_GE10,2021,6.2327
+SVK,Slovak Republic,N,Administrative and support service activities,S_GE10,2021,8.6037
+SVN,Slovenia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,12.2797
+SVN,Slovenia,H,Transportation and storage,S_GE10,2021,12.520700000000001
+SVN,Slovenia,I,Accommodation and food service activities,S_GE10,2021,5.0754
+SVN,Slovenia,N,Administrative and support service activities,S_GE10,2021,9.023
+SVN,Slovenia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,12.2098
+SVN,Slovenia,_T,Total - all activities,S_GE10,2021,11.7312
+SVN,Slovenia,F,Construction,S_GE10,2021,4.1611
+SVN,Slovenia,M,"Professional, scientific and technical activities",S_GE10,2021,18.5931
+SVN,Slovenia,C,Manufacturing,S_GE10,2021,12.573799999999999
+SVN,Slovenia,J,Information and communication,S_GE10,2021,39.646100000000004
+ESP,Spain,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,6.6237
+ESP,Spain,H,Transportation and storage,S_GE10,2021,9.021700000000001
+ESP,Spain,M,"Professional, scientific and technical activities",S_GE10,2021,13.722500000000002
+ESP,Spain,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,4.9656
+ESP,Spain,_T,Total - all activities,S_GE10,2021,7.6652
+ESP,Spain,I,Accommodation and food service activities,S_GE10,2021,3.5651
+ESP,Spain,F,Construction,S_GE10,2021,3.7692000000000005
+ESP,Spain,N,Administrative and support service activities,S_GE10,2021,7.765700000000001
+ESP,Spain,L,Real estate activities,S_GE10,2021,12.873899999999999
+ESP,Spain,J,Information and communication,S_GE10,2021,26.6528
+ESP,Spain,C,Manufacturing,S_GE10,2021,7.417999999999999
+SWE,Sweden,I,Accommodation and food service activities,S_GE10,2021,4.2012
+SWE,Sweden,J,Information and communication,S_GE10,2021,30.808600000000002
+SWE,Sweden,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,8.4998
+SWE,Sweden,L,Real estate activities,S_GE10,2021,9.6004
+SWE,Sweden,C,Manufacturing,S_GE10,2021,8.8703
+SWE,Sweden,H,Transportation and storage,S_GE10,2021,3.7053999999999996
+SWE,Sweden,_T,Total - all activities,S_GE10,2021,9.9228
+SWE,Sweden,F,Construction,S_GE10,2021,2.3165999999999998
+SWE,Sweden,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,16.753999999999998
+SWE,Sweden,M,"Professional, scientific and technical activities",S_GE10,2021,16.471
+SWE,Sweden,N,Administrative and support service activities,S_GE10,2021,8.576699999999999
+TUR,Türkiye,L,Real estate activities,S_GE10,2021,2.0955000000000004
+TUR,Türkiye,_T,Total - all activities,S_GE10,2021,2.6874
+TUR,Türkiye,F,Construction,S_GE10,2021,1.7426000000000001
+TUR,Türkiye,N,Administrative and support service activities,S_GE10,2021,1.704
+TUR,Türkiye,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,2.5382
+TUR,Türkiye,J,Information and communication,S_GE10,2021,17.589
+TUR,Türkiye,H,Transportation and storage,S_GE10,2021,1.7634
+TUR,Türkiye,I,Accommodation and food service activities,S_GE10,2021,1.4131
+TUR,Türkiye,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,1.6816999999999998
+TUR,Türkiye,M,"Professional, scientific and technical activities",S_GE10,2021,3.546
+TUR,Türkiye,C,Manufacturing,S_GE10,2021,3.1234
+EU27,European Union (27 countries),L,Real estate activities,S_GE10,2021,7.1096
+EU27,European Union (27 countries),F,Construction,S_GE10,2021,4.6178
+EU27,European Union (27 countries),H,Transportation and storage,S_GE10,2021,5.2196
+EU27,European Union (27 countries),_T,Total - all activities,S_GE10,2021,7.6471
+EU27,European Union (27 countries),G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,6.5055000000000005
+EU27,European Union (27 countries),M,"Professional, scientific and technical activities",S_GE10,2021,17.3905
+EU27,European Union (27 countries),I,Accommodation and food service activities,S_GE10,2021,3.267
+EU27,European Union (27 countries),J,Information and communication,S_GE10,2021,25.3722
+EU27,European Union (27 countries),C,Manufacturing,S_GE10,2021,6.9322
+EU27,European Union (27 countries),G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,6.0032000000000005
+EU27,European Union (27 countries),N,Administrative and support service activities,S_GE10,2021,7.1861
+BGR,Bulgaria,F,Construction,S_GE10,2021,1.4744
+BGR,Bulgaria,M,"Professional, scientific and technical activities",S_GE10,2021,3.6784999999999997
+BGR,Bulgaria,C,Manufacturing,S_GE10,2021,2.884
+BGR,Bulgaria,_T,Total - all activities,S_GE10,2021,3.2883000000000004
+BGR,Bulgaria,J,Information and communication,S_GE10,2021,20.8168
+BGR,Bulgaria,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,2.8715
+BGR,Bulgaria,N,Administrative and support service activities,S_GE10,2021,2.8849
+BGR,Bulgaria,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,1.8259
+BGR,Bulgaria,H,Transportation and storage,S_GE10,2021,1.915
+HRV,Croatia,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,8.485
+HRV,Croatia,N,Administrative and support service activities,S_GE10,2021,5.1607
+HRV,Croatia,J,Information and communication,S_GE10,2021,25.798700000000004
+HRV,Croatia,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,9.173399999999999
+HRV,Croatia,_T,Total - all activities,S_GE10,2021,8.7384
+HRV,Croatia,C,Manufacturing,S_GE10,2021,8.2898
+HRV,Croatia,I,Accommodation and food service activities,S_GE10,2021,7.383000000000001
+HRV,Croatia,H,Transportation and storage,S_GE10,2021,7.5156
+HRV,Croatia,F,Construction,S_GE10,2021,4.8521
+HRV,Croatia,M,"Professional, scientific and technical activities",S_GE10,2021,13.2455
+ROU,Romania,L,Real estate activities,S_GE10,2021,0.3885
+ROU,Romania,C,Manufacturing,S_GE10,2021,1.2764
+ROU,Romania,H,Transportation and storage,S_GE10,2021,0.3061
+ROU,Romania,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,0.4203
+ROU,Romania,I,Accommodation and food service activities,S_GE10,2021,0.2691
+ROU,Romania,J,Information and communication,S_GE10,2021,8.7967
+ROU,Romania,F,Construction,S_GE10,2021,0.0472
+ROU,Romania,M,"Professional, scientific and technical activities",S_GE10,2021,6.6829
+ROU,Romania,_T,Total - all activities,S_GE10,2021,1.3826
+ROU,Romania,N,Administrative and support service activities,S_GE10,2021,3.0364999999999998
+ROU,Romania,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,0.9299
+FRA,France,I,Accommodation and food service activities,S_GE10,2023,2.4686
+FRA,France,J,Information and communication,S_GE10,2023,29.56
+FRA,France,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,4.8351999999999995
+FRA,France,H,Transportation and storage,S_GE10,2023,2.3512
+FRA,France,L,Real estate activities,S_GE10,2023,7.0201
+FRA,France,_T,Total - all activities,S_GE10,2023,5.8845
+FRA,France,M,"Professional, scientific and technical activities",S_GE10,2023,13.745099999999999
+FRA,France,F,Construction,S_GE10,2023,2.0852
+FRA,France,C,Manufacturing,S_GE10,2023,4.8674
+FRA,France,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,2.9427
+FRA,France,N,Administrative and support service activities,S_GE10,2023,5.601500000000001
+SWE,Sweden,I,Accommodation and food service activities,S_GE10,2023,3.1767999999999996
+SWE,Sweden,J,Information and communication,S_GE10,2023,36.8488
+SWE,Sweden,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,11.566
+SWE,Sweden,L,Real estate activities,S_GE10,2023,17.752100000000002
+SWE,Sweden,C,Manufacturing,S_GE10,2023,7.4675
+SWE,Sweden,H,Transportation and storage,S_GE10,2023,4.7414
+SWE,Sweden,_T,Total - all activities,S_GE10,2023,10.3737
+SWE,Sweden,F,Construction,S_GE10,2023,2.7788
+SWE,Sweden,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,9.692499999999999
+SWE,Sweden,M,"Professional, scientific and technical activities",S_GE10,2023,20.6922
+SWE,Sweden,N,Administrative and support service activities,S_GE10,2023,8.304599999999999
+OECD,OECD,M,"Professional, scientific and technical activities",S_GE10,2024,27.04025164517241
+OECD,OECD,_T,Total - all activities,S_GE10,2021,7.263013394575758
+OECD,OECD,_T,Total - all activities,S_GE10,2024,14.278847707225806
+OECD,OECD,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2021,6.148945343229911
+OECD,OECD,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2024,15.304612043384616
+OECD,OECD,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2021,5.2469709275937495
+OECD,OECD,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2024,12.058977912142856
+OECD,OECD,F,Construction,S_GE10,2021,3.3903274772693757
+OECD,OECD,F,Construction,S_GE10,2024,6.839248872034482
+OECD,OECD,N,Administrative and support service activities,S_GE10,2021,7.163641808817725
+OECD,OECD,N,Administrative and support service activities,S_GE10,2024,14.835839554689656
+OECD,OECD,L,Real estate activities,S_GE10,2021,5.838300043969588
+OECD,OECD,L,Real estate activities,S_GE10,2024,13.893465980357144
+OECD,OECD,H,Transportation and storage,S_GE10,2021,5.52666193227095
+OECD,OECD,H,Transportation and storage,S_GE10,2024,9.482129538482758
+OECD,OECD,C,Manufacturing,S_GE10,2021,7.2431789535454545
+OECD,OECD,C,Manufacturing,S_GE10,2024,13.1061996007
+OECD,OECD,J,Information and communication,S_GE10,2021,24.04010585672815
+OECD,OECD,J,Information and communication,S_GE10,2024,45.76343713862069
+OECD,OECD,I,Accommodation and food service activities,S_GE10,2021,2.9823857281163333
+OECD,OECD,I,Accommodation and food service activities,S_GE10,2024,7.727398712896552
+OECD,OECD,_T,Total - all activities,S_GE10,2025,20.3010710412
+OECD,OECD,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2025,23.16729678251852
+OECD,OECD,C,Manufacturing,S_GE10,2025,19.459475449
+OECD,OECD,L,Real estate activities,S_GE10,2023,9.348750434133335
+OECD,OECD,J,Information and communication,S_GE10,2023,28.6548881375
+OECD,OECD,_T,Total - all activities,S_GE10,2023,8.734645692558825
+OECD,OECD,F,Construction,S_GE10,2023,4.250358528129032
+OECD,OECD,M,"Professional, scientific and technical activities",S_GE10,2023,15.70004149035484
+OECD,OECD,G47,"Retail trade, except of motor vehicles and motorcycles",S_GE10,2023,6.297006867903226
+OECD,OECD,H,Transportation and storage,S_GE10,2023,6.4752151860625
+OECD,OECD,G46,"Wholesale trade, except of motor vehicles and motorcycles",S_GE10,2023,8.693714443413793
+OECD,OECD,N,Administrative and support service activities,S_GE10,2023,8.6683401444375
+OECD,OECD,I,Accommodation and food service activities,S_GE10,2023,4.7103782535625
+OECD,OECD,C,Manufacturing,S_GE10,2023,8.20751786369697

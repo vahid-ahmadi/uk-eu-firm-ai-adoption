@@ -38,6 +38,14 @@ Splitting by firm size tells a different story (March 2026 for the UK, 2026 for 
 
 Firms with 250 or more employees are only about 3% of firms with 10 or more, so the overall figures match even though large firms differ by 26 points and medium firms by 4 to 7. The overall figure counts firms, not workers, so it mostly reflects firms with 10 to 49 employees. Weighted by employment, the comparison would look less even; neither source publishes that. The large-firm gap is not new: it was 17 points in 2024 (23.8% against 41.2%) and 24 points in 2025 (31.2% against 55.0%). The ONS publishes no confidence intervals for these figures, but with about 2,000 large firms responding, sampling error is of the order of 2 points, far smaller than the gap.
 
+## The same sectors lead and trail
+
+The ONS publishes AI use by sector only for firms of all sizes, including those with fewer than 10 employees, while Eurostat publishes it for firms with 10 or more. The levels are therefore not comparable: across all sectors, the UK figure is 25.9% for all firm sizes against 32.1% for firms with 10 or more employees. The order of sectors is. In both, information and communication (UK 49%, EU 71% to 79%) and professional, scientific and technical services (40%, 57%) lead, and construction (13%, 23%), transport and storage (8%, 22%) and hospitality (15%, 22%) trail. Across the nine sectors that can be matched, the rank correlation between the UK and EU orderings is 0.92.
+
+![By sector](https://raw.githubusercontent.com/vahid-ahmadi/uk-eu-firm-ai-adoption/main/charts/6_sectors.png)
+
+The UK gap is widest in transport (13 points), real estate (14), information and communication (22 to 30) and professional services (17), and narrowest in administrative services and retail (5 to 6 points). Some of that pattern may reflect how many micro firms each UK sector has, which the published tables do not show. A clean comparison would need the ONS to publish sector figures for firms with 10 or more employees.
+
 ## How much of the gap is real?
 
 Three differences between the surveys could explain part of it.
@@ -50,9 +58,25 @@ Three differences between the surveys could explain part of it.
 
 Two more differences matter. Response to BICS is voluntary, and only about a quarter to three in ten firms reply, so non-response could bias the UK figures in either direction. And the two surveys are weighted differently: BICS so that each business counts equally across the UK business population, Eurostat to each country's enterprise population.
 
+## Beyond Europe
+
+Comparing the UK with the US, Canada and other G20 economies is harder. The OECD collects AI figures on the same basis as Eurostat for some non-European countries, but its latest figures are old: Korea 32.9% (2024), Brazil 17.5% (2025), Japan 9.2% (2023), Canada 8.3% (2023) and the US 5.7% (2021). Türkiye, which follows Eurostat's survey, reports 13.9% for 2026. The UK does not appear in the OECD's AI figures.
+
+National statistics offices publish newer figures, each with its own question. The US Census Bureau found 19.8% of employer businesses had used AI in any business function in the two weeks to 3 May 2026, and 37% of those with 250 or more employees. Statistics Canada found 19.2% of employer businesses had used AI to produce goods or deliver services in the previous 12 months (April to May 2026). The Australian Bureau of Statistics found around 12% of employing businesses used AI in 2024–25, and 35% of those with 200 or more employees. These surveys include firms with fewer than 10 employees, which lowers their figures, so they cannot be set against the UK's 32.1% for firms with 10 or more.
+
+![Official figures beyond Europe](https://raw.githubusercontent.com/vahid-ahmadi/uk-eu-firm-ai-adoption/main/charts/4_beyond_europe_official.png)
+
+One survey does ask the same question across countries. Economists at the Bank of England, the Federal Reserve Bank of Atlanta, Stanford and other institutions asked senior executives in seven G20 countries which AI technologies their firms use, with the same list of technologies as the ONS survey. In May to July 2026, the share using at least one was 95% in the US, 88% in the UK, 82% in Canada, 78% in Germany, 68% in Australia, 64% in Mexico and 56% in South Africa. Two caveats apply. Executive panels report far higher use than official surveys: the UK panel gives 88% against 35% in the ONS survey for firms with 10 or more employees in June 2026. And the panels are weighted differently: the US, UK, German and Mexican figures are weighted by employment, the Canadian, Australian and South African ones count each firm equally, which gives lower figures. With that in mind, the UK sits near the top of this group, close to Canada and the US.
+
+![Executive survey across seven G20 countries](https://raw.githubusercontent.com/vahid-ahmadi/uk-eu-firm-ai-adoption/main/charts/5_executive_survey_g20.png)
+
+For China, India, Indonesia, Saudi Arabia, Argentina and Russia I found no official figure on firms' AI use that could be compared.
+
 ## What the data can and cannot say
 
 First, the official data do not show UK firms as a whole behind EU firms on the share using any AI: among firms with 10 or more employees the two figures have been within a point of each other each spring since 2024. That average counts firms, so it mostly reflects those with 10 to 49 employees. Second, UK medium and large firms report less AI use than their EU counterparts, under any assumption about the "not sure" answers (a gap of 4 to 26 points for large firms). How much of that gap reflects survey design and how much reflects behaviour cannot be settled with the published data. A closer comparison would need the UK survey to ask about Eurostat's eight technologies without a "not sure" option, or either office to publish results on matched definitions and industries.
+
+Outside Europe, official figures are either old or measured differently, and the only like-for-like cross-country source, a survey of executives, puts the UK near the top of seven G20 economies.
 
 Neither survey says how much firms use AI, only whether they use it at all. A firm where one person drafts emails with a chatbot counts the same as one that has rebuilt its operations around AI.
 

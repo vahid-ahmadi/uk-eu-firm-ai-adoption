@@ -68,6 +68,17 @@ Text mining 52.1, speech recognition 38.7, AI process automation 33.7, natural l
 4. Eurostat's 2025 figures under NACE Rev. 2.1 are estimates based on NACE Rev. 2 results (Eurostat news release, 15 Dec 2026).
 5. Neither survey measures intensity of use.
 
+## Sectors
+
+UK: ONS BICS wave 153 (16–29 March 2026), industry rows, all firm sizes (0+ employees); ONS does not publish industry by size. EU: Eurostat `isoc_e_aitn`, firms with 10+ employees, 2026, NACE Rev. 2.1. Matching: manufacturing C=C; construction F=F; wholesale and retail G=G; transport H=H; accommodation and food I=I; information and communication (ONS, SIC 2007 J) = Eurostat J and K under NACE Rev. 2.1, shown as the range between them; real estate (SIC L) = Rev. 2.1 M; professional, scientific and technical (SIC M) = Rev. 2.1 N; administrative and support (SIC N) = Rev. 2.1 O. Rank correlation of the nine sectors (EU midpoint for ICT): 0.92. Table: `data/processed/sector_comparison.csv`.
+
+## Beyond Europe
+
+- OECD ICT Access and Usage by Businesses, indicator G14_B (businesses using AI), firms with 10+ employees, latest year per country: Korea 32.9 (2024), Brazil 17.5 (2025), Japan 9.2 (2023), Canada 8.3 (2023), Australia 3.4 (2022), US 5.7 (2021). No UK. `data/processed/oecd_ict_business_ai.csv`.
+- Türkiye: Eurostat `isoc_e_aits`, 13.9 (2026).
+- National surveys (`data/national_surveys.csv`, each checked against the source page): US Census BTOS 19.8% of employer businesses, any business function, past two weeks to 3 May 2026; 37% of firms with 250+ employees (Dec 2025–May 2026). Statistics Canada CSBC 19.2% of employer businesses, AI to produce goods or deliver services in the past 12 months, collected 1 April–6 May 2026. ABS Business Characteristics Survey around 12% of employing businesses in 2024–25; around 35% of businesses with 200+ persons employed.
+- Executive survey (`data/executive_survey.csv`, taken from the "Firm Data on AI" dashboard data, wave May–July 2026, file `data/raw/firm_data_ai_current_adoption.js`): US 94.9 (n=1,012), UK 87.9 (1,964), Canada 81.9 (872), Germany 77.9 (2,303), Australia 68.4 (908), Mexico 63.7 (1,719), South Africa 56.4 (101). US, UK, Germany and Mexico are employment-weighted; Canada, Australia and South Africa equal-weighted. The paper's February 2026 version (Atlanta Fed WP 2026-3) reports firm shares for Nov 2025–Jan 2026 of US 78, UK 71, Germany 65, Australia 59; the dashboard gives higher US values for the same wave (93.5), so the two use different weighting for the US. Technology list identical to the ONS BICS question.
+
 ## Links
 
 - ONS BICS datasets: https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomy
@@ -75,4 +86,9 @@ Text mining 52.1, speech recognition 38.7, AI process automation 33.7, natural l
 - Eurostat news release, 15 Dec 2026: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2
 - Eurostat metadata: https://ec.europa.eu/eurostat/cache/metadata/EN/isoc_e_esms.htm
 - Eurostat, Use of AI in enterprises: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises
+- Census BTOS AI story (May 2026): https://census.gov/library/stories/2026/05/ai-use-businesses.html
+- Statistics Canada, The Daily, 27 May 2026: https://www150.statcan.gc.ca/n1/daily-quotidien/260527/dq260527a-eng.htm
+- ABS, business adoption of AI 2024–25: https://www.abs.gov.au/media-centre/media-releases/business-adoption-artificial-intelligence-accelerates-2024-25
+- Firm Data on AI dashboard: https://www.firm-data-ai.com/ ; NBER WP 34836: https://www.nber.org/papers/w34836
+- OECD ICT Access and Usage by Businesses (SDMX): https://sdmx.oecd.org/public/rest/data/OECD.STI.DEP,DSD_ICT_B@DF_BUSINESSES,1.1/.A.G14_B.PT_ENT...
 - Example national questionnaire (Luxembourg, STATEC): https://statistiques.public.lu/dam-assets/fr/enquetes/enquetes-entreprises/tic-structurelles-entreprises/EN-questionnaire.pdf
