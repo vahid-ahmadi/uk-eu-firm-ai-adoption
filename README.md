@@ -6,6 +6,7 @@ Main finding: across firms with 10 or more employees, the UK and EU-27 are level
 
 - `post/draft.md`: the write-up
 - `METHODS.md`: sources, definitions, every number
+- `site/`: newsletter-style page with Substack copy buttons, built by `scripts/site.py`
 - `charts/`: six charts (over time, by size, UK among EU, beyond Europe, executive survey across seven countries, sectors)
 - `data/raw/`: downloaded source files; `data/processed/`: tidy CSVs
 

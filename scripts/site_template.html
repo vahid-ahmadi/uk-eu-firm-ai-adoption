@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UK and EU firms' AI use</title>
+<meta name="claude:search" content="A newsletter-style article page comparing the share of UK and EU firms using AI, from the ONS business survey and Eurostat's 2026 enterprise survey. Readers scroll a single serif reading column with six charts, copy buttons for pasting into Substack, and a methods footer. Looks like a blog or newsletter post draft.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#1b1b1b,#ececec);--mute:light-dark(#6b6b6b,#a3a3a3);--line:light-dark(#e8e8e8,#2c2c2c);--acc:#0f766e;--soft:light-dark(#f4f7f6,#1d2423)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 "Newsreader",Georgia,serif;overflow-x:clip}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top div{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px;font:600 15px/1 Inter,system-ui,sans-serif}
+.logo{width:32px;height:32px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center;font:700 15px Inter,sans-serif}
+.top a.btn{margin-left:auto;background:var(--acc);color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font:600 14px Inter,sans-serif}
+main{max-width:728px;margin:0 auto;padding:48px 20px 80px}
+.draft{display:inline-block;font:600 12px Inter,sans-serif;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:99px;margin-bottom:18px}
+h1{font:700 clamp(32px,5vw,42px)/1.12 "Newsreader",Georgia,serif;margin:0 0 12px;letter-spacing:-.01em}
+.sub{font:400 22px/1.4 "Newsreader",Georgia,serif;color:var(--mute);margin:0 0 26px}
+.by{display:flex;align-items:center;gap:12px;padding:14px 0;border-block:1px solid var(--line);font:14px/1.35 Inter,sans-serif;margin-bottom:34px}
+.av{width:42px;height:42px;border-radius:50%;background:var(--soft);color:var(--acc);display:grid;place-items:center;font:700 15px Inter,sans-serif}
+.by b{font-weight:600;color:var(--ink)}.by span{color:var(--mute)}
+.by a{margin-left:auto;color:var(--mute);font-size:13px}
+h2{font:700 27px/1.25 "Newsreader",Georgia,serif;margin:44px 0 10px}
+p,li{margin:0 0 20px} ul{padding-left:24px} li{margin-bottom:8px}
+a{color:var(--acc)} strong{font-weight:700}
+figure{margin:34px -20px;}
+figure img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}
+:root[data-theme=dark] figure img,@media(prefers-color-scheme:dark){}
+.scroll{overflow-x:auto;margin:6px 0 22px}
+table{border-collapse:collapse;width:100%;font:15px/1.4 Inter,sans-serif}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left} th{font-weight:600;color:var(--mute);font-size:13px}
+hr{border:0;border-top:1px solid var(--line);margin:44px 0 22px}
+main>p:last-child,hr+p{font:14px/1.6 Inter,sans-serif;color:var(--mute)}
+p em:only-child{font:14px/1.5 Inter,sans-serif;color:var(--mute);font-style:normal;display:block;margin-top:-10px}
+@media(min-width:780px){figure{margin:38px -40px}}
+
+.bar{position:sticky;top:57px;z-index:4;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 30px;font:14px/1.45 Inter,sans-serif}
+.bar b{display:block;margin-bottom:8px;font-weight:600}
+.bar .row{display:flex;flex-wrap:wrap;gap:8px}
+.bar button{font:600 14px Inter,sans-serif;border:1px solid var(--acc);background:var(--bg);color:var(--acc);padding:8px 14px;border-radius:8px;cursor:pointer}
+.bar button.main{background:var(--acc);color:#fff}
+.bar button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.bar .msg{margin-top:8px;color:var(--mute);min-height:1.45em}
+.bar details{margin-top:6px;color:var(--mute)} .bar summary{cursor:pointer}
+.bar ol{margin:6px 0 0;padding-left:20px} .bar li{margin:0 0 4px}
+figure .dl{display:inline-block;margin-top:6px;font:13px Inter,sans-serif;color:var(--mute)}
+</style></head><body>
+<header class="top"><div><span class="logo">VA</span>Vahid Ahmadi<a class="btn" href="https://github.com/vahid-ahmadi/uk-eu-firm-ai-adoption">Data and code</a></div></header>
+<main>
+<div class="bar" role="region" aria-label="Copy to Substack">
+<b>Copy into Substack</b>
+<div class="row"><button data-copy="title">Copy title</button><button data-copy="sub">Copy subtitle</button><button class="main" data-copy="body">Copy post body</button></div>
+<div class="msg" aria-live="polite"></div>
+<details><summary>How to paste</summary><ol>
+<li>In Substack, start a new post. Paste the title and subtitle into their own fields.</li>
+<li>Click into the body and paste the post body. Headings, links, bold text and charts come across; the table becomes a short list, since Substack has no tables.</li>
+<li>If a chart does not appear, use its "Download chart" link and drag the image in. Charts load from the public GitHub repo.</li>
+</ol></details>
+</div>
+<span class="draft">Draft · not yet published</span>
+<h1 id="t">{{TITLE}}</h1>
+<p class="sub" id="s">{{SUB}}</p>
+<div class="by"><span class="av">VA</span><div><b>Vahid Ahmadi</b><br><span>16 Dec 2026 · 9 min read</span></div><a href="https://github.com/vahid-ahmadi/uk-eu-firm-ai-adoption/blob/main/METHODS.md">Methods</a></div>
+<article id="b">
+{{BODY}}
+</article>
+</main>
+<script>
+const msg=document.querySelector('.msg');
+function bodyHTML(){const c=document.getElementById('b').cloneNode(true);
+ c.querySelectorAll('.no-copy').forEach(e=>e.remove());
+ c.querySelectorAll('img[data-abs]').forEach(i=>{i.src=i.dataset.abs;i.removeAttribute('data-abs')});
+ c.querySelectorAll('figure').forEach(f=>{const p=document.createElement('p');p.append(...f.childNodes);f.replaceWith(p)});
+ return c.innerHTML}
+function fallback(html){const d=document.createElement('div');d.innerHTML=html;d.style.cssText='position:fixed;left:-9999px;top:0';document.body.append(d);
+ const r=document.createRange();r.selectNodeContents(d);const s=getSelection();s.removeAllRanges();s.addRange(r);
+ let ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();d.remove();return ok}
+async function copy(kind){
+ const text=kind==='title'?document.getElementById('t').textContent:kind==='sub'?document.getElementById('s').textContent:null;
+ const html=kind==='body'?bodyHTML():null;
+ try{
+  if(html)await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([document.getElementById('b').innerText],{type:'text/plain'})})]);
+  else await navigator.clipboard.writeText(text);
+  msg.textContent=(kind==='body'?'Post body':kind==='title'?'Title':'Subtitle')+' copied. Paste it into Substack.';
+ }catch(e){
+  const ok=html?fallback(html):fallback(text.replace(/&/g,'&amp;').replace(/</g,'&lt;'));
+  if(ok){msg.textContent='Copied. Paste it into Substack.'}
+  else{const r=document.createRange();r.selectNodeContents(kind==='body'?document.getElementById('b'):document.getElementById(kind==='title'?'t':'s'));
+   const s=getSelection();s.removeAllRanges();s.addRange(r);msg.textContent='Your browser blocked copying. The text is selected: press Cmd+C, then paste into Substack.'}
+ }}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy)));
+</script>
+</body></html>
