@@ -22,7 +22,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-CHOSEN = "3a"
+CHOSEN = "4a"
 W, H = 1456, 816
 C = dict(deep="#0b352e", ground="#12493f", mid="#2c7564", mid2="#24695a", sage="#6fa594",
          mint="#bcd9cd", paper="#f5f0e4", warm="#e07b4c")
@@ -512,7 +512,11 @@ def boat(o, cx, wy, s, ref, crew=1):
     o.append(f'<path d="M{cx+5*s:.1f} {top+10*s:.1f} L{cx+84*s:.1f} {deck-7*s:.1f} H{cx+5*s:.1f} Z" fill="{C["mint"]}"/>')                 # jib
     o.append(f'<path d="M{cx+5*s:.1f} {top+10*s:.1f} L{cx+38*s:.1f} {deck-7*s:.1f} H{cx+5*s:.1f} Z" fill="{C["paper"]}" opacity="0.55"/>')
     sw = 130 * s
-    o.append(kite(ref, cx - 4 * s - sw, top + 14 * s, sw))                                                                              # the flag mainsail
+    sy = top + 14 * s
+    o.append(kite(ref, cx - 4 * s - sw, sy, sw))                                                                                        # the flag mainsail
+    for yy in (sy, sy + sw * BH / BW):                                                                                                  # yard and boom
+        o.append(f'<path d="M{cx-8*s-sw:.1f} {yy:.1f} H{cx:.1f}" stroke="{C["paper"]}" stroke-width="{max(2, 2*s):.1f}" stroke-linecap="round"/>')
+    o.append(f'<path d="M{cx-4*s-sw:.1f} {sy+sw*BH/BW:.1f} L{cx-132*s:.1f} {deck:.1f}" stroke="{C["paper"]}" stroke-opacity="0.7" stroke-width="{max(1.2, 0.9*s):.1f}"/>')
     o.append(f'<path d="M{cx:.1f} {top:.1f} l{22*s:.1f} {5*s:.1f} l{-22*s:.1f} {5*s:.1f} Z" fill="{C["mint"]}"/>')
     for k in range(crew):
         o.append(person(cx - 126 * s + 26 + k * 17, deck, 1.05 if s < 1.2 else 1.25, C["paper"]))
@@ -529,22 +533,25 @@ def variant_4a():
     fog(o, [(1010, 96, 170, 14, C["mint"], 0.15), (1070, 118, 96, 14, C["mint"], 0.15), (420, 84, 120, 14, C["mint"], 0.13)])
     wind(o, [(120, 250, 4, 0.24), (1180, 210, 4, 0.24), (690, 110, 3, 0.2), (1240, 330, 3, 0.18)])
     # far shore, then the sea in flat bands
-    o.append(rect(0, 392, W, H - 392, C["mid2"], 0.55))
-    o.append(f'<path d="M0 392 H{W}" stroke="{C["mint"]}" stroke-opacity="0.35" stroke-width="2"/>')
-    o.append(wave_band(452, C["mid2"], 0.75, 5, 64))
-    boat(o, 560, 440, 1.7, "uk-flat", crew=5)      # the big UK ship, behind
-    boat(o, 975, 440, 1.7, "eu-flat", crew=5)      # the big EU ship, clear ahead
-    # the fog bank over the trailing ship, with a terracotta lantern glowing in it
-    o.append(f'<circle cx="352" cy="404" r="26" fill="{C["warm"]}" opacity="0.25"/><circle cx="352" cy="404" r="10" fill="{C["warm"]}"/>')
-    fog(o, [(236, 196, 250, 30, C["mint"], 0.92), (300, 232, 300, 34, C["paper"], 0.9), (214, 272, 268, 32, C["mint"], 0.92),
-            (286, 310, 330, 34, C["paper"], 0.88), (200, 350, 250, 30, C["mint"], 0.9), (380, 376, 270, 28, C["paper"], 0.86),
-            (236, 414, 300, 30, C["mint"], 0.9), (150, 300, 120, 24, C["mint"], 0.6), (520, 196, 150, 22, C["mint"], 0.7)])
-    o.append(f'<circle cx="352" cy="404" r="7" fill="{C["warm"]}"/>')
-    o.append(wave_band(520, "#1b5a4d", 1, 6, 72, 20))
-    boat(o, 762, 598, 0.8, "uk-flat", crew=1)      # the two dinghies, level
-    o.append(wave_band(636, C["ground"], 1, 6, 80, 40))
-    boat(o, 762, 716, 0.8, "eu-flat", crew=1)
+    o.append(rect(0, 376, W, H - 376, C["mid2"], 0.55))
+    o.append(f'<path d="M0 376 H{W}" stroke="{C["mint"]}" stroke-opacity="0.35" stroke-width="2"/>')
+    o.append(wave_band(434, C["mid2"], 0.75, 5, 64))
+    boat(o, 530, 420, 1.45, "uk-flat", crew=5)     # the big UK ship
+    boat(o, 990, 420, 1.45, "eu-flat", crew=5)     # the big EU ship, ahead
+    # a fog bank across the UK ship's bow: how far behind it really is cannot be read off.
+    # One terracotta lantern glows where the bow should be.
+    fog(o, [(640, 176, 110, 18, C["mint"], 0.45), (600, 202, 160, 22, C["paper"], 0.6), (626, 232, 144, 24, C["mint"], 0.72),
+            (584, 264, 186, 26, C["paper"], 0.72), (612, 298, 160, 26, C["mint"], 0.8), (572, 332, 200, 28, C["paper"], 0.78),
+            (604, 368, 170, 28, C["mint"], 0.86), (566, 402, 206, 28, C["paper"], 0.84), (598, 436, 160, 22, C["mint"], 0.8),
+            (520, 318, 70, 16, C["mint"], 0.4), (500, 386, 80, 16, C["mint"], 0.4)])
+    o.append(f'<circle cx="672" cy="397" r="30" fill="{C["warm"]}" opacity="0.22"/><circle cx="672" cy="397" r="17" fill="{C["warm"]}" opacity="0.35"/><circle cx="672" cy="397" r="8.5" fill="{C["warm"]}"/>')
+    o.append(wave_band(506, "#1b5a4d", 1, 6, 72, 20))
+    boat(o, 728, 574, 0.72, "uk-flat", crew=1)     # the two dinghies, level
+    o.append(wave_band(626, C["ground"], 1, 6, 80, 40))
+    boat(o, 728, 716, 0.72, "eu-flat", crew=1)
     o.append(wave_band(748, C["deep"], 1, 7, 92, 10))
+    bx = 728 + 96 * 0.72 + 10                      # a fine dotted line across both bows: level
+    o.append(f'<path d="M{bx:.0f} 520 V770" stroke="{C["paper"]}" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>')
     for x, y, n, op in [(120, 560, 3, 0.3), (1080, 580, 3, 0.3), (300, 680, 4, 0.26), (1120, 690, 3, 0.26), (480, 780, 4, 0.22), (980, 786, 4, 0.22), (150, 470, 2, 0.3), (1260, 480, 3, 0.3)]:
         wind(o, [(x, y, n, op)])
     return o, (gx, gy), []
@@ -594,7 +601,7 @@ def variant_4b():
     o.append(rect(0, base, W, H - base, C["deep"], 0.6))
     o.append(f'<path d="M70 {base} H{W-70}" stroke="{C["mint"]}" stroke-opacity="0.6" stroke-width="2.5"/>')
     o.append(rect(70, base + 34, W - 140, 60, "url(#hatch)", 0.08))
-    sizes = [(360, 92), (448, 150), (566, 236)]          # (centre x on the UK side, height); the EU side mirrors
+    sizes = [(330, 92), (410, 150)]          # (centre x on the UK side, height); the EU side mirrors
     for i, (cx, h) in enumerate(sizes):
         for side, ref in (("L", "uk-flat"), ("R", "eu-flat")):
             x = cx if side == "L" else W - cx
@@ -604,13 +611,13 @@ def variant_4b():
                 for k in range(i + 1):          # the same sparks over the matching dolls
                     o.append(sparkle(x - 12 * i + k * 26, base - h - 26 - (k % 2) * 14, 10 + 2 * i, C["paper"]))
     # the big UK doll: shut, with a cloud over its head and the one terracotta mark
-    doll(o, 648, base, 372, "uk-flat")
+    doll(o, 590, base, 372, "uk-flat")
     fog(o, [(540, 246, 190, 30, C["mint"], 0.94), (580, 280, 180, 30, C["paper"], 0.92), (520, 312, 170, 28, C["mint"], 0.92), (610, 222, 110, 26, C["paper"], 0.9)])
     o.append(f'<text x="560" y="214" text-anchor="middle" font-size="54" font-weight="700" font-family="Georgia, serif" fill="{C["warm"]}">?</text>')
     for sx, sy, r in [(700, 250, 10), (742, 300, 8)]:
         o.append(sparkle(sx, sy, r, C["paper"], 0.9))
     # the big EU doll: open, light and sparks pouring out
-    doll(o, W - 648, base, 372, "eu-flat", lid=70, tilt=9)
+    doll(o, W - 590, base, 372, "eu-flat", lid=70, tilt=9)
     for sx, sy, r in [(770, 330, 12), (800, 262, 18), (846, 300, 10), (880, 236, 14), (760, 214, 9), (838, 190, 22), (900, 304, 9), (792, 150, 11), (886, 150, 13), (744, 280, 7), (850, 110, 8)]:
         o.append(sparkle(sx, sy, r, C["paper"]))
     o.append(f'<circle cx="150" cy="130" r="34" fill="{C["mint"]}" opacity="0.26"/><circle cx="163" cy="121" r="30" fill="{C["ground"]}" opacity="0.92"/>')
