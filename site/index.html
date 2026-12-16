@@ -52,10 +52,10 @@ figure .dl{display:inline-block;margin-top:6px;font:13px Inter,sans-serif;color:
 <main>
 <div class="bar" role="region" aria-label="Copy to Substack">
 <b>Copy into Substack</b>
-<div class="row"><button data-copy="title">Copy title</button><button data-copy="sub">Copy subtitle</button><button class="main" data-copy="body">Copy post body</button></div>
+<div class="row"><button data-copy="title">Copy title</button><button data-copy="sub">Copy subtitle</button><button class="main" data-copy="body">Copy post body</button><button data-copy="cover">Copy cover image</button></div>
 <div class="msg" aria-live="polite"></div>
 <details><summary>How to paste</summary><ol>
-<li>In Substack, start a new post. Paste the title and subtitle into their own fields. Add the cover image (top of this page) as the post cover and social preview image.</li>
+<li>In Substack, start a new post. Paste the title and subtitle into their own fields. Use "Copy cover image" and paste it as the post cover and social preview image.</li>
 <li>Click into the body and paste the post body. Headings, links, bold text and charts come across; the table becomes a short list, since Substack has no tables.</li>
 <li>If a chart does not appear, use its "Open chart image" link, save the image, and drag it in. Charts load from the public GitHub repo.</li>
 </ol></details>
@@ -125,7 +125,16 @@ function bodyHTML(){const c=document.getElementById('b').cloneNode(true);
 function fallback(html){const d=document.createElement('div');d.innerHTML=html;d.style.cssText='position:fixed;left:-9999px;top:0';document.body.append(d);
  const r=document.createRange();r.selectNodeContents(d);const s=getSelection();s.removeAllRanges();s.addRange(r);
  let ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();d.remove();return ok}
+async function copyCover(){
+ try{
+  const blob=fetch(document.querySelector('figure.cover img').src).then(r=>r.blob()).then(b=>b.type==='image/png'?b:new Blob([b],{type:'image/png'}));
+  await navigator.clipboard.write([new ClipboardItem({'image/png':blob})]);
+  msg.textContent='Cover image copied. In Substack, click the cover image box (or the social preview image in Settings) and paste.';
+ }catch(e){
+  msg.innerHTML='Your browser blocked copying the image. <a href="https://raw.githubusercontent.com/vahid-ahmadi/uk-eu-firm-ai-adoption/main/charts/cover_concept.png" target="_blank" rel="noopener">Open the cover image</a>, then right-click it and choose Copy Image.';
+ }}
 async function copy(kind){
+ if(kind==='cover')return copyCover();
  const text=kind==='title'?document.getElementById('t').textContent:kind==='sub'?document.getElementById('s').textContent:null;
  const html=kind==='body'?bodyHTML():null;
  try{
